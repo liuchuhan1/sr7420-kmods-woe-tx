@@ -1,0 +1,5556 @@
+{
+  "kernel_abi": "6.18.60~2b497291254683b6ce56b38338fafb7e-r1",
+  "packages": [
+    {
+      "file": "kernel-6.18.60~2b497291254683b6ce56b38338fafb7e-r1.apk",
+      "bytes": 3094,
+      "sha256": "ecc5f7aee66bb2ce4a6f705194caa6fe9567f30786354e1a340b92faffbc1db8"
+    },
+    {
+      "file": "kmod-3c59x-6.18.60-r1.apk",
+      "bytes": 21384,
+      "sha256": "312e57dd4ed89de199764256d7eb4413c0d3eed41f5d038539c5700367a00b20"
+    },
+    {
+      "file": "kmod-6lowpan-6.18.60-r1.apk",
+      "bytes": 10341,
+      "sha256": "df4f4d785fa0cdeca0c6466ebf0b90f7a3cef0de866bb281977c9b453688645b"
+    },
+    {
+      "file": "kmod-8139cp-6.18.60-r1.apk",
+      "bytes": 13521,
+      "sha256": "18762354f928d5c882ccee70a8eb9fb6b3d95fa1c17d21078164b6272e6805ac"
+    },
+    {
+      "file": "kmod-8139too-6.18.60-r1.apk",
+      "bytes": 12501,
+      "sha256": "f0bcaa0a57792e60a83de3dc3039fc9a86053506f13c56cd102f72b83d14b3ec"
+    },
+    {
+      "file": "kmod-9pnet-6.18.60-r1.apk",
+      "bytes": 22867,
+      "sha256": "671efbfccad5e3bc3549076a909f9957ff73b85b28a7dafd054db71ef05fd1d5"
+    },
+    {
+      "file": "kmod-ac97-6.18.60-r1.apk",
+      "bytes": 52476,
+      "sha256": "af84a34baa31b59664da7a705eb77748116a8880fdc11a64b0bdc5153933a5ea"
+    },
+    {
+      "file": "kmod-aic8800-btusb-6.18.60.2026.03.10~89f865b8-r4.apk",
+      "bytes": 25018,
+      "sha256": "afe00fad0f55fb7282e227809a394ad00649c2095e7d876593050fe814d73293"
+    },
+    {
+      "file": "kmod-aic8800-pcie-6.18.60.2026.03.10~89f865b8-r4.apk",
+      "bytes": 185730,
+      "sha256": "c0a309c2f3441292e5169e8e83709683c7bf57fc1b02c81f0184aab75ecc5173"
+    },
+    {
+      "file": "kmod-aic8800-sdio-6.18.60.2026.03.10~89f865b8-r4.apk",
+      "bytes": 241121,
+      "sha256": "c06beaba1a19cab5754fd50cbdf7ab71406ff054ec1dca5b9ada02efe53bc5d1"
+    },
+    {
+      "file": "kmod-aic8800-usb-6.18.60.2026.03.10~89f865b8-r4.apk",
+      "bytes": 263030,
+      "sha256": "28ac102b7c59c6ccf74681b20f86d478ba4ca89a9bd22b9ad277c6229acf6f78"
+    },
+    {
+      "file": "kmod-alx-6.18.60-r1.apk",
+      "bytes": 21014,
+      "sha256": "62a83d072eb805d868b91be2d07fd2137a775fd6aa1ead3d800f222dbbef2bf7"
+    },
+    {
+      "file": "kmod-aoe-6.18.60-r1.apk",
+      "bytes": 25614,
+      "sha256": "9442a0c0e51fab696ae3182cf15368ad1ae48222667caa7a299370468e1a4a36"
+    },
+    {
+      "file": "kmod-appletalk-6.18.60-r1.apk",
+      "bytes": 19750,
+      "sha256": "0e7100a787fdf798a8ac0b281d719b8f0f8ddd2005bfcdc94c994f5d70c1dc4b"
+    },
+    {
+      "file": "kmod-ar5523-6.18.60.6.18.26-r1.apk",
+      "bytes": 13385,
+      "sha256": "f4dca6ac57fa715d867d5d46f93225e436f451101421531d68ffcbc09c8329c8"
+    },
+    {
+      "file": "kmod-arptables-6.18.60-r1.apk",
+      "bytes": 10588,
+      "sha256": "73bdde6909f925f820531c72c013054fa788253a1f1d5009263fde2881fc6685"
+    },
+    {
+      "file": "kmod-asn1-decoder-6.18.60-r1.apk",
+      "bytes": 2975,
+      "sha256": "e948ad3ac10a573cdbc9e5f819f6fc209f999d67200ac556df047ae74229ba41"
+    },
+    {
+      "file": "kmod-at86rf230-6.18.60-r1.apk",
+      "bytes": 10552,
+      "sha256": "0a3c1497a35a09c8f42e4112b1f930d5a20b419c4a15d985577de634c4cd2349"
+    },
+    {
+      "file": "kmod-ata-ahci-6.18.60-r1.apk",
+      "bytes": 10391,
+      "sha256": "21ed6fe5e5508e0ed21ed0d25a85caec0beefe34b7b827bf3b4dabd69012911d"
+    },
+    {
+      "file": "kmod-ata-artop-6.18.60-r1.apk",
+      "bytes": 3533,
+      "sha256": "87ccee930ac4913a37ae8aa9fe6e4d12955ea35c17c3d92636f2b65647965c70"
+    },
+    {
+      "file": "kmod-ata-core-6.18.60-r1.apk",
+      "bytes": 106244,
+      "sha256": "e0e39aa9c31ae295310630607ac9a3bd310f1a42ac02df93968abfb30f0e98f4"
+    },
+    {
+      "file": "kmod-ata-nvidia-sata-6.18.60-r1.apk",
+      "bytes": 13661,
+      "sha256": "1f13c79caa732cbe0b54b7b0d801cb7e91fd515a3063f244ecbe04e9bdf087e4"
+    },
+    {
+      "file": "kmod-ata-pdc202xx-old-6.18.60-r1.apk",
+      "bytes": 3723,
+      "sha256": "c318f5889e70f9a42e610968def578e5b6659d00e1c98f4c1e90dced4e6b2b78"
+    },
+    {
+      "file": "kmod-ata-piix-6.18.60-r1.apk",
+      "bytes": 7358,
+      "sha256": "8839b1f5115b24d69e1d60f326bdc4f2291a9fbc1fc2b2a842c09efe9a2c61ae"
+    },
+    {
+      "file": "kmod-ata-sil-6.18.60-r1.apk",
+      "bytes": 5896,
+      "sha256": "9498c1f02098dfc8be8b00805fee2199d951ff0b88528cf0b8a66c537acf32a7"
+    },
+    {
+      "file": "kmod-ata-sil24-6.18.60-r1.apk",
+      "bytes": 8476,
+      "sha256": "ae4d76ac699ce1136802c7ad1cbdd17c46ba86179e19a9367a878e37af4aaf0d"
+    },
+    {
+      "file": "kmod-ata-via-sata-6.18.60-r1.apk",
+      "bytes": 5988,
+      "sha256": "791e791d68cbde94a93056d9bb918b9e0aadf0423d1cfb96ec339f2db272bc82"
+    },
+    {
+      "file": "kmod-ath-6.18.60.6.18.26-r1.apk",
+      "bytes": 13837,
+      "sha256": "02682541483cb6bda1ce86d650a771a99e1f857a862765194639d8455e85cf1b"
+    },
+    {
+      "file": "kmod-ath10k-6.18.60.6.18.26-r1.apk",
+      "bytes": 204481,
+      "sha256": "586344bd82c102309768d8847c104aeae30097dcc903e0752c33c75157d59b83"
+    },
+    {
+      "file": "kmod-ath10k-ct-6.18.60.2025.12.01~bb84e159-r1.apk",
+      "bytes": 247881,
+      "sha256": "508d1b6241421fe777cf46799def8075f00cb41bd546bea6c95801baf0611ed6"
+    },
+    {
+      "file": "kmod-ath10k-ct-smallbuffers-6.18.60.2025.12.01~bb84e159-r1.apk",
+      "bytes": 247962,
+      "sha256": "4f8dfd2645ffc36ebefa058b65d1ceb6a33f87dad3d76023365236c2803203c5"
+    },
+    {
+      "file": "kmod-ath10k-sdio-6.18.60.6.18.26-r1.apk",
+      "bytes": 200591,
+      "sha256": "6dc019b4f775450c855d7cbc582ccbb13e494617506df2311ed4c3c9d8f4b166"
+    },
+    {
+      "file": "kmod-ath10k-smallbuffers-6.18.60.6.18.26-r1.apk",
+      "bytes": 204467,
+      "sha256": "c8d24b355f55865536e634df3acef4f04d88cb4dd7431d468d1cff0142e92f3b"
+    },
+    {
+      "file": "kmod-ath11k-6.18.60.6.18.26-r1.apk",
+      "bytes": 226896,
+      "sha256": "eb7694af6ceb4b37edd479f5b0ff0f6383dfff697d83fc5c9435e97ba9ad962f"
+    },
+    {
+      "file": "kmod-ath11k-pci-6.18.60.6.18.26-r1.apk",
+      "bytes": 10219,
+      "sha256": "65e817ad5c9721b0296e9efaa73bb0ade0c2594929e4a3fabec43b0315f2dd8c"
+    },
+    {
+      "file": "kmod-ath12k-6.18.60.6.18.26-r1.apk",
+      "bytes": 284800,
+      "sha256": "0e85d0982225f689c37bc9c7311c5e6e8fb054266761eb4f6f378036fa341c0d"
+    },
+    {
+      "file": "kmod-ath3k-6.18.60-r1.apk",
+      "bytes": 4675,
+      "sha256": "b9e15bb8680dce1b070144c48d209dc9f5d1fe3679dd43399f754621afa12993"
+    },
+    {
+      "file": "kmod-ath5k-6.18.60.6.18.26-r1.apk",
+      "bytes": 87823,
+      "sha256": "2fb060c7dfbb84464cde7f470f87cce9315a771f07a9c66d11eaedce8bb68a01"
+    },
+    {
+      "file": "kmod-ath6kl-6.18.60.6.18.26-r1.apk",
+      "bytes": 110226,
+      "sha256": "45e22508971ec603e20415bcfa6da621c11baa1cdb9388230915b8dbe3a29c36"
+    },
+    {
+      "file": "kmod-ath6kl-sdio-6.18.60.6.18.26-r1.apk",
+      "bytes": 9566,
+      "sha256": "68ece85e17c821e205c15d1acc018ddbc53404aaee8f7b77794cffcc53e72610"
+    },
+    {
+      "file": "kmod-ath6kl-usb-6.18.60.6.18.26-r1.apk",
+      "bytes": 7025,
+      "sha256": "8640b4518d4db9464cb1951d2eab7f0b3324fcf453de2b31b6f5060abf96add7"
+    },
+    {
+      "file": "kmod-ath9k-6.18.60.6.18.26-r1.apk",
+      "bytes": 62071,
+      "sha256": "4115338b9e116d218d06b33f1dcb7ecee6b431d66ed5ab97a9a39ef266230a89"
+    },
+    {
+      "file": "kmod-ath9k-common-6.18.60.6.18.26-r1.apk",
+      "bytes": 124888,
+      "sha256": "33d3ffa230e03bd4d7fdeaae0298c1f31b849c4914449b1f380f126f34e2a916"
+    },
+    {
+      "file": "kmod-ath9k-htc-6.18.60.6.18.26-r1.apk",
+      "bytes": 38423,
+      "sha256": "57d30c1696d7f086910a336b6f0be8599184e471a0efa73951a086c5f3e5a517"
+    },
+    {
+      "file": "kmod-atl1-6.18.60-r1.apk",
+      "bytes": 17496,
+      "sha256": "bde8e34a92a6852ac5a8c44b6e3b0918980e7e04f3a1e99d68aa1bda796318a1"
+    },
+    {
+      "file": "kmod-atl1c-6.18.60-r1.apk",
+      "bytes": 24797,
+      "sha256": "f9b45cb947ffe3f98a641d939d75d1ab25ea3a69347576d3a65e5abb3753a17e"
+    },
+    {
+      "file": "kmod-atl1e-6.18.60-r1.apk",
+      "bytes": 18627,
+      "sha256": "887a0a5d424bf24ef2769f40b4fd802d6ac033dc5881c7a0783881d01e991121"
+    },
+    {
+      "file": "kmod-atl2-6.18.60-r1.apk",
+      "bytes": 14940,
+      "sha256": "42706cf4789fe187782380bd8de107b87b25e41d9ca63f59c093db473cc41d89"
+    },
+    {
+      "file": "kmod-atlantic-6.18.60-r1.apk",
+      "bytes": 79850,
+      "sha256": "145a60983fd85a582ebe8d30462ac2ba20620e96fcac461d819e89a2c37dffb9"
+    },
+    {
+      "file": "kmod-atm-6.18.60-r1.apk",
+      "bytes": 33260,
+      "sha256": "e4ffa049ad5d7a98691bdd2285fa10a96a68feacff05b516ff111aca2e4ae8a6"
+    },
+    {
+      "file": "kmod-atmtcp-6.18.60-r1.apk",
+      "bytes": 5468,
+      "sha256": "04d6c740fdddc15608824dc169a419d99931be55f771993d1e94fdc4d69de365"
+    },
+    {
+      "file": "kmod-atusb-6.18.60-r1.apk",
+      "bytes": 7248,
+      "sha256": "26349bc526115902f576896207175ce984fc2a9154063dc767d0e2263e7bd3fd"
+    },
+    {
+      "file": "kmod-ax25-6.18.60-r1.apk",
+      "bytes": 39168,
+      "sha256": "b27dedda72db330480b2e04c07305cc7ee053bd2903f85d1d5400a9d5ce23a99"
+    },
+    {
+      "file": "kmod-b43-6.18.60.6.18.26-r1.apk",
+      "bytes": 286520,
+      "sha256": "819798ca95f8c9636cc7787c7cab6b1255388f617d422ddcc7523e49bc569790"
+    },
+    {
+      "file": "kmod-b44-6.18.60-r1.apk",
+      "bytes": 15524,
+      "sha256": "018fa10e9f029e656d012468a1d1526e5dddd436eb53f8a663c24db709f66cf3"
+    },
+    {
+      "file": "kmod-batman-adv-6.18.60.2025.4-r6.apk",
+      "bytes": 107000,
+      "sha256": "dd0fbf76dd362f57fa89b39d27fd7d5a7d029c7d9225c1b5b9e6f59eec43bc14"
+    },
+    {
+      "file": "kmod-bcma-6.18.60-r1.apk",
+      "bytes": 23146,
+      "sha256": "47019328aae64edb59ea8c4ae7b3be1e6a3e155b52849138b582414596ae3f55"
+    },
+    {
+      "file": "kmod-be2net-6.18.60-r1.apk",
+      "bytes": 63783,
+      "sha256": "797215629a0abffcfc2627a6d77b0f006beb1575c07f74bff743eb30724d1304"
+    },
+    {
+      "file": "kmod-block2mtd-6.18.60-r1.apk",
+      "bytes": 4510,
+      "sha256": "c729f4a08462a93e44dec35ce66dde3cc2ca3036479fabb4bd48d0417d55f5d3"
+    },
+    {
+      "file": "kmod-bluetooth-6.18.60-r1.apk",
+      "bytes": 281236,
+      "sha256": "89826d9784c56d6102c316b64eeb801c01a5c1acffacc18f34c49ec371f381b4"
+    },
+    {
+      "file": "kmod-bluetooth-6lowpan-6.18.60-r1.apk",
+      "bytes": 8907,
+      "sha256": "4e2e36c869975c5a04b1418943d76a93cef4337d342c1acf0a59d8bc692bdaf9"
+    },
+    {
+      "file": "kmod-bnx2-6.18.60-r1.apk",
+      "bytes": 42454,
+      "sha256": "13058cf261bf3b372f152c2ee5b58e1bf11023ddf9426bb5f00be4d1d42e4ca8"
+    },
+    {
+      "file": "kmod-bnx2x-6.18.60-r1.apk",
+      "bytes": 299845,
+      "sha256": "52a816b04f7aa8a172f757a5e8ffe8e2f19688670b36e38f481d6aef509108c9"
+    },
+    {
+      "file": "kmod-bnxt-en-6.18.60-r1.apk",
+      "bytes": 150594,
+      "sha256": "592d8264dbae33331dfc992c03e53dda64f5003efc6b7ae7cab5833eeb3f8e63"
+    },
+    {
+      "file": "kmod-bonding-6.18.60-r1.apk",
+      "bytes": 70850,
+      "sha256": "922854aad9d5b895ae4820b79fa7d424b7b939af15f367f6b92f2cc44327c824"
+    },
+    {
+      "file": "kmod-bpf-test-6.18.60-r1.apk",
+      "bytes": 55650,
+      "sha256": "45e5dd0ccc9e5557c2a5dfeb2f7e354f80924fdfa54c397c2ad4d95d19b8518e"
+    },
+    {
+      "file": "kmod-br-netfilter-6.18.60-r1.apk",
+      "bytes": 10742,
+      "sha256": "bdb938872377d99a2432c19642530df668a9bd1f324c324c57dfdad7aa8de0c4"
+    },
+    {
+      "file": "kmod-brcmfmac-6.18.60.6.18.26-r1.apk",
+      "bytes": 130034,
+      "sha256": "40c13379d4af026e5e2c08a6637320c5ed7ca51fa2afb2988b9acad803c6cfd4"
+    },
+    {
+      "file": "kmod-brcmsmac-6.18.60.6.18.26-r1.apk",
+      "bytes": 228131,
+      "sha256": "9cd1c5d4478144a8533d5f2b4d8d7310c3105be1d43176b87f68491ba7055e45"
+    },
+    {
+      "file": "kmod-brcmutil-6.18.60.6.18.26-r1.apk",
+      "bytes": 4970,
+      "sha256": "d14f725a1b5955711e5d610d31e0c66a870696bcf5ce694c367552e8646bb703"
+    },
+    {
+      "file": "kmod-btbcm-6.18.60-r1.apk",
+      "bytes": 6147,
+      "sha256": "b302f6c312ca18f43137f671beb17eafb72e5bde1f2948634a8ee075bb4baa31"
+    },
+    {
+      "file": "kmod-btmrvl-6.18.60-r1.apk",
+      "bytes": 16776,
+      "sha256": "134a1f2bd84112ec4e59c25880ee9f47872481885bf51a8e87df2e664d5b8f10"
+    },
+    {
+      "file": "kmod-btmtk-6.18.60-r1.apk",
+      "bytes": 11631,
+      "sha256": "540974e317577a84072b04db539b1bf9b78fa8a02e9be34423d556249e41f6c3"
+    },
+    {
+      "file": "kmod-btsdio-6.18.60-r1.apk",
+      "bytes": 3413,
+      "sha256": "dfb27d1b5ec9eb1820ca125135dccdad2194f276ddc90927fd2d3e757c4632fc"
+    },
+    {
+      "file": "kmod-btusb-6.18.60-r1.apk",
+      "bytes": 51070,
+      "sha256": "20c76c4b01de2cae552a9f4772ceb42e161e0c3bad76bb1f4e1daf0dee1b2fd2"
+    },
+    {
+      "file": "kmod-button-hotplug-6.18.60-r3.apk",
+      "bytes": 3812,
+      "sha256": "17d0a446fe6510d40a93d111d14d8a849ffb8bd47b9a4af54d00cd333e5407ff"
+    },
+    {
+      "file": "kmod-ca8210-6.18.60-r1.apk",
+      "bytes": 10689,
+      "sha256": "9d244321168e9224e9b7201be28c43194fc972e451528f653a6a093403ea4699"
+    },
+    {
+      "file": "kmod-can-6.18.60-r1.apk",
+      "bytes": 25909,
+      "sha256": "4b4e4247f4ceb74320430d635ba902444dbc07cbd301b29ee89b121a4e453c56"
+    },
+    {
+      "file": "kmod-can-bcm-6.18.60-r1.apk",
+      "bytes": 13145,
+      "sha256": "c7bc20662753593b646089e4a207ba99c277535e27aa87385a3358b6c50ee7c5"
+    },
+    {
+      "file": "kmod-can-c-can-6.18.60-r1.apk",
+      "bytes": 7522,
+      "sha256": "58e330b73e6ec29859bef9199c1018b8d09c83a2ffed419dc42876d9accba860"
+    },
+    {
+      "file": "kmod-can-c-can-pci-6.18.60-r1.apk",
+      "bytes": 3315,
+      "sha256": "f41b27b53e3ef07a9c0694bc4f2ebc45a5e8eeb652a6e4ce40cae820f7d112a0"
+    },
+    {
+      "file": "kmod-can-c-can-platform-6.18.60-r1.apk",
+      "bytes": 4790,
+      "sha256": "00f378e2d6462967b7fcf2c6a2c8ba1084ddfea47d5e0965a49b4ceb3b126226"
+    },
+    {
+      "file": "kmod-can-gw-6.18.60-r1.apk",
+      "bytes": 8179,
+      "sha256": "4fa8981e864024280822080a032c613a8e028033f7fc6004674000c90128f628"
+    },
+    {
+      "file": "kmod-can-mcp251x-6.18.60-r1.apk",
+      "bytes": 8879,
+      "sha256": "a48ffb97dd1a714ddf066a57968dc8473985aa42494423830c213a53b24cabca"
+    },
+    {
+      "file": "kmod-can-raw-6.18.60-r1.apk",
+      "bytes": 9331,
+      "sha256": "d963508bfef5a313e103f5778227e91a5a7e0e99c7a074c19b9c17d32a1968fd"
+    },
+    {
+      "file": "kmod-can-slcan-6.18.60-r1.apk",
+      "bytes": 7089,
+      "sha256": "33f28d9730b7112ffbd84cbc3d0afead0daa60f88c515ad1408cd747463932cc"
+    },
+    {
+      "file": "kmod-can-usb-8dev-6.18.60-r1.apk",
+      "bytes": 7099,
+      "sha256": "9a3a150c5c2ad095f6dd75c424337acf4d5c2373176d7f1bfcfca9c9d67866fc"
+    },
+    {
+      "file": "kmod-can-usb-ems-6.18.60-r1.apk",
+      "bytes": 6911,
+      "sha256": "f8c3aa779da88b94f41dde81a275dd3223da8b46a37300cde895cd1174b37b52"
+    },
+    {
+      "file": "kmod-can-usb-esd-6.18.60-r1.apk",
+      "bytes": 8189,
+      "sha256": "912dcb31a3156e295c03efd3ee3843157e192a478db34d7dec43dee970e6f26a"
+    },
+    {
+      "file": "kmod-can-usb-gs-6.18.60-r1.apk",
+      "bytes": 9757,
+      "sha256": "99623f5e5a756b744bf02bfb41166777eb1a6430e078b18e375bdd4e02251304"
+    },
+    {
+      "file": "kmod-can-usb-kvaser-6.18.60-r1.apk",
+      "bytes": 22189,
+      "sha256": "ef4ec0563c56f079c82b5aecb848bcf4b88a90f702c6c4a209e6e3074f1d4e93"
+    },
+    {
+      "file": "kmod-can-usb-peak-6.18.60-r1.apk",
+      "bytes": 18969,
+      "sha256": "121df67d525907e5deb7dbaa423eb88c15ebe93a6c0be30f014e73287c19de34"
+    },
+    {
+      "file": "kmod-can-vcan-6.18.60-r1.apk",
+      "bytes": 3061,
+      "sha256": "f9d8ea6dc525754f9179f1f2e9639ada83e74133deea88597000d10078da16e4"
+    },
+    {
+      "file": "kmod-carl9170-6.18.60.6.18.26-r1.apk",
+      "bytes": 51159,
+      "sha256": "448eff872ffc5cad1b3dd62852fbca96ecd61e6022b24221189087732d326aea"
+    },
+    {
+      "file": "kmod-cc2520-6.18.60-r1.apk",
+      "bytes": 6215,
+      "sha256": "0a676f515edd2fa1b9fea3b53637df03d4575353eb6c1b14bfa5a7c3b833a408"
+    },
+    {
+      "file": "kmod-cdrom-6.18.60-r1.apk",
+      "bytes": 17126,
+      "sha256": "48240908ce0e2a58d4032680304846aaf3655850b227ec53f8685b6cebbe28ea"
+    },
+    {
+      "file": "kmod-cfg80211-6.18.60.6.18.26-r1.apk",
+      "bytes": 185493,
+      "sha256": "cb1a3656bf1a1b6dfae67cce4f225be87b30b56aeb90e12bd2f3e3efb1e5e571"
+    },
+    {
+      "file": "kmod-chaoskey-6.18.60-r1.apk",
+      "bytes": 4824,
+      "sha256": "11ac97662f6daebfa395ad3eaca8adc2c5730b411beac31e7b7fd426d41c1722"
+    },
+    {
+      "file": "kmod-crypto-acompress-6.18.60-r1.apk",
+      "bytes": 866,
+      "sha256": "b441ecc2908587eb88f8e253a607e58bd686d1c937e0f5d2656413ae949ea071"
+    },
+    {
+      "file": "kmod-crypto-aead-6.18.60-r1.apk",
+      "bytes": 936,
+      "sha256": "55f52009757469f79ecf2e20f9c1c8c43e870e91b47343ca1a188f1a07264845"
+    },
+    {
+      "file": "kmod-crypto-arc4-6.18.60-r1.apk",
+      "bytes": 2678,
+      "sha256": "0cdd09e0f24af75fb8d0a544d60dd3dcda04aec4e98b414d81ccb569296a6a3a"
+    },
+    {
+      "file": "kmod-crypto-authenc-6.18.60-r1.apk",
+      "bytes": 6043,
+      "sha256": "8fe39078722ba9cb2c6b790c96752eb8b43a861ed93383efffa40e4cf024e5cb"
+    },
+    {
+      "file": "kmod-crypto-blake2b-6.18.60-r1.apk",
+      "bytes": 5068,
+      "sha256": "41b5081e624e188685fdd6a54d96821c7d61293a77f68f02172188ca39ff6e21"
+    },
+    {
+      "file": "kmod-crypto-cbc-6.18.60-r1.apk",
+      "bytes": 2541,
+      "sha256": "a7bcf4713d507467704b0392f65ac3779b121dd58392c5d5dd0237c9759ee2b2"
+    },
+    {
+      "file": "kmod-crypto-ccm-6.18.60-r1.apk",
+      "bytes": 6707,
+      "sha256": "6ca0e6b1f3f8319a7dd7bd45cb2c883e25201c1cff69e8ea98bad683b4f13ec4"
+    },
+    {
+      "file": "kmod-crypto-chacha20poly1305-6.18.60-r1.apk",
+      "bytes": 4473,
+      "sha256": "11fd9be5f9008a416cdbb69d1f7c32a389cb01fa87a4909696795e287ca8090e"
+    },
+    {
+      "file": "kmod-crypto-cmac-6.18.60-r1.apk",
+      "bytes": 2867,
+      "sha256": "ed2db4f48817bec04912c3d918ed555def56e3c77e33e2cad0e904c07a7c54f2"
+    },
+    {
+      "file": "kmod-crypto-crc32-6.18.60-r1.apk",
+      "bytes": 1928,
+      "sha256": "d4a738fea5ccaaa8e01891a223de08e3ad82927734d00bb9ab6485aeb60779fe"
+    },
+    {
+      "file": "kmod-crypto-crc32c-6.18.60-r1.apk",
+      "bytes": 1926,
+      "sha256": "2043ad71d99244a5ff9447ff0a1375c5d09e5dd87edeae3a81ffc44e4b40dac0"
+    },
+    {
+      "file": "kmod-crypto-ctr-6.18.60-r1.apk",
+      "bytes": 3288,
+      "sha256": "9f4e2e125e1afb4cbddf0235dba71493acf648d6dc4b20cbca5601a659a6a8c9"
+    },
+    {
+      "file": "kmod-crypto-cts-6.18.60-r1.apk",
+      "bytes": 3740,
+      "sha256": "361a3af6e7fc1710b9605d2e4d152f164e2dcb0502acc411da6e6cadb86ef6f5"
+    },
+    {
+      "file": "kmod-crypto-deflate-6.18.60-r1.apk",
+      "bytes": 2737,
+      "sha256": "a5e3a15d18d01af75412d5a2514e6c3ad262654df6b369d18dbede9c8d2b13f5"
+    },
+    {
+      "file": "kmod-crypto-des-6.18.60-r1.apk",
+      "bytes": 10060,
+      "sha256": "8f76226915101f7cc45f3e7c10559cad480decd88c1d23442b5ff6e37a0587ed"
+    },
+    {
+      "file": "kmod-crypto-ecb-6.18.60-r1.apk",
+      "bytes": 882,
+      "sha256": "edc85f44151cea64c55a94a0af0e16e27740cf6b11fc06faeb4ec248c0163b60"
+    },
+    {
+      "file": "kmod-crypto-ecdh-6.18.60-r1.apk",
+      "bytes": 15140,
+      "sha256": "0acfacdfa2d5a0a19668a65e4124d4b24f908cc2daaf8940239748b0160bb386"
+    },
+    {
+      "file": "kmod-crypto-echainiv-6.18.60-r1.apk",
+      "bytes": 2349,
+      "sha256": "7b322b4426e31433a0334e21fbe0a9539c92027afbf7e4928ceb91eb539255b6"
+    },
+    {
+      "file": "kmod-crypto-essiv-6.18.60-r1.apk",
+      "bytes": 5064,
+      "sha256": "88599be087cc3654c73333a744f0eb9aa2ae1ffb2893e68e9e66e5da14dbc0c6"
+    },
+    {
+      "file": "kmod-crypto-fcrypt-6.18.60-r1.apk",
+      "bytes": 4897,
+      "sha256": "8cb58db48e5c1ff7150ba688b779054201d78ead7e5b8f5a890296a26437d930"
+    },
+    {
+      "file": "kmod-crypto-gcm-6.18.60-r1.apk",
+      "bytes": 6566,
+      "sha256": "ca84b77d2c6dbb6d888d9fc3bb10a99548c22342c5443f795ee1cba703746b54"
+    },
+    {
+      "file": "kmod-crypto-geniv-6.18.60-r1.apk",
+      "bytes": 2489,
+      "sha256": "ac00f1bf554bae0f7d5a3c2b267cc84371bac836b1dd6b98839162f060d5c33c"
+    },
+    {
+      "file": "kmod-crypto-gf128-6.18.60-r1.apk",
+      "bytes": 884,
+      "sha256": "8b5576908b2c1e8854d1f13b28e0dc9d820050898b2d87bc61206c5a04771b24"
+    },
+    {
+      "file": "kmod-crypto-ghash-6.18.60-r1.apk",
+      "bytes": 2107,
+      "sha256": "a683e991b4988f32ab97dd3ff757fd33490ccf075a1f90d5472fce47797ef058"
+    },
+    {
+      "file": "kmod-crypto-hash-6.18.60-r1.apk",
+      "bytes": 925,
+      "sha256": "c9af93bcd917eb0fb508549a17d746de7b0f8c1fc30b243e172c25c0c2a45133"
+    },
+    {
+      "file": "kmod-crypto-hmac-6.18.60-r1.apk",
+      "bytes": 4690,
+      "sha256": "e37cdf581a631b175d087f39153ff30a1f5ecf4dbdf62468e78ce60f41841f06"
+    },
+    {
+      "file": "kmod-crypto-hw-atmel-6.18.60-r1.apk",
+      "bytes": 8981,
+      "sha256": "9e0b97b313bc0781a2d66cf89092cd7f3fb471042a1c1b74ce622e87c794c39c"
+    },
+    {
+      "file": "kmod-crypto-kpp-6.18.60-r1.apk",
+      "bytes": 863,
+      "sha256": "6858ee78b408e5c025a516e0b1cfe223a8c3ab3a0a19238492f14cf188b5b257"
+    },
+    {
+      "file": "kmod-crypto-krb5-6.18.60-r1.apk",
+      "bytes": 12713,
+      "sha256": "f3d0e60b24e50082fd2f51afefe6da0dd56398c2fc611812b5396197d45a938a"
+    },
+    {
+      "file": "kmod-crypto-lib-chacha20-6.18.60-r1.apk",
+      "bytes": 751,
+      "sha256": "e589a0e9cbd89e450cb328cf43b30ec4158c3f8f7c0cf266b8222285a5c955c2"
+    },
+    {
+      "file": "kmod-crypto-lib-chacha20poly1305-6.18.60-r1.apk",
+      "bytes": 4205,
+      "sha256": "1b613aca2148755d1575cd41ff5c1fcfc1d1e300c35dfc8c192d9a37e9dff51d"
+    },
+    {
+      "file": "kmod-crypto-lib-curve25519-6.18.60-r1.apk",
+      "bytes": 19168,
+      "sha256": "1faf89d7f0045be5bdb2eab99b8dd4ea86d0cc67b5b070898ffff322c565f9f0"
+    },
+    {
+      "file": "kmod-crypto-lib-poly1305-6.18.60-r1.apk",
+      "bytes": 4444,
+      "sha256": "aadd2dc2ebbf7b995579d1f0b9efc2ea4f2f928d1ad7f6a7cedf67fd63b2b2db"
+    },
+    {
+      "file": "kmod-crypto-manager-6.18.60-r1.apk",
+      "bytes": 947,
+      "sha256": "a2dbdddbee475efca42b7ff087d024aa8a1b93e6abcb194e3fef99c6a3fdec07"
+    },
+    {
+      "file": "kmod-crypto-md4-6.18.60-r1.apk",
+      "bytes": 3586,
+      "sha256": "27bd1baf09f3bccf78cb996b30f1f4823b45c533e35a026b4929a2cd0fff3ff3"
+    },
+    {
+      "file": "kmod-crypto-md5-6.18.60-r1.apk",
+      "bytes": 6684,
+      "sha256": "19f8481e26eb35ddb0a7eb8c36011a267d780c269f984a17cb19d8b5312a10d7"
+    },
+    {
+      "file": "kmod-crypto-michael-mic-6.18.60-r1.apk",
+      "bytes": 2546,
+      "sha256": "95ea6c240350dbcc8b3b713510f63c60f0fc045b204c4edf3bbea549e4165733"
+    },
+    {
+      "file": "kmod-crypto-misc-6.18.60-r1.apk",
+      "bytes": 89295,
+      "sha256": "59610a7627fe941beca78bf78fc5079403f3e43c87e8db23b25310c612ec2908"
+    },
+    {
+      "file": "kmod-crypto-null-6.18.60-r1.apk",
+      "bytes": 2045,
+      "sha256": "6ee4bd8bb70c0c8e8828c8e063da52791c6e79e3c52f0db8ae5bedbbf1055313"
+    },
+    {
+      "file": "kmod-crypto-pcbc-6.18.60-r1.apk",
+      "bytes": 2418,
+      "sha256": "5ff8d31855f8ba2bc399075d4511508ee548d687db58b069eb29210d48d16698"
+    },
+    {
+      "file": "kmod-crypto-rmd160-6.18.60-r1.apk",
+      "bytes": 6223,
+      "sha256": "31a3133d66a98eb5d4766ce1a51a4b15697f307dc80f088d7769a97908f92e06"
+    },
+    {
+      "file": "kmod-crypto-rng-6.18.60-r1.apk",
+      "bytes": 9925,
+      "sha256": "34fd5593927486ea73a869765692d0840be8808df9eda64b0ec5f4d08cdc6136"
+    },
+    {
+      "file": "kmod-crypto-seqiv-6.18.60-r1.apk",
+      "bytes": 2547,
+      "sha256": "bc9499ca5e3307b9e82a3989048c3bb3c3f9330bef9c595a1d76e975746d05f1"
+    },
+    {
+      "file": "kmod-crypto-sha1-6.18.60-r1.apk",
+      "bytes": 2480,
+      "sha256": "28cf61c1f2cf1e1b01603cdd0e568cd026ce3f64e958cfb7dd9750e454d32bfd"
+    },
+    {
+      "file": "kmod-crypto-sha256-6.18.60-r1.apk",
+      "bytes": 2918,
+      "sha256": "5f7596ecff90a9433c594f800c29ce103a9fa81c3099292e2164be3446fca8b9"
+    },
+    {
+      "file": "kmod-crypto-sha3-6.18.60-r1.apk",
+      "bytes": 3227,
+      "sha256": "a527ae6fba2d0c1fb9133a03d23112ef63e31db023f2bb3b9de842cbf0880a92"
+    },
+    {
+      "file": "kmod-crypto-sha512-6.18.60-r1.apk",
+      "bytes": 10447,
+      "sha256": "30db946fed84ba3b1c41f744e3a841f48093b88993dbdd0fb349f02d8836bc2e"
+    },
+    {
+      "file": "kmod-crypto-user-6.18.60-r1.apk",
+      "bytes": 20571,
+      "sha256": "430a205d711452c40653a3cdb2d69afe379b380c925522b9acfb7ff5dc5f3007"
+    },
+    {
+      "file": "kmod-crypto-xcbc-6.18.60-r1.apk",
+      "bytes": 2797,
+      "sha256": "e01318dfb6fd0192d76e5a875de5c5adf51773572719f04bd88e80c0a00f4d8a"
+    },
+    {
+      "file": "kmod-crypto-xts-6.18.60-r1.apk",
+      "bytes": 4179,
+      "sha256": "e82c0453f4618b80182b6fd5e65de893e205dc6aee07bf7456c2d08afd08ff14"
+    },
+    {
+      "file": "kmod-crypto-xxhash-6.18.60-r1.apk",
+      "bytes": 1932,
+      "sha256": "6ba6f4680142f2ac37976b40abc39ed7b03150217e4a2603e3734ed9d204b717"
+    },
+    {
+      "file": "kmod-cryptodev-6.18.60.1.14-r2.apk",
+      "bytes": 23480,
+      "sha256": "78ced33000e4440cfdd3793fcff40d95e3c58f089919861bae674d0b9a846ff4"
+    },
+    {
+      "file": "kmod-dahdi-6.18.60.3.4.0-r3.apk",
+      "bytes": 64747,
+      "sha256": "3feafd2406c7350c2f05d30ca73be5cc4f9657cd81de6007b33c83a41c24eea4"
+    },
+    {
+      "file": "kmod-dahdi-dummy-6.18.60.3.4.0-r3.apk",
+      "bytes": 3135,
+      "sha256": "b0c1322af0c833470345fb57bd3a580fc58f8b9e4d7a6029bd32b327eea20f7b"
+    },
+    {
+      "file": "kmod-dahdi-hfcs-6.18.60.3.4.0-r3.apk",
+      "bytes": 11827,
+      "sha256": "c9016f7853def6c9ac3293b863a6ffeb2c7c96269f401f31b09f9b020f72873c"
+    },
+    {
+      "file": "kmod-dax-6.18.60-r1.apk",
+      "bytes": 13790,
+      "sha256": "d5f60fe2876432bc125366572b09c9bec10bcb2b62bea72e32a68d8b47f8a033"
+    },
+    {
+      "file": "kmod-dm-6.18.60-r1.apk",
+      "bytes": 99501,
+      "sha256": "06ee5a291a0ecd7832ccff63ff3af3f20ba17d06952488d7b9506f88bc3641bf"
+    },
+    {
+      "file": "kmod-dm-raid-6.18.60-r1.apk",
+      "bytes": 20664,
+      "sha256": "35ea57d5898ce160536a82526c5bebb836584a41a50deaa404bd9487a0bdebb3"
+    },
+    {
+      "file": "kmod-dma-buf-6.18.60-r1.apk",
+      "bytes": 866,
+      "sha256": "7c1e9c188f233cd13b6cd1b5123336026796e46661004cec8406c092d5206886"
+    },
+    {
+      "file": "kmod-dnsresolver-6.18.60-r1.apk",
+      "bytes": 5495,
+      "sha256": "bd13d4e3b9e1dad7ade150260bd8973ed78bae1150b02aa6feffa7ee75c2bb59"
+    },
+    {
+      "file": "kmod-dsa-6.18.60-r1.apk",
+      "bytes": 49412,
+      "sha256": "48acde5d5cf06510a035fdd2eaba189ccf185d36662e368787c37940aa2a8af8"
+    },
+    {
+      "file": "kmod-dsa-b53-6.18.60-r1.apk",
+      "bytes": 22498,
+      "sha256": "3f6b1952b5a70d16cabe592f3acc508b808a2f13182ce8e870737662533708c4"
+    },
+    {
+      "file": "kmod-dsa-b53-mdio-6.18.60-r1.apk",
+      "bytes": 3293,
+      "sha256": "ae1cc8f8e8bc4feb3e1dbe6bc99f2487fab37c2287599dadcbe1c99386f25138"
+    },
+    {
+      "file": "kmod-dsa-ks8995-6.18.60-r1.apk",
+      "bytes": 4588,
+      "sha256": "c9b908c27b7a623c983dcda2357ec502b7926a4aab3d031d17e26f35d4732126"
+    },
+    {
+      "file": "kmod-dsa-mv88e6060-6.18.60-r1.apk",
+      "bytes": 4104,
+      "sha256": "2fd89444d9fdfb15b94c9f1fad6efedfa3c5708be18fa5f1f8e7c2910746534f"
+    },
+    {
+      "file": "kmod-dsa-mv88e6xxx-6.18.60-r1.apk",
+      "bytes": 65923,
+      "sha256": "93f8c6917de2162e14524098c693d6d260e76cd01a7e9fe74813ba84a089fd27"
+    },
+    {
+      "file": "kmod-dsa-notag-6.18.60-r1.apk",
+      "bytes": 1701,
+      "sha256": "83c4cb7b9a1bf34b815df209295bbfe0e6c881e1c5fc7d5591ddaf2e8127f449"
+    },
+    {
+      "file": "kmod-dsa-qca8k-6.18.60-r1.apk",
+      "bytes": 21171,
+      "sha256": "ed5c926817887de72c5b32a08b613c0b125aebdf7eeb4550b42ea4856fcdc068"
+    },
+    {
+      "file": "kmod-dsa-realtek-6.18.60-r1.apk",
+      "bytes": 7292,
+      "sha256": "e7eb06829236fe1491ae97d66922518007d716ce22bf8b2b5aa55aa51d46c75a"
+    },
+    {
+      "file": "kmod-dsa-rtl8365mb-6.18.60-r1.apk",
+      "bytes": 18691,
+      "sha256": "22dd408d2368dde32bc99440748ffb5f25722651902da15525c22e854d03bb90"
+    },
+    {
+      "file": "kmod-dsa-rtl8366rb-6.18.60-r1.apk",
+      "bytes": 14187,
+      "sha256": "f719e1a2bbe2dfea020559741f9ba5d3870fa2023e9a2936eaa86bb91e8dffa7"
+    },
+    {
+      "file": "kmod-dsa-vsc73xx-6.18.60-r1.apk",
+      "bytes": 11886,
+      "sha256": "5b25ddd637e5853d4963585a7b41a6bdb55b377f51c64a25d9874b21b707dfa5"
+    },
+    {
+      "file": "kmod-dsa-vsc73xx-platform-6.18.60-r1.apk",
+      "bytes": 2447,
+      "sha256": "421855b5760d5f696988411814da6a08e5ba51bacf7bafc4cacdad0faf2f62c7"
+    },
+    {
+      "file": "kmod-dsa-vsc73xx-spi-6.18.60-r1.apk",
+      "bytes": 2868,
+      "sha256": "97a8b494ef928abeae2c4303f6ac8f5ff173de7fcc7a222fbd051101236b8d67"
+    },
+    {
+      "file": "kmod-dummy-6.18.60-r1.apk",
+      "bytes": 2868,
+      "sha256": "6b6e3186939ac1656d584b28791a89a81b6197cf8e221b1e08f8c343c8422c44"
+    },
+    {
+      "file": "kmod-e100-6.18.60-r1.apk",
+      "bytes": 17685,
+      "sha256": "4ca31b32e5b0255dab7526304a3ab4991d129496e9db32e4e210f6d3e292796d"
+    },
+    {
+      "file": "kmod-e1000-6.18.60-r1.apk",
+      "bytes": 55983,
+      "sha256": "02df9f0d22974405f578dc4e49870e3df87a0e41a7845987c4565186cf9523fb"
+    },
+    {
+      "file": "kmod-e1000e-6.18.60-r1.apk",
+      "bytes": 94027,
+      "sha256": "8319313194b8233a798e637979ff20e2f26133705dba0e2caed29947af8bc6f6"
+    },
+    {
+      "file": "kmod-ebtables-6.18.60-r1.apk",
+      "bytes": 22469,
+      "sha256": "48ffe40838cee7efab5a5f64c9db7e432351778a36d74842bb7e74cb885dabe4"
+    },
+    {
+      "file": "kmod-ebtables-ipv4-6.18.60-r1.apk",
+      "bytes": 5369,
+      "sha256": "2eff10c0f53637c1367db35a66e48b974ee7395c8181a9fdc9effa7a7669d9f3"
+    },
+    {
+      "file": "kmod-ebtables-ipv6-6.18.60-r1.apk",
+      "bytes": 2518,
+      "sha256": "87803e7b1e4937f4afcdb9cf3fe34bad842978cfe024e0de62f602e72a406d5f"
+    },
+    {
+      "file": "kmod-ebtables-watchers-6.18.60-r1.apk",
+      "bytes": 4155,
+      "sha256": "5ede33a5a06f446ab77e570ebe4e4e3982a6cabf94f01269125b807db7d4e56f"
+    },
+    {
+      "file": "kmod-eeprom-93cx6-6.18.60-r1.apk",
+      "bytes": 2686,
+      "sha256": "8a181b8d84cace3bba72cd211f4341c06f5e4316c2fa886f37ef02cb4e50bf7c"
+    },
+    {
+      "file": "kmod-eeprom-at24-6.18.60-r1.apk",
+      "bytes": 6431,
+      "sha256": "0d5c5568fd492aeac0a063dca2c96af4d130d96b5dcaa749fafdd7d5ee302cd6"
+    },
+    {
+      "file": "kmod-eeprom-at25-6.18.60-r1.apk",
+      "bytes": 5244,
+      "sha256": "b1626ecb7bc1a2e30685edbb5737b01ef149593a7142359ffe63818e5cd3c4e8"
+    },
+    {
+      "file": "kmod-enc28j60-6.18.60-r1.apk",
+      "bytes": 15783,
+      "sha256": "07b279972add5ce52ac92fea6a3004607829535cf852f804e7342f571704e5f2"
+    },
+    {
+      "file": "kmod-et131x-6.18.60-r1.apk",
+      "bytes": 17753,
+      "sha256": "8d5bac79abb145b3b9ad495b2a4db5bacb137c9a02d07a20c4a0f76587954f8d"
+    },
+    {
+      "file": "kmod-ethoc-6.18.60-r1.apk",
+      "bytes": 10139,
+      "sha256": "d5802f4a5e761aace8aa4f2510b695d96c3f5e0c80cd711a30a54d6bcccfac1c"
+    },
+    {
+      "file": "kmod-fakelb-6.18.60-r1.apk",
+      "bytes": 3878,
+      "sha256": "266c6bd679ec55c42db46ff43582143042af7cd740126f6cfdeda172be9dd265"
+    },
+    {
+      "file": "kmod-firewire-6.18.60-r1.apk",
+      "bytes": 34490,
+      "sha256": "73fdf370b9076f0db2747a37f25cf0d459ab3a95f3bd57c56b61ed392c1e85ed"
+    },
+    {
+      "file": "kmod-firewire-net-6.18.60-r1.apk",
+      "bytes": 9758,
+      "sha256": "db10da14f6515cd45bf2a9b6adf1d5af2ddb382f09fbc4ec30a8144620a50d9a"
+    },
+    {
+      "file": "kmod-firewire-ohci-6.18.60-r1.apk",
+      "bytes": 18534,
+      "sha256": "fb05ec7eccbd204e54055e7a8bb3b100871b023648c2513b90537101dc10f91f"
+    },
+    {
+      "file": "kmod-firewire-sbp2-6.18.60-r1.apk",
+      "bytes": 9707,
+      "sha256": "1ddb95d53486cae0017f0aef36021ec99cf38878f71f2db500eda35a028d1409"
+    },
+    {
+      "file": "kmod-fixed-phy-6.18.60-r1.apk",
+      "bytes": 947,
+      "sha256": "4430dfe8c4b59c6c8f0d23a6ba2c4bb0500c7681ab1f7f5e062c332c153fbb67"
+    },
+    {
+      "file": "kmod-forcedeth-6.18.60-r1.apk",
+      "bytes": 30480,
+      "sha256": "fb3c27637e8c6a244f9ed65f931bed5795aac0ff4289e2cc841ee2064d7bcbbe"
+    },
+    {
+      "file": "kmod-fou-6.18.60-r1.apk",
+      "bytes": 9815,
+      "sha256": "7ff0db694d0062f49205897afa40017fc5f1330107e8c6346f026fccccc69923"
+    },
+    {
+      "file": "kmod-fou6-6.18.60-r1.apk",
+      "bytes": 2778,
+      "sha256": "595895b51a0c435a3f4f12d8664adbebc38469e38756372e7a814e168298a344"
+    },
+    {
+      "file": "kmod-fs-9p-6.18.60-r1.apk",
+      "bytes": 22696,
+      "sha256": "9914f4ea89e56d4b316ba2666c2e391c79041bea8778de326fb73942a1609be3"
+    },
+    {
+      "file": "kmod-fs-afs-6.18.60-r1.apk",
+      "bytes": 98476,
+      "sha256": "c8749d1d34e8a69c470ff9eacf758f5971102fda211112a6dd07f513b7b0058b"
+    },
+    {
+      "file": "kmod-fs-autofs4-6.18.60-r1.apk",
+      "bytes": 17492,
+      "sha256": "0565b2aaef1f8d01e77e6d288c3a3f10e3eafda20430526dc22354c786650419"
+    },
+    {
+      "file": "kmod-fs-btrfs-6.18.60-r1.apk",
+      "bytes": 591133,
+      "sha256": "26b9885efa5bceb4d4dc65d0b64970c23aca149305c5ab7c07387798a139469e"
+    },
+    {
+      "file": "kmod-fs-cachefiles-6.18.60-r1.apk",
+      "bytes": 20094,
+      "sha256": "bbd16d57cd4e79d4e517bcf590b267ba53e0f55af392628360ccb33f8c279b98"
+    },
+    {
+      "file": "kmod-fs-cifs-6.18.60-r1.apk",
+      "bytes": 273502,
+      "sha256": "b2b93cb69f79193f9151305ceb6be87fcdefa6c302644939ce4774724013612a"
+    },
+    {
+      "file": "kmod-fs-configfs-6.18.60-r1.apk",
+      "bytes": 18323,
+      "sha256": "aa8b817af7c931c6632b1b921c5413089df315274adb0dd5d4cde5075183ecc0"
+    },
+    {
+      "file": "kmod-fs-cramfs-6.18.60-r1.apk",
+      "bytes": 6239,
+      "sha256": "784243f5f614a8cc4d07a77e6f505c62a3884160b983fa768e14430d1693dc58"
+    },
+    {
+      "file": "kmod-fs-exfat-6.18.60-r1.apk",
+      "bytes": 42926,
+      "sha256": "2dbbe402ea846542de6ebd934c298c1f117827db97079086469807da689df79a"
+    },
+    {
+      "file": "kmod-fs-exportfs-6.18.60-r1.apk",
+      "bytes": 941,
+      "sha256": "c84e6607a65b85d240a0d4e8da013715406ed976e22797a179795d1c105aaf10"
+    },
+    {
+      "file": "kmod-fs-ext4-6.18.60-r1.apk",
+      "bytes": 306396,
+      "sha256": "7eebd3951596738eb88fc59f658b70e0d1b4de2d7d8f2215ecbf203facf7cd63"
+    },
+    {
+      "file": "kmod-fs-f2fs-6.18.60-r1.apk",
+      "bytes": 227586,
+      "sha256": "989f2ebc04ee92a3836b79b35931afce9054fb80927da1f4f33a5ad629814cae"
+    },
+    {
+      "file": "kmod-fs-hfs-6.18.60-r1.apk",
+      "bytes": 30780,
+      "sha256": "74a7e72cdcdd51355ef3f4671d0cdce95794115a0326a5d67ddfa92cf069e104"
+    },
+    {
+      "file": "kmod-fs-hfsplus-6.18.60-r1.apk",
+      "bytes": 57248,
+      "sha256": "dce5539bad38a5df6195cf5cdac9eeb1fa9dad343bd9193a318fa7bd88e5d331"
+    },
+    {
+      "file": "kmod-fs-isofs-6.18.60-r1.apk",
+      "bytes": 16752,
+      "sha256": "82f385fb973be0b2fb75cec6750b8a9536c99e58f4254cca7988553ca1652a93"
+    },
+    {
+      "file": "kmod-fs-jfs-6.18.60-r1.apk",
+      "bytes": 92306,
+      "sha256": "d4590a8a071876a183ff7af5273d355b6a327eac27f5d32e43e5167f66ababf1"
+    },
+    {
+      "file": "kmod-fs-ksmbd-6.18.60-r1.apk",
+      "bytes": 120443,
+      "sha256": "2ab424a75baf2bd8825b73260a0d2f738243f1bc80485eb74133d33e0ef809d1"
+    },
+    {
+      "file": "kmod-fs-minix-6.18.60-r1.apk",
+      "bytes": 16458,
+      "sha256": "5892378493676d704ba0e43130187cb4ff4042ee07abf5e4aa83fd1d9956e27b"
+    },
+    {
+      "file": "kmod-fs-msdos-6.18.60-r1.apk",
+      "bytes": 5984,
+      "sha256": "dae96b730085daa5e308eef98cbbd9c7d22b92d1b75f2ecd414a2f6a5d53465d"
+    },
+    {
+      "file": "kmod-fs-netfs-6.18.60-r1.apk",
+      "bytes": 49151,
+      "sha256": "3ea52c9b0b3c1ec03f65b62ad1238c37b4e64b329f6b0a224702c64e5ac2c2ee"
+    },
+    {
+      "file": "kmod-fs-nfs-6.18.60-r1.apk",
+      "bytes": 93765,
+      "sha256": "281afefd2b6c6f8c29b8a545e36b1887b87f2172cf5da17d17f6f24a312bc502"
+    },
+    {
+      "file": "kmod-fs-nfs-common-6.18.60-r1.apk",
+      "bytes": 163752,
+      "sha256": "54cfbc395e4f0a293d9c5e43b72ae3407b4387df0a7ab3bf748180c9d99df3ba"
+    },
+    {
+      "file": "kmod-fs-nfs-common-rpcsec-6.18.60-r1.apk",
+      "bytes": 38342,
+      "sha256": "2fb77e8ca143a9edb18694b1e56d70259684b3082d63728bab0056848456c197"
+    },
+    {
+      "file": "kmod-fs-nfs-v3-6.18.60-r1.apk",
+      "bytes": 12073,
+      "sha256": "db17e069d447bf428f3922cbb489e1062191614c202bddeee33d1fe696d980bb"
+    },
+    {
+      "file": "kmod-fs-nfs-v4-6.18.60-r1.apk",
+      "bytes": 178531,
+      "sha256": "5389258b32ccdf09369d237a619be7ced9e2d12eebc5f90e5b75d24b5a747d1b"
+    },
+    {
+      "file": "kmod-fs-nfsd-6.18.60-r1.apk",
+      "bytes": 159727,
+      "sha256": "48f4a9d71346703d193ff45aee0a36e2dd42a25568233e4dd0503f03f9d28728"
+    },
+    {
+      "file": "kmod-fs-nilfs2-6.18.60-r1.apk",
+      "bytes": 91218,
+      "sha256": "0c0187af981bca019173eac4ed3443c3e96cbca891f9142c432101c664feac7d"
+    },
+    {
+      "file": "kmod-fs-ntfs3-6.18.60-r1.apk",
+      "bytes": 120428,
+      "sha256": "40eb9c5c7dd7d30cd33481b8def0c3688e023fe74b89f1ca7e08c08463fd7e31"
+    },
+    {
+      "file": "kmod-fs-smbfs-common-6.18.60-r1.apk",
+      "bytes": 3520,
+      "sha256": "04074092caabb5bf756ef0a12be2138007dac5e452bb6e6757bc9db736fbee82"
+    },
+    {
+      "file": "kmod-fs-squashfs-6.18.60-r1.apk",
+      "bytes": 936,
+      "sha256": "2dfa70add76e32f5864bc975242151ed325dd4f277a59028402693ef71ede333"
+    },
+    {
+      "file": "kmod-fs-udf-6.18.60-r1.apk",
+      "bytes": 48466,
+      "sha256": "4d4034af8c0e9a50d70f419585349fb724ad0bfb7f3705df2710be6397e59343"
+    },
+    {
+      "file": "kmod-fs-vfat-6.18.60-r1.apk",
+      "bytes": 47072,
+      "sha256": "e762d2b1ddc6a10d3a1d81b7ecdd0b6f75355f95b1494af230dee9f1f2af7f8c"
+    },
+    {
+      "file": "kmod-fs-xfs-6.18.60-r1.apk",
+      "bytes": 411017,
+      "sha256": "f356bf2c2c065247cb959992485bb6d44f746ae012fc7878b7cb80c5b82bf905"
+    },
+    {
+      "file": "kmod-fuse-6.18.60-r1.apk",
+      "bytes": 64454,
+      "sha256": "588af20e6db1c6ccf13b623faab8f58d97f8214e0ca374a91c516a7a3fa61ad0"
+    },
+    {
+      "file": "kmod-geneve-6.18.60-r1.apk",
+      "bytes": 15881,
+      "sha256": "14c3c60fc413d1fe3447712058935533939d38dd4f2cdaf4b8287581bf7d9784"
+    },
+    {
+      "file": "kmod-google-firmware-6.18.60-r1.apk",
+      "bytes": 6897,
+      "sha256": "f2adc36b5fa58010a7c3abf466393e5f68aef3e301175b7b41512f39640142cc"
+    },
+    {
+      "file": "kmod-gpio-beeper-6.18.60-r1.apk",
+      "bytes": 2329,
+      "sha256": "4d78d15a2074508dfe2c25a52e019f5e8db66e3407b78a61f94d4f97fa0ee311"
+    },
+    {
+      "file": "kmod-gpio-button-hotplug-6.18.60-r5.apk",
+      "bytes": 6719,
+      "sha256": "b076626e475f4370ee4a8858f6eb40c91fe5c7884ca4cafbdf7c6844d9eea5c2"
+    },
+    {
+      "file": "kmod-gpio-nxp-74hc164-6.18.60-r1.apk",
+      "bytes": 3352,
+      "sha256": "bee6b6b40e79944fad50019bfa97642eb22d95aef1719c0b587f1b703b427066"
+    },
+    {
+      "file": "kmod-gpio-pca953x-6.18.60-r1.apk",
+      "bytes": 8511,
+      "sha256": "f2fc032288a6c05b598ce8b0026da58f8e29ca231400435a1f16ab0edf51b990"
+    },
+    {
+      "file": "kmod-gpio-pcf857x-6.18.60-r1.apk",
+      "bytes": 4068,
+      "sha256": "39664aecd9a5c1341bc6574a860c14ed49f8f946c4db51a6c8a36a5d051cf6b5"
+    },
+    {
+      "file": "kmod-gpio-pwm-6.18.60-r1.apk",
+      "bytes": 3173,
+      "sha256": "bede8eb4ea12dc51191d20ede0a6b141600f28a9213bd448061b061befa8956c"
+    },
+    {
+      "file": "kmod-gre-6.18.60-r1.apk",
+      "bytes": 14378,
+      "sha256": "e1cff9afd9de76ee3661b970e07583ea72b684e0a9fc991cf7f9b6e1ec20ce68"
+    },
+    {
+      "file": "kmod-gre6-6.18.60-r1.apk",
+      "bytes": 15950,
+      "sha256": "4a3a62d763b4bb73316eca63551169ae2f252ddab2a6292ec9b88ae137b7c56c"
+    },
+    {
+      "file": "kmod-hci-uart-6.18.60-r1.apk",
+      "bytes": 11636,
+      "sha256": "861640210168a6cb67d616183bbcb5f13d57513c3abf133f2fd90bbc4cf236df"
+    },
+    {
+      "file": "kmod-hfcmulti-6.18.60-r1.apk",
+      "bytes": 36205,
+      "sha256": "c894a58432898668a4e286c28ddc859b5fc4551c6688434a9fade39a556ac54f"
+    },
+    {
+      "file": "kmod-hfcpci-6.18.60-r1.apk",
+      "bytes": 17113,
+      "sha256": "2e780d4e1f04579aad4308e39d4e775748ac05a8517b8d6b39683754385e6590"
+    },
+    {
+      "file": "kmod-hid-6.18.60-r1.apk",
+      "bytes": 86105,
+      "sha256": "dfea705dc2dcfff2391109c7661c48ff13e362416fd74abc7e787a7fb8d4bdd1"
+    },
+    {
+      "file": "kmod-hid-alps-6.18.60-r1.apk",
+      "bytes": 5833,
+      "sha256": "689720d29a9aad3d082882a5edc854f0224bcc9b5af869749fe2352fc9d15d97"
+    },
+    {
+      "file": "kmod-hid-generic-6.18.60-r1.apk",
+      "bytes": 2051,
+      "sha256": "f8e552b5109b58ad7c17e62e8e4d7d35065ee71cb479547b2b3ab26739adc508"
+    },
+    {
+      "file": "kmod-hwmon-ad7418-6.18.60-r1.apk",
+      "bytes": 3612,
+      "sha256": "1ebeed995e1947741edb490883aa03a10903edf33d50268f3b447acb0c712af1"
+    },
+    {
+      "file": "kmod-hwmon-adcxx-6.18.60-r1.apk",
+      "bytes": 3551,
+      "sha256": "e7151850706f75d58a43f6b0d5864bd9659c24eeae4a78d00b2e66442d6f8a3b"
+    },
+    {
+      "file": "kmod-hwmon-adt7410-6.18.60-r1.apk",
+      "bytes": 4406,
+      "sha256": "9cbefc99df750ae46b3d265a410fbabc5c1b902e493ddf361f3f6f1764b9fb49"
+    },
+    {
+      "file": "kmod-hwmon-adt7475-6.18.60-r1.apk",
+      "bytes": 13150,
+      "sha256": "5783063d790f4680b55ea44049a33903bbf55d29caf50212773374a233f8cfdd"
+    },
+    {
+      "file": "kmod-hwmon-core-6.18.60-r1.apk",
+      "bytes": 9012,
+      "sha256": "fa595e562d90916fcda43f9651a97286a70c13633ab5d19dbcbfe7a4efd63bf5"
+    },
+    {
+      "file": "kmod-hwmon-dme1737-6.18.60-r1.apk",
+      "bytes": 15908,
+      "sha256": "460958e04545c686273e579760d3394de9f3579002531c8072ab8774d135f0c7"
+    },
+    {
+      "file": "kmod-hwmon-drivetemp-6.18.60-r1.apk",
+      "bytes": 3746,
+      "sha256": "50a7ea249b4493ffa79d0cb4a3b0ad13e7453333b90393a26668a878039dee50"
+    },
+    {
+      "file": "kmod-hwmon-emc2305-6.18.60-r1.apk",
+      "bytes": 4760,
+      "sha256": "031793b4a86249d37fd5db8d465cf47deb7224fe9b45ef24c422b0d3c056b64f"
+    },
+    {
+      "file": "kmod-hwmon-g762-6.18.60-r1.apk",
+      "bytes": 5095,
+      "sha256": "d79a400fd96e933ff7183e4bfd0011b94864ea2bca8accfb8d4bdea2a9e61e58"
+    },
+    {
+      "file": "kmod-hwmon-gpiofan-6.18.60-r1.apk",
+      "bytes": 5194,
+      "sha256": "f68f9efc7f0235183fd887a4f251be57afc32464f9eb445746661821fb3ad758"
+    },
+    {
+      "file": "kmod-hwmon-gsc-6.18.60-r1.apk",
+      "bytes": 6467,
+      "sha256": "ff810a66a55388ca015b3abb1db220aacbba2d37bf940335618199dd596bcbff"
+    },
+    {
+      "file": "kmod-hwmon-ina209-6.18.60-r1.apk",
+      "bytes": 4724,
+      "sha256": "8d52985cf64528a32ec376369c84d2afc362afe96dee910671316a2549d3bc3c"
+    },
+    {
+      "file": "kmod-hwmon-ina2xx-6.18.60-r1.apk",
+      "bytes": 6004,
+      "sha256": "73d37ea108fa69e984ac795fdd12bb177594d78f2cc7cf794f6677a8dbb713e1"
+    },
+    {
+      "file": "kmod-hwmon-it87-6.18.60-r1.apk",
+      "bytes": 19312,
+      "sha256": "6dea7bc4cf8bb6ea709a24ed3a134aefd4afe637bc638efef73d5bb591ae79f5"
+    },
+    {
+      "file": "kmod-hwmon-jc42-6.18.60-r1.apk",
+      "bytes": 3905,
+      "sha256": "6b3871d68c9bb80686835fbbd893c3b941dafe7a19dd82be3d6507bc47e89ee2"
+    },
+    {
+      "file": "kmod-hwmon-lm63-6.18.60-r1.apk",
+      "bytes": 8066,
+      "sha256": "83ac8f4c42cdc086541a43ad8a966f8388c09348006699da3d488489b87effdb"
+    },
+    {
+      "file": "kmod-hwmon-lm70-6.18.60-r1.apk",
+      "bytes": 2693,
+      "sha256": "35422d1dcec3ebcde1a441b48bf5f56ca872aa021412f75056aa976a3d62da70"
+    },
+    {
+      "file": "kmod-hwmon-lm75-6.18.60-r1.apk",
+      "bytes": 5685,
+      "sha256": "1b0787dc31d5363f095a98377a2923d64ecd65b47d5f237ed2827a69290cab67"
+    },
+    {
+      "file": "kmod-hwmon-lm77-6.18.60-r1.apk",
+      "bytes": 3656,
+      "sha256": "5a67534155757bc360bebdfd791947168b88c08324873156ae8c027863ca0185"
+    },
+    {
+      "file": "kmod-hwmon-lm85-6.18.60-r1.apk",
+      "bytes": 10024,
+      "sha256": "80a75146a1b77501319f782fc6f9d4c5a2088e04a841575ab35f136f0166d70c"
+    },
+    {
+      "file": "kmod-hwmon-lm90-6.18.60-r1.apk",
+      "bytes": 13346,
+      "sha256": "40aced20994e3172098462bcb2a1992e0705d4eefa665818087ca5637277b921"
+    },
+    {
+      "file": "kmod-hwmon-lm92-6.18.60-r1.apk",
+      "bytes": 3542,
+      "sha256": "40edcefc8e58f338d48a7b580a13afcd256b0f99f772239dc799d223e597bc15"
+    },
+    {
+      "file": "kmod-hwmon-lm95241-6.18.60-r1.apk",
+      "bytes": 3471,
+      "sha256": "01ba8b7c54efad554117bcaf80a0de548ea19865f59d63e022ea48435ec66236"
+    },
+    {
+      "file": "kmod-hwmon-ltc4151-6.18.60-r1.apk",
+      "bytes": 2783,
+      "sha256": "d53f5a35aea37ad9c6a12e5ae104b94613807a8dc6924326fe7ae355434ade98"
+    },
+    {
+      "file": "kmod-hwmon-max6697-6.18.60-r1.apk",
+      "bytes": 4572,
+      "sha256": "a7181d819625912dc27b6ad6020d1b94b3e94d2e853002245a03c20d3cc5083c"
+    },
+    {
+      "file": "kmod-hwmon-mcp3021-6.18.60-r1.apk",
+      "bytes": 2546,
+      "sha256": "af750d9ff4ea2d97cfd1972f759b12ad8479dcbb043a313532912d98f7ff4dcf"
+    },
+    {
+      "file": "kmod-hwmon-nct7802-6.18.60-r1.apk",
+      "bytes": 8846,
+      "sha256": "a096e25fedbddac096c89aa1d9ff20ee4bb6373d54d0caa899859ea2727e9554"
+    },
+    {
+      "file": "kmod-hwmon-pwmfan-6.18.60-r1.apk",
+      "bytes": 5622,
+      "sha256": "2cb1d883655c1d3b62f3f2951ec4ef677e6af49b070297dd7816c9a53db57d04"
+    },
+    {
+      "file": "kmod-hwmon-sch5627-6.18.60-r1.apk",
+      "bytes": 8212,
+      "sha256": "0a033f7e2776cd5324f61932ba477137b03023a61c9547a18b2b27e3dbd8b748"
+    },
+    {
+      "file": "kmod-hwmon-sht21-6.18.60-r1.apk",
+      "bytes": 3107,
+      "sha256": "75faff6360ad87f446c2c2c0507e6dea17b1522e9692ee3c229f89652ab89303"
+    },
+    {
+      "file": "kmod-hwmon-sht3x-6.18.60-r1.apk",
+      "bytes": 4864,
+      "sha256": "e4bdc9d68d9c3f5e627bec534524296113f55cbd68f964a04e0ff2e40029cd95"
+    },
+    {
+      "file": "kmod-hwmon-tc654-6.18.60-r1.apk",
+      "bytes": 3892,
+      "sha256": "71fce9c85e95c9762a32754f9ce4a7022642dc34c7d85f1d5b0f6d410ef4b03c"
+    },
+    {
+      "file": "kmod-hwmon-tmp102-6.18.60-r1.apk",
+      "bytes": 3224,
+      "sha256": "e2937fd39faf9bd0703de3affe7b132b99a9e88bc4fd21f35901a84936e05dcd"
+    },
+    {
+      "file": "kmod-hwmon-tmp103-6.18.60-r1.apk",
+      "bytes": 2590,
+      "sha256": "1710405a9becc597b22b312697fd7adc923c27078ddb4e77ca6fe2fa74e72f5a"
+    },
+    {
+      "file": "kmod-hwmon-tmp421-6.18.60-r1.apk",
+      "bytes": 4413,
+      "sha256": "a6699ef500606d7c05edf44a9748b72c7e52129c9a84df944de52ed9fe93e0b7"
+    },
+    {
+      "file": "kmod-hwmon-tps23861-6.18.60-r1.apk",
+      "bytes": 4165,
+      "sha256": "941772d4b0dcd246313ffb243e0ec157e16e2f304313e3ae47ff19f23533cb51"
+    },
+    {
+      "file": "kmod-hwmon-vid-6.18.60-r1.apk",
+      "bytes": 2285,
+      "sha256": "919dda493f6e8785ab0590bb9a8dda2f7c951bd7327f21add65df120b6e182df"
+    },
+    {
+      "file": "kmod-hwmon-w83793-6.18.60-r1.apk",
+      "bytes": 17141,
+      "sha256": "22f4d609ff1f64eb13f25a0d8ebe5770fff083af9f260a825f8c1e510d88662d"
+    },
+    {
+      "file": "kmod-i2c-algo-bit-6.18.60-r1.apk",
+      "bytes": 4534,
+      "sha256": "7a3309e4aebfffbf7f6fdb608ce04a4596dde6fd4977bc1269421ad2fa2d80c1"
+    },
+    {
+      "file": "kmod-i2c-algo-pca-6.18.60-r1.apk",
+      "bytes": 4746,
+      "sha256": "379c2c474aaaf43a7d0610b8b238dada19591c1e3566035c37e4a6a92844b4c8"
+    },
+    {
+      "file": "kmod-i2c-algo-pcf-6.18.60-r1.apk",
+      "bytes": 4065,
+      "sha256": "7c5eeb696abbcd45034b5ccd45ef7eebfe85356fbb252daff0cdad4e6c4c7429"
+    },
+    {
+      "file": "kmod-i2c-ccgs-ucsi-6.18.60-r1.apk",
+      "bytes": 1780,
+      "sha256": "770385d200e2de0b06884fcee0602fe945ef71325617568782907d4183699a5e"
+    },
+    {
+      "file": "kmod-i2c-core-6.18.60-r1.apk",
+      "bytes": 29081,
+      "sha256": "152e01211ebf8e1363d48cb87f82e1b033f360bbbbf7a452f6fa4d68bf546a6c"
+    },
+    {
+      "file": "kmod-i2c-designware-core-6.18.60-r1.apk",
+      "bytes": 10174,
+      "sha256": "20ffc628df15e429a2cbeca6dce86b9d586926fcf122b853f639f13c0f6d7395"
+    },
+    {
+      "file": "kmod-i2c-designware-pci-6.18.60-r1.apk",
+      "bytes": 3625,
+      "sha256": "ac6b213d715a38f4074d0ba908553a63cb79bfbd896b323f932e5b654a2ac90d"
+    },
+    {
+      "file": "kmod-i2c-designware-platform-6.18.60-r1.apk",
+      "bytes": 4002,
+      "sha256": "0676d167286342327725e49ddd286f0a24f366fda00fec70b40273ef2314ced0"
+    },
+    {
+      "file": "kmod-i2c-gpio-6.18.60-r1.apk",
+      "bytes": 3600,
+      "sha256": "12e38fb0e7ba7fb2705ba5bd63afc2c442c08ec40f09bf6325a00fbd9c3e621c"
+    },
+    {
+      "file": "kmod-i2c-mux-6.18.60-r1.apk",
+      "bytes": 4129,
+      "sha256": "39f299b6726b60ecdaa7b206f8d40e5bc836d21319e361d5b1ff7b98cc3b599a"
+    },
+    {
+      "file": "kmod-i2c-mux-gpio-6.18.60-r1.apk",
+      "bytes": 3531,
+      "sha256": "ed947db107cc01bfed19b3e966673523b8d909a1c45b287485ad2b3b6d4d6c14"
+    },
+    {
+      "file": "kmod-i2c-mux-pca9541-6.18.60-r1.apk",
+      "bytes": 3132,
+      "sha256": "5317b48d1f7767989b37ea0c381ab39c5cc459cf8d78a992844c422a383aa7e8"
+    },
+    {
+      "file": "kmod-i2c-mux-pca954x-6.18.60-r1.apk",
+      "bytes": 5506,
+      "sha256": "6ddef18533ae0c71d3c14818c705e09c20882144fbb7d4f01af8cddfbcfd533e"
+    },
+    {
+      "file": "kmod-i2c-mux-pinctrl-6.18.60-r1.apk",
+      "bytes": 3042,
+      "sha256": "7fa7fbd5640aff11f201c8290bf179c2f58af57a85483eee6b061e4050bc5dfd"
+    },
+    {
+      "file": "kmod-i2c-mux-reg-6.18.60-r1.apk",
+      "bytes": 3440,
+      "sha256": "3500ecc58c3b959c6e3d03804523e37e21997c02cf2d78d3fb075d19f2733aad"
+    },
+    {
+      "file": "kmod-i2c-smbus-6.18.60-r1.apk",
+      "bytes": 3559,
+      "sha256": "ff2e84d12a34d0207ce2d72a85a93f5ec80ec864939ac630fac3df5bbb9e9728"
+    },
+    {
+      "file": "kmod-i2c-tiny-usb-6.18.60-r1.apk",
+      "bytes": 3429,
+      "sha256": "bff5f944fcf75e8b89ae9bf0784561cece3e2b82697748bff5b23173b7d224ff"
+    },
+    {
+      "file": "kmod-i40e-6.18.60-r1.apk",
+      "bytes": 182220,
+      "sha256": "0a8a3d2719c1496fd029436442f99e7a52d1edd49b93ac6f8d333f55a7ab97c3"
+    },
+    {
+      "file": "kmod-i6300esb-wdt-6.18.60-r1.apk",
+      "bytes": 3268,
+      "sha256": "3f09e4867b43fc4476383bb26c82c5ee753bbc0d53c53558102aa5c4152c4f63"
+    },
+    {
+      "file": "kmod-iavf-6.18.60-r1.apk",
+      "bytes": 63352,
+      "sha256": "af582eb61672ce1e0ed8c51e506de5891c45ebcbed429a01fbb21d43028d0f43"
+    },
+    {
+      "file": "kmod-ice-6.18.60-r1.apk",
+      "bytes": 321004,
+      "sha256": "6c5d576ce65945a7957552cf8502fb3eb7db2300f33f0357ab36ae4fd440b81d"
+    },
+    {
+      "file": "kmod-ieee802154-6.18.60-r1.apk",
+      "bytes": 31790,
+      "sha256": "dc7624a3c28f527e37594e13c54ec68eadbc70dcff91eef402a70347b776800a"
+    },
+    {
+      "file": "kmod-ieee802154-6lowpan-6.18.60-r1.apk",
+      "bytes": 8814,
+      "sha256": "55ad696cfdfd4158b680074e855ba2b057363aa3c51f1a6d96ea23cd6e04f34b"
+    },
+    {
+      "file": "kmod-ifb-6.18.60-r1.apk",
+      "bytes": 4304,
+      "sha256": "033bf4f2d3008dcb1ddcb0e3c3da4e585a0617135108d5d579677ba0bf32f137"
+    },
+    {
+      "file": "kmod-igb-6.18.60-r1.apk",
+      "bytes": 90552,
+      "sha256": "c0da184732b070921a7bddd52019c34596ed5468d2cd0660fe0d930da95ddcd8"
+    },
+    {
+      "file": "kmod-igc-6.18.60-r1.apk",
+      "bytes": 62510,
+      "sha256": "347bf1b603166d613fc60535a3e91b96eea7f7f3a16039629d2a7cfb15e2c710"
+    },
+    {
+      "file": "kmod-iio-ad799x-6.18.60-r1.apk",
+      "bytes": 5356,
+      "sha256": "fdf44bde13977ae2873a0db99b1b8bba81aa6819e86a3eef79573e1b618f102e"
+    },
+    {
+      "file": "kmod-iio-ads1015-6.18.60-r1.apk",
+      "bytes": 6935,
+      "sha256": "4d5fd674f2591761ac2b1fd515ddc6a3d120c77e7996b996f4030fa050a76840"
+    },
+    {
+      "file": "kmod-iio-am2315-6.18.60-r1.apk",
+      "bytes": 3195,
+      "sha256": "60e096e7de92c1835039a6af4de2afc21c54040215e5cd61ccdeea71d9dbf1ef"
+    },
+    {
+      "file": "kmod-iio-bh1750-6.18.60-r1.apk",
+      "bytes": 3408,
+      "sha256": "3e9e4465e25f6e238192b08d13d050d565d84a39567f7a01f7119fe92949f523"
+    },
+    {
+      "file": "kmod-iio-bme680-6.18.60-r1.apk",
+      "bytes": 7428,
+      "sha256": "aaa81af02b98758c06759f8bbae4e066716a4fd8699b614eafe49d8eef1cbd09"
+    },
+    {
+      "file": "kmod-iio-bme680-i2c-6.18.60-r1.apk",
+      "bytes": 2139,
+      "sha256": "32dda881c56bff69ce9c448a9ddcb68fc7f211d71e78649ba8e4657db585f989"
+    },
+    {
+      "file": "kmod-iio-bme680-spi-6.18.60-r1.apk",
+      "bytes": 2757,
+      "sha256": "c2ecef0f266df76a99f5791ca54e232cb12a62684ddafe606a654398cd0b77a8"
+    },
+    {
+      "file": "kmod-iio-bmp280-6.18.60-r1.apk",
+      "bytes": 16029,
+      "sha256": "a8bbd977c34128b7d0f8e8a9ae351061cab6eab6f613b9bf12b09fd3d54734da"
+    },
+    {
+      "file": "kmod-iio-bmp280-i2c-6.18.60-r1.apk",
+      "bytes": 2411,
+      "sha256": "20105207d6b8a562a9a5102b9e8abadbfeb5558c26941b0ad98ee00064ce657c"
+    },
+    {
+      "file": "kmod-iio-bmp280-spi-6.18.60-r1.apk",
+      "bytes": 2726,
+      "sha256": "c75df163e3f93c37913bde54aeb664c7f311dc261fe47ec177e5ef3fb4999955"
+    },
+    {
+      "file": "kmod-iio-ccs811-6.18.60-r1.apk",
+      "bytes": 4550,
+      "sha256": "39bf149619d6312c9c2cf6bdd46362e583da37c688d404ccaa3d42ff621655ca"
+    },
+    {
+      "file": "kmod-iio-core-6.18.60-r1.apk",
+      "bytes": 38522,
+      "sha256": "f29ba3992b289b228da13cd39ee9473084e7f3fb87da908aba7b007ff75d9c3b"
+    },
+    {
+      "file": "kmod-iio-dht11-6.18.60-r1.apk",
+      "bytes": 3671,
+      "sha256": "267ef1994427374e6e4e794f29f0d25c65da86bf248b80cefdfb14a551a59a81"
+    },
+    {
+      "file": "kmod-iio-dps310-6.18.60-r1.apk",
+      "bytes": 4710,
+      "sha256": "ea76919dfc8d3fd4e7cd3481fa5aa9d5ba5b96a1780114e3890aff53bf54cbc3"
+    },
+    {
+      "file": "kmod-iio-fxas21002c-6.18.60-r1.apk",
+      "bytes": 6041,
+      "sha256": "eeb42bfbde13d2b508c949e43c0ed995ab59870a4ad3bac8963673d68be47af5"
+    },
+    {
+      "file": "kmod-iio-fxas21002c-i2c-6.18.60-r1.apk",
+      "bytes": 2165,
+      "sha256": "d46d61973c321caedb62f34ca56f8c7a3dc8036a825751a51cd80a63b4c73e00"
+    },
+    {
+      "file": "kmod-iio-fxas21002c-spi-6.18.60-r1.apk",
+      "bytes": 2188,
+      "sha256": "8e9d51b5c0a9dc9913b0cbf93ef57d7c072b9b10316d664c8a0c9e4486e8b7a8"
+    },
+    {
+      "file": "kmod-iio-fxos8700-6.18.60-r1.apk",
+      "bytes": 3545,
+      "sha256": "a5e4f7cc4d110262ae2c5dfd691ce926995f0489679558f004af66d5c9966f04"
+    },
+    {
+      "file": "kmod-iio-fxos8700-i2c-6.18.60-r1.apk",
+      "bytes": 2161,
+      "sha256": "6d2e419241785933f9f30adfcf98024c6ceff23aefe9ab59c981bbdbf18fdf5d"
+    },
+    {
+      "file": "kmod-iio-fxos8700-spi-6.18.60-r1.apk",
+      "bytes": 2136,
+      "sha256": "af12c5f243bbc4391922a84b1cd64a91a972e8fe835fe1e5831854476ce78b51"
+    },
+    {
+      "file": "kmod-iio-hmc5843-6.18.60-r1.apk",
+      "bytes": 5369,
+      "sha256": "668102a29b3c9d4141cdc7d10259e18b00d60a906d9644387f0bbe0e1d1b3070"
+    },
+    {
+      "file": "kmod-iio-htu21-6.18.60-r1.apk",
+      "bytes": 6443,
+      "sha256": "6ed5e8cd4255807e60c08ff73de0683d2633227a2a320c34b40faee5444bc0cf"
+    },
+    {
+      "file": "kmod-iio-kfifo-buf-6.18.60-r1.apk",
+      "bytes": 3025,
+      "sha256": "5d323f6c3aec79e0cca592e6cf34b6d20eb3d43311b2ee7624bb5894c4daea63"
+    },
+    {
+      "file": "kmod-iio-lsm6dsx-6.18.60-r1.apk",
+      "bytes": 15043,
+      "sha256": "e81de08811b8be47d6ed3bf2bba01c587d35e7fe0d3120d0be24bcbdacc32979"
+    },
+    {
+      "file": "kmod-iio-lsm6dsx-i2c-6.18.60-r1.apk",
+      "bytes": 2808,
+      "sha256": "2b0ffed8e9814761d29a33451149b89dc5e90ec29911e79756be10193abc712e"
+    },
+    {
+      "file": "kmod-iio-lsm6dsx-spi-6.18.60-r1.apk",
+      "bytes": 2724,
+      "sha256": "e6850e866bd4d54cd50ba0f622591f057d45533b387ff394bdccbcc122bccf6f"
+    },
+    {
+      "file": "kmod-iio-mcp3422-6.18.60-r1.apk",
+      "bytes": 3463,
+      "sha256": "a10d3b7d5f1c35c483bc29164e1ab23930490a0b11039ccf567608ff77ca5468"
+    },
+    {
+      "file": "kmod-iio-si7020-6.18.60-r1.apk",
+      "bytes": 3060,
+      "sha256": "e738226ead8e3716f9c8ffb33734275d820ba8dea91bfac774ebbc13efdb0a4b"
+    },
+    {
+      "file": "kmod-iio-sps30-6.18.60-r1.apk",
+      "bytes": 5337,
+      "sha256": "b6db08340c63fa8ec0e86a396ce1475867177bc4e56b49fd140b383b3250e004"
+    },
+    {
+      "file": "kmod-iio-st_accel-6.18.60-r1.apk",
+      "bytes": 9756,
+      "sha256": "91821ce335feedfea6c2c9cc7f29aeac26671b6db3c8df8b6b2bcca6bdfa4eaf"
+    },
+    {
+      "file": "kmod-iio-st_accel-i2c-6.18.60-r1.apk",
+      "bytes": 3813,
+      "sha256": "f2de1b400229615d3de8969d745f0bb8b5e9a40aa41cc72144c66540cc5c2523"
+    },
+    {
+      "file": "kmod-iio-st_accel-spi-6.18.60-r1.apk",
+      "bytes": 3875,
+      "sha256": "fed49969d5bfaec44992b6b4ed4a79268f9da5d17bceed381ff4d425a1ed84a7"
+    },
+    {
+      "file": "kmod-iio-tsl4531-6.18.60-r1.apk",
+      "bytes": 2740,
+      "sha256": "6a807820020d53f36f35a95376ab9d7a17f75bc42c90e06756fc95091f9417b0"
+    },
+    {
+      "file": "kmod-ikconfig-6.18.60-r1.apk",
+      "bytes": 50850,
+      "sha256": "753c20690cb35a97e291dea698b1c55c5f544b756e2a42ce5449f5524e418f97"
+    },
+    {
+      "file": "kmod-industrialio-buffer-cb-6.18.60-r1.apk",
+      "bytes": 2601,
+      "sha256": "16fc784f7f2ce3d8c7cad90014c27edbd31ff0dd1c90eaa7eeba45f037ccbcff"
+    },
+    {
+      "file": "kmod-industrialio-hw-consumer-6.18.60-r1.apk",
+      "bytes": 2811,
+      "sha256": "9cf89b3282098f4cc18ad5530ee3654be11e406aaa95bad4da799a333564cc99"
+    },
+    {
+      "file": "kmod-industrialio-triggered-buffer-6.18.60-r1.apk",
+      "bytes": 2289,
+      "sha256": "24bdc6a95a44a2331a85cc5e634ca4d3a6dddf76426920225ad4c1b6c741971e"
+    },
+    {
+      "file": "kmod-inet-diag-6.18.60-r1.apk",
+      "bytes": 13380,
+      "sha256": "a0ad5319e4a52eac2fb81b7ea56cd176569ac164699f211385f4801030f4c691"
+    },
+    {
+      "file": "kmod-inet-mptcp-diag-6.18.60-r1.apk",
+      "bytes": 3180,
+      "sha256": "5a7b96ed9f7ae6999bac423b403e49c3209a03e8866e1f7a0215e155ded96858"
+    },
+    {
+      "file": "kmod-input-adc-keys-6.18.60-r1.apk",
+      "bytes": 3398,
+      "sha256": "10e5e2dcaaa6d2a315ffb6ab3f97c53c45944d5aac954e329dcbf72704de477f"
+    },
+    {
+      "file": "kmod-input-core-6.18.60-r1.apk",
+      "bytes": 25957,
+      "sha256": "2b643624a94457cf082505543d7a443c77c8962eb78417261efbfad1473bb010"
+    },
+    {
+      "file": "kmod-input-evdev-6.18.60-r1.apk",
+      "bytes": 10254,
+      "sha256": "70ec6abf31d4ba73b8a68fbca1a292765935a88529d390bbd63cf3144a2fd7d1"
+    },
+    {
+      "file": "kmod-input-gpio-encoder-6.18.60-r1.apk",
+      "bytes": 3758,
+      "sha256": "330ce5d9016ac9705d4ded34021ccf5b4a650f550240586053755591accb6976"
+    },
+    {
+      "file": "kmod-input-gpio-keys-6.18.60-r1.apk",
+      "bytes": 7762,
+      "sha256": "6e00b9b5f3fc2d7f023db2277eca0a400b61f6dbfad6e31ff83f089124c1a2fe"
+    },
+    {
+      "file": "kmod-input-gpio-keys-polled-6.18.60-r1.apk",
+      "bytes": 4723,
+      "sha256": "39310bb5438343e647aeda59b967c8b5a7c653e8cb80c72daf221c6b0e7e6cf1"
+    },
+    {
+      "file": "kmod-input-joydev-6.18.60-r1.apk",
+      "bytes": 8515,
+      "sha256": "73568c35301ac351e37a01cdebf955df9a7f5e7ce7a38365232493319cd37397"
+    },
+    {
+      "file": "kmod-input-leds-6.18.60-r1.apk",
+      "bytes": 3016,
+      "sha256": "a4002184e306ba4f1339050624c52c606ae4f04736fb7680195f930a80a24c3e"
+    },
+    {
+      "file": "kmod-input-matrix-keypad-6.18.60-r1.apk",
+      "bytes": 5005,
+      "sha256": "d89b7c363aa301bac312bb18fe4cdbf5017e6d187ba5edf713c96665cfc09554"
+    },
+    {
+      "file": "kmod-input-matrixkmap-6.18.60-r1.apk",
+      "bytes": 2837,
+      "sha256": "af866156a10aea4a581820907090106c013e85c36f512ec68ef6be1d266ea183"
+    },
+    {
+      "file": "kmod-input-mouse-ps2-6.18.60-r1.apk",
+      "bytes": 55948,
+      "sha256": "a059839176ff16644169bfa28bc071b1ab811e5e6904e5008f31999e42cf1054"
+    },
+    {
+      "file": "kmod-input-serio-6.18.60-r1.apk",
+      "bytes": 8172,
+      "sha256": "c8ee87adbb4312de0fb7cbe6c61e5a3355fe13f43e8f15446d49f16ab9ab0f5f"
+    },
+    {
+      "file": "kmod-input-serio-libps2-6.18.60-r1.apk",
+      "bytes": 4679,
+      "sha256": "360f4c62c5bf40ea733be6ec91b93d4881df8e554ed9f2c9d290852a5cc76aef"
+    },
+    {
+      "file": "kmod-input-touchscreen-ads7846-6.18.60-r1.apk",
+      "bytes": 8260,
+      "sha256": "402b9010f816d5a69199cd4e73d71458e3c7cffead0be065eb4cf2c5af8e46e0"
+    },
+    {
+      "file": "kmod-input-touchscreen-edt-ft5x06-6.18.60-r1.apk",
+      "bytes": 9979,
+      "sha256": "e8285cc4e2b89d735f3219f4f7e00eb0c8aebb05411d6f3024d0bec6e0e2c228"
+    },
+    {
+      "file": "kmod-input-uinput-6.18.60-r1.apk",
+      "bytes": 7865,
+      "sha256": "54870ac578a920d27a80d48651e8f21cfdf52b15ecdb7b99cf452231de9930b6"
+    },
+    {
+      "file": "kmod-iosched-bfq-6.18.60-r1.apk",
+      "bytes": 29703,
+      "sha256": "c95be0024af0b33d190493cbf20eab900fff4413111565adde244f995d0c5724"
+    },
+    {
+      "file": "kmod-ip-vti-6.18.60-r1.apk",
+      "bytes": 6264,
+      "sha256": "40a5ec4e62cb8c511328cdc12b431a7fb13ed4da87f4f57e93924721d5d7f3c5"
+    },
+    {
+      "file": "kmod-ip6-tunnel-6.18.60-r1.apk",
+      "bytes": 19647,
+      "sha256": "782f37b3809178ea413bcf48f6a2f83baa3419633053446487e6617ab1f18931"
+    },
+    {
+      "file": "kmod-ip6-vti-6.18.60-r1.apk",
+      "bytes": 9147,
+      "sha256": "3c04523d44b66890f770b739cb47dde809994951b7b57096f69532fc9c514438"
+    },
+    {
+      "file": "kmod-ip6tables-6.18.60-r1.apk",
+      "bytes": 4145,
+      "sha256": "552a725c558d2739274cc4742ae13cadd38ab2c827bfe8d562448fb076286006"
+    },
+    {
+      "file": "kmod-ip6tables-extra-6.18.60-r1.apk",
+      "bytes": 6339,
+      "sha256": "6b043dc11959a258289364df6daef4dadef2df69436966cbe91490a24d37b165"
+    },
+    {
+      "file": "kmod-ipip-6.18.60-r1.apk",
+      "bytes": 5234,
+      "sha256": "aeab04cb23c74694c9a4b829c4bc39567b9ec47d006d2e65bbc39f5c0c80e954"
+    },
+    {
+      "file": "kmod-ipoa-6.18.60-r1.apk",
+      "bytes": 8099,
+      "sha256": "05d49a7df181ba1175dbea46039c5a1d2cc92d719d910cf19078e9eefb35bb40"
+    },
+    {
+      "file": "kmod-ipsec-6.18.60-r1.apk",
+      "bytes": 42038,
+      "sha256": "79e974ca700b140cab9f44b8e51c113a8a676eb514b2b9c2a384df154bf049be"
+    },
+    {
+      "file": "kmod-ipsec4-6.18.60-r1.apk",
+      "bytes": 14721,
+      "sha256": "699c5159b38385f3d20ed6ce9ca7d0499907315c98f07333284e83235d913777"
+    },
+    {
+      "file": "kmod-ipsec6-6.18.60-r1.apk",
+      "bytes": 16723,
+      "sha256": "02e39d32b7bf474dc8e7fd4a73c625d31613eedaf23aa5da65b2d5f1ad811677"
+    },
+    {
+      "file": "kmod-ipt-account-6.18.60.3.27-r4.apk",
+      "bytes": 8147,
+      "sha256": "e668faf887c97d7c5cbd2fd04fdb04ca47ae1aebcc71c75697e9ca6df0568d48"
+    },
+    {
+      "file": "kmod-ipt-asn-6.18.60.3.27-r4.apk",
+      "bytes": 3914,
+      "sha256": "660e31ef9d5833d90628d4d4e94679d1132c33941737e8d5491dc7219e73eb32"
+    },
+    {
+      "file": "kmod-ipt-chaos-6.18.60.3.27-r4.apk",
+      "bytes": 3007,
+      "sha256": "f51b000aeeedaa33e6d8b935fe77dcc66c52f16f609acc3123fbfaeef4f96bbc"
+    },
+    {
+      "file": "kmod-ipt-checksum-6.18.60-r1.apk",
+      "bytes": 2315,
+      "sha256": "bd090f0aa72cf6612da13dfd81fa7fe68e8548518ac0fcef82bf41287bf4ad13"
+    },
+    {
+      "file": "kmod-ipt-cluster-6.18.60-r1.apk",
+      "bytes": 2932,
+      "sha256": "92cceadfccd2ac45d5534253e15ee6edf7ef0ff8b5bdf7dd653ca9a0bc1c63a3"
+    },
+    {
+      "file": "kmod-ipt-compat-xtables-6.18.60.3.27-r4.apk",
+      "bytes": 1679,
+      "sha256": "e0a0f00533ccbe7cfaa3dd5a61b1b30752a9c3195099476c5abc0c60bb4e0fda"
+    },
+    {
+      "file": "kmod-ipt-condition-6.18.60.3.27-r4.apk",
+      "bytes": 3751,
+      "sha256": "b5615c2138dd832be97676b4339b661724bf3996cec8e669da8551951ec05c4d"
+    },
+    {
+      "file": "kmod-ipt-conntrack-6.18.60-r1.apk",
+      "bytes": 5817,
+      "sha256": "65689478e4e9ed88c2970ce1aaf79f723e907c0b5b3611aac5eb4ac7f669e3e7"
+    },
+    {
+      "file": "kmod-ipt-conntrack-extra-6.18.60-r1.apk",
+      "bytes": 12027,
+      "sha256": "fcb49d2a95b69a30632426181c75082e9a4c8733373e0ab3afbcd132a5b5f3d5"
+    },
+    {
+      "file": "kmod-ipt-conntrack-label-6.18.60-r1.apk",
+      "bytes": 2443,
+      "sha256": "40c142d9150ffb63993c0bf0662c4cb7a65b1c6b8f5f1d774ab98f090faa3f48"
+    },
+    {
+      "file": "kmod-ipt-coova-6.18.60.1.7-r1.apk",
+      "bytes": 7017,
+      "sha256": "a978336ea1c612749e280380e249e881450e23dd27ee8d3c9e11aef7b6ad7297"
+    },
+    {
+      "file": "kmod-ipt-core-6.18.60-r1.apk",
+      "bytes": 13304,
+      "sha256": "e453b889106dd45a0116bf74f9e5e880787d0ed8af96f1dedc4ce0949d380efd"
+    },
+    {
+      "file": "kmod-ipt-debug-6.18.60-r1.apk",
+      "bytes": 1926,
+      "sha256": "e33bcce1537f95965d59eef1b73b907f0b34bf4aa545153227c6a1450cd45550"
+    },
+    {
+      "file": "kmod-ipt-delude-6.18.60.3.27-r4.apk",
+      "bytes": 2830,
+      "sha256": "5e99f408b2275a82c7a8d29c50b2c3590a2e4342f72ad51459fb7f5371d943c8"
+    },
+    {
+      "file": "kmod-ipt-dhcpmac-6.18.60.3.27-r4.apk",
+      "bytes": 2581,
+      "sha256": "99d5815352559936a1b3579b0996b3ce90ebec47d8acb520758aa63b2a15186f"
+    },
+    {
+      "file": "kmod-ipt-dnetmap-6.18.60.3.27-r4.apk",
+      "bytes": 9385,
+      "sha256": "8128ab59022b6ce55a3d1f54967a5eaff7de6feab2aa6229fa0ef503028205fe"
+    },
+    {
+      "file": "kmod-ipt-extra-6.18.60-r1.apk",
+      "bytes": 7113,
+      "sha256": "6716af0ac62d2440460e87aaa1a0b84f03fa4c024a4aeaef6aac97d637acb9ff"
+    },
+    {
+      "file": "kmod-ipt-filter-6.18.60-r1.apk",
+      "bytes": 3667,
+      "sha256": "1676e935d4a38e56a306b67c8bc1dfdb085083e9672a51eb2ab155f1ae3a1aba"
+    },
+    {
+      "file": "kmod-ipt-fullconenat-6.18.60.2023.01.01~74c5e6f3-r1.apk",
+      "bytes": 8316,
+      "sha256": "6641af45479dff59222c7c3dd8bbbe4f067c17305a39d116bf6470befc325a6e"
+    },
+    {
+      "file": "kmod-ipt-fuzzy-6.18.60.3.27-r4.apk",
+      "bytes": 2192,
+      "sha256": "46d3984a6f5e23e3671b75cf9f39d2ba29d147dd3c0167c0cd80afcb7e541322"
+    },
+    {
+      "file": "kmod-ipt-geoip-6.18.60.3.27-r4.apk",
+      "bytes": 3943,
+      "sha256": "9c44b2bce39992f797ba2d9756e04638c96a54ec501f1cb638d7f6d1615ab866"
+    },
+    {
+      "file": "kmod-ipt-hashlimit-6.18.60-r1.apk",
+      "bytes": 8441,
+      "sha256": "ee5883280fff77e25eb495b404554a4b735738b3ba6de825f9d98291e555376f"
+    },
+    {
+      "file": "kmod-ipt-iface-6.18.60.3.27-r4.apk",
+      "bytes": 2089,
+      "sha256": "509a19b3c6d855343960dcf09b8cf770028c341621feebeb603686ecad4d2613"
+    },
+    {
+      "file": "kmod-ipt-ipmark-6.18.60.3.27-r4.apk",
+      "bytes": 2004,
+      "sha256": "e0ffd6ca4565bd9be4832927364a341a7482a5dbd4b0556ff101b860d8b7e803"
+    },
+    {
+      "file": "kmod-ipt-ipopt-6.18.60-r1.apk",
+      "bytes": 8399,
+      "sha256": "a863b75e0ddfe15f6325122c7df8d6ca5981573403c2a0d9f12d501e9601015c"
+    },
+    {
+      "file": "kmod-ipt-ipp2p-6.18.60.3.27-r4.apk",
+      "bytes": 8203,
+      "sha256": "afd8d77dba22199ebe299481115b0589d171acedb0142279949cf40691c85cc1"
+    },
+    {
+      "file": "kmod-ipt-iprange-6.18.60-r1.apk",
+      "bytes": 2063,
+      "sha256": "d147465fc54082ba7d6256dd1e74e9a1de989c27c4c1bf9ba022a6dd0304f5d7"
+    },
+    {
+      "file": "kmod-ipt-ipsec-6.18.60-r1.apk",
+      "bytes": 3999,
+      "sha256": "a974bc1b512825019bfd54e6b546a53ba2a157d48d160b7d09eb387d369acfa6"
+    },
+    {
+      "file": "kmod-ipt-ipset-6.18.60-r1.apk",
+      "bytes": 211646,
+      "sha256": "13b1c2bf65d9b27fbd66576eb4c9d3869b92de47ca608b7351d1c32912072747"
+    },
+    {
+      "file": "kmod-ipt-ipv4options-6.18.60.3.27-r4.apk",
+      "bytes": 1864,
+      "sha256": "08fcdd144e7a04a1cb3018ed5c555565f7ab136a7d839c0ffa43940dcfbdbfb3"
+    },
+    {
+      "file": "kmod-ipt-led-6.18.60-r1.apk",
+      "bytes": 2878,
+      "sha256": "f1bc69b888a68272ea9057db0ee80e74d4f2d6412105dac66ddcd24025e3d76c"
+    },
+    {
+      "file": "kmod-ipt-length2-6.18.60.3.27-r4.apk",
+      "bytes": 2924,
+      "sha256": "bda5b9bbafc17fd02f936e3645231bf628927658ae1fc540299f2fb381fe54b1"
+    },
+    {
+      "file": "kmod-ipt-logmark-6.18.60.3.27-r4.apk",
+      "bytes": 2758,
+      "sha256": "532c6b37308034a14848c80f10b6c56531d9e7a7bb8a7214a2dbf5424d54be95"
+    },
+    {
+      "file": "kmod-ipt-lscan-6.18.60.3.27-r4.apk",
+      "bytes": 3075,
+      "sha256": "d524971ad15a03ac183ab95d36b15b4a17f0dcc1142fac5e7e22421b64e7d5af"
+    },
+    {
+      "file": "kmod-ipt-lua-6.18.60.3.27-r4.apk",
+      "bytes": 78483,
+      "sha256": "cf80c79ac792998ff3d0ab1c1999f2d2f3e206b7f4716d1556046cd0de3597e9"
+    },
+    {
+      "file": "kmod-ipt-nat-6.18.60-r1.apk",
+      "bytes": 5316,
+      "sha256": "85199d72204d960b6248b3df04cf984cf6a4d12e6be553fe5fc2ae1a6304ecce"
+    },
+    {
+      "file": "kmod-ipt-nat-extra-6.18.60-r1.apk",
+      "bytes": 2482,
+      "sha256": "b99c7d8b2a4aa5094e94dd462f737151bd2a9bb8fb5eb6a365393b133cc9ea13"
+    },
+    {
+      "file": "kmod-ipt-nat6-6.18.60-r1.apk",
+      "bytes": 4340,
+      "sha256": "71e000a1244242dfef9fd4c1ce2c63444f31a1e052b1d86f1454490a470fc3e9"
+    },
+    {
+      "file": "kmod-ipt-nflog-6.18.60-r1.apk",
+      "bytes": 2154,
+      "sha256": "59f8cf563675d849f59f654ffad8d08e4d543aefb0bfa99a69a5538e11224f00"
+    },
+    {
+      "file": "kmod-ipt-nfqueue-6.18.60-r1.apk",
+      "bytes": 3201,
+      "sha256": "f74e43b302112e7394071febb64ea4d61343f9ac5e637287bd69189b30e6eaf3"
+    },
+    {
+      "file": "kmod-ipt-offload-6.18.60-r1.apk",
+      "bytes": 6134,
+      "sha256": "bed0929f9a23d09846c7d3040b338bc0f35b22b7dc20ff3acd842675474602b0"
+    },
+    {
+      "file": "kmod-ipt-physdev-6.18.60-r1.apk",
+      "bytes": 2495,
+      "sha256": "94e892462baf1c3b6448b349cbd6cb46329cc0460e2aa261c7e033bfc63acdf9"
+    },
+    {
+      "file": "kmod-ipt-proto-6.18.60.3.27-r4.apk",
+      "bytes": 2668,
+      "sha256": "76fbc93204631ff743c2f7e24ad5c4de2a9b72d841ffbaa212d2b785c10cdda6"
+    },
+    {
+      "file": "kmod-ipt-psd-6.18.60.3.27-r4.apk",
+      "bytes": 3727,
+      "sha256": "2d44fb7aac8a7361b976533e12eb05f4447e4c83df29e7d272dbfd38a5885eae"
+    },
+    {
+      "file": "kmod-ipt-quota2-6.18.60.3.27-r4.apk",
+      "bytes": 4696,
+      "sha256": "562a18d46cf943dffcdd8f38f5cc221853544902655a22e1e463350d79d26476"
+    },
+    {
+      "file": "kmod-ipt-raw-6.18.60-r1.apk",
+      "bytes": 2404,
+      "sha256": "61b359ee30dfc76337e94c1db503b2bb83cf6c81179cbbc9a377a33912eb6c2e"
+    },
+    {
+      "file": "kmod-ipt-raw6-6.18.60-r1.apk",
+      "bytes": 2423,
+      "sha256": "936e45057d5fbbeb9c9c34f895e1b9d9586ae27e11233252835ad8de1657558d"
+    },
+    {
+      "file": "kmod-ipt-rpfilter-6.18.60-r1.apk",
+      "bytes": 3512,
+      "sha256": "1a352425b0b34fadbaf734a7db220b3b662d586e4fceb3f7eaf1018dd460adc5"
+    },
+    {
+      "file": "kmod-ipt-rtpengine-6.18.60.11.5.1.49-r2.apk",
+      "bytes": 28785,
+      "sha256": "91ad8f022afd744ef167c1e26add5dbb76804ac498fdf544d158a95436914fb2"
+    },
+    {
+      "file": "kmod-ipt-socket-6.18.60-r1.apk",
+      "bytes": 3055,
+      "sha256": "7002c35c49f909a0a4c706736149c5ba590994295151ce742a4ba69b994c4975"
+    },
+    {
+      "file": "kmod-ipt-sysrq-6.18.60.3.27-r4.apk",
+      "bytes": 4185,
+      "sha256": "8e7e9d589aa5c0c8d1834614582c74b17e246017529e5b1e0c361a3731ba31a4"
+    },
+    {
+      "file": "kmod-ipt-tarpit-6.18.60.3.27-r4.apk",
+      "bytes": 4388,
+      "sha256": "3435b78b55e4ebb33d016bab8bdae24405153e3f2d05d4f2dde36a90f81b12c7"
+    },
+    {
+      "file": "kmod-ipt-tee-6.18.60-r1.apk",
+      "bytes": 3166,
+      "sha256": "b2394fbff3f66bb3169a5552d80ed2bf038d284dda8d51a8252862391113c07f"
+    },
+    {
+      "file": "kmod-ipt-tproxy-6.18.60-r1.apk",
+      "bytes": 3279,
+      "sha256": "9195e81a2eb45e2cc69fe43178d8a9624e59b019749edb4494910532aa9fd624"
+    },
+    {
+      "file": "kmod-ipt-u32-6.18.60-r1.apk",
+      "bytes": 2236,
+      "sha256": "697df51eb8ebc340644429ac366f0c19f2adf9665c77f9b457267d0960dd9c13"
+    },
+    {
+      "file": "kmod-iptunnel-6.18.60-r1.apk",
+      "bytes": 12991,
+      "sha256": "2df1d6f1ebcb5ad02dd6ca57219f305e9583876539f682f2934bf168c6aed979"
+    },
+    {
+      "file": "kmod-iptunnel4-6.18.60-r1.apk",
+      "bytes": 3090,
+      "sha256": "ffb1b23a517301e40af93cb748000c0ccf0e864e500b4ae34a250102ac85287d"
+    },
+    {
+      "file": "kmod-iptunnel6-6.18.60-r1.apk",
+      "bytes": 3256,
+      "sha256": "da4fd0fc038fa64f61bf690cf41b9be2077f84af33616956780f25322ba98e48"
+    },
+    {
+      "file": "kmod-ipvlan-6.18.60-r1.apk",
+      "bytes": 14490,
+      "sha256": "35b478eab039e4c54cabaa8a94b2b3512bc2be4d3b3eef58b6b4fb6d25c207db"
+    },
+    {
+      "file": "kmod-iscsi-initiator-6.18.60-r1.apk",
+      "bytes": 76007,
+      "sha256": "18ad30fc0851fd5d81a0d76ae944776fdfe7ada7934254693c05ed29365fc115"
+    },
+    {
+      "file": "kmod-iwlwifi-6.18.60.6.18.26-r1.apk",
+      "bytes": 479952,
+      "sha256": "ca49d6f7abc9bfbfe0dfb3f5d6a95d864a0413d36d4d857ead9b39ff90f5ae3a"
+    },
+    {
+      "file": "kmod-ixgbe-6.18.60-r1.apk",
+      "bytes": 145793,
+      "sha256": "879292af385ed1d4b901ff6b9956945805d98693f43caaae4da00f0e436e512d"
+    },
+    {
+      "file": "kmod-ixgbevf-6.18.60-r1.apk",
+      "bytes": 29841,
+      "sha256": "ad9dfcb1899c5fd1c654be07e88d92cfe6f1209c93aca2ae740f456ea5eebbe7"
+    },
+    {
+      "file": "kmod-jool-netfilter-6.18.60.4.1.15-r1.apk",
+      "bytes": 94192,
+      "sha256": "31c6b5a878ac13eb95e5919a91ac45f5c087f40127ff2edd522de79bbf8c3c58"
+    },
+    {
+      "file": "kmod-keys-encrypted-6.18.60-r1.apk",
+      "bytes": 8333,
+      "sha256": "211d8ed9197ebabeb6068f8d1a015d1e95d34ffd3e7a198e1b8616313402248c"
+    },
+    {
+      "file": "kmod-keys-trusted-6.18.60-r1.apk",
+      "bytes": 3824,
+      "sha256": "b51c2db583775706fa5108aff874d480d3294dc599a8d9a457a2bc2201939b06"
+    },
+    {
+      "file": "kmod-l2tp-6.18.60-r1.apk",
+      "bytes": 16989,
+      "sha256": "4fd17b2465fefdee7941c63173e2d43bdeb08455ee0b9ab4248c977d925df2bb"
+    },
+    {
+      "file": "kmod-l2tp-eth-6.18.60-r1.apk",
+      "bytes": 3851,
+      "sha256": "b8181b14b5466fde0423083700abcf1c1b4b33397463e782a1c6843e13a4c57f"
+    },
+    {
+      "file": "kmod-l2tp-ip-6.18.60-r1.apk",
+      "bytes": 11649,
+      "sha256": "7c02e4e8abfae4718a0d1e997dd64ac4cbd69a8b00e791900e5aa3b1ad32bf8c"
+    },
+    {
+      "file": "kmod-lan743x-6.18.60-r1.apk",
+      "bytes": 31112,
+      "sha256": "7a9de1e73910544d2df99a989639d2fa0fcb253f3af780973fe9e280f71ef990"
+    },
+    {
+      "file": "kmod-leds-class-multicolor-6.18.60-r1.apk",
+      "bytes": 3043,
+      "sha256": "ee4f7772557bffb15d4fad33791700304d8704308312fe4671a6e526997762de"
+    },
+    {
+      "file": "kmod-leds-gpio-6.18.60-r1.apk",
+      "bytes": 4013,
+      "sha256": "c294cc2311470ae41c5a93fba068644d0bdaf7fd41b15cf9ec49ab4e82d934a5"
+    },
+    {
+      "file": "kmod-leds-group-multicolor-6.18.60-r1.apk",
+      "bytes": 2941,
+      "sha256": "1457303e9163f3f102ddd51926010e5add6f544b0a58ef14e8242c79298653d7"
+    },
+    {
+      "file": "kmod-leds-ktd202x-6.18.60-r1.apk",
+      "bytes": 5288,
+      "sha256": "ade7793ecd4e7fcd02f0103ff4faead83e2310cd747f24a784e5ffe059e3c532"
+    },
+    {
+      "file": "kmod-leds-lp5523-6.18.60-r1.apk",
+      "bytes": 3871,
+      "sha256": "aa4e664e40ee46632c3ef11b201237ead686cf2a2d14b81b2c1190cf8d24f5be"
+    },
+    {
+      "file": "kmod-leds-lp5562-6.18.60-r1.apk",
+      "bytes": 3511,
+      "sha256": "1914747df9468fca516f141285ac14edf19b253018e6e93b1b6e3b39f663ebb8"
+    },
+    {
+      "file": "kmod-leds-lp55xx-common-6.18.60-r1.apk",
+      "bytes": 9724,
+      "sha256": "9884f97bf777a493f5d07dfa5fcaaf04367e6e61888e39bf81ca084cbf551ad8"
+    },
+    {
+      "file": "kmod-leds-pca955x-6.18.60-r1.apk",
+      "bytes": 5759,
+      "sha256": "b31a8ddab14e808f3fdfcb11060769a03f0a40e15545d0f8375aad8a50d93960"
+    },
+    {
+      "file": "kmod-leds-pca963x-6.18.60-r1.apk",
+      "bytes": 4274,
+      "sha256": "aae5258222331a4194083cab99e2fc23dec49e0feaa8665c9e5fa3c3a2546683"
+    },
+    {
+      "file": "kmod-leds-pwm-6.18.60-r1.apk",
+      "bytes": 3234,
+      "sha256": "f4052bcd50883745b656f4f8a132f89e7c79d1f4f50c7ae79c57cca344b091dd"
+    },
+    {
+      "file": "kmod-leds-sr7420-ledboard-6.18.60-r1.apk",
+      "bytes": 3611,
+      "sha256": "7973d3126bb494c5fa81783dcf05579ad0316419ce7b8467a8070d62dca05033"
+    },
+    {
+      "file": "kmod-leds-st1202-6.18.60-r1.apk",
+      "bytes": 5540,
+      "sha256": "b04e53ca03bc7b5e66fb90a088d9e8867fc948943edfca2b36f973ca868c8d60"
+    },
+    {
+      "file": "kmod-leds-tlc591xx-6.18.60-r1.apk",
+      "bytes": 2989,
+      "sha256": "e1b90ab4146867f340589c0ffed6300a01155624dad21df6366e7b86babe67a0"
+    },
+    {
+      "file": "kmod-leds-uleds-6.18.60-r1.apk",
+      "bytes": 3286,
+      "sha256": "6d540be44f857b0e14ec68152b6c954da8e48b9d9b1a79d094c43e3b25a7b08c"
+    },
+    {
+      "file": "kmod-ledtrig-activity-6.18.60-r1.apk",
+      "bytes": 3180,
+      "sha256": "3362c4b82cf2887c6a7b8ff109bd700d438614e08691eaad3b2c866145ae4d21"
+    },
+    {
+      "file": "kmod-ledtrig-gpio-6.18.60-r1.apk",
+      "bytes": 2599,
+      "sha256": "f84418e2323c7aa933d7eac13c70988dab6f5d5bcef0c931aa604e6a96c02c1d"
+    },
+    {
+      "file": "kmod-ledtrig-network-6.18.60-r1.apk",
+      "bytes": 8185,
+      "sha256": "1454556842a1855f957ed5558873dda97c98ce110efed06249c86454ddc507ec"
+    },
+    {
+      "file": "kmod-ledtrig-oneshot-6.18.60-r1.apk",
+      "bytes": 2564,
+      "sha256": "3fb54d00bff8b657dd18ad4aa026648c36ec5be488475ee6ad4f99c1beed2fb1"
+    },
+    {
+      "file": "kmod-ledtrig-pattern-6.18.60-r1.apk",
+      "bytes": 4330,
+      "sha256": "4aecfc0a0eac158fb16708c4c09458300c719108ba6437039ae938029f499f17"
+    },
+    {
+      "file": "kmod-ledtrig-transient-6.18.60-r1.apk",
+      "bytes": 2685,
+      "sha256": "c38e461fe02578d283cee261fb07d6932675e22b64ab8fd600a05751f44aa335"
+    },
+    {
+      "file": "kmod-ledtrig-tty-6.18.60-r1.apk",
+      "bytes": 3586,
+      "sha256": "66a49e499aa045beb991071b67650552b30fc38203b117c6c83417d5a39e1285"
+    },
+    {
+      "file": "kmod-lib-842-6.18.60-r1.apk",
+      "bytes": 7902,
+      "sha256": "9ec5f2ca991e33bcfeb86d43dac52fd31a7004a94a98211843296314e5a7b3df"
+    },
+    {
+      "file": "kmod-lib-cordic-6.18.60-r1.apk",
+      "bytes": 1773,
+      "sha256": "fe972c8af8354bd9452613121eb021e488af6b1c8c4cfa653adaafe35220e0f0"
+    },
+    {
+      "file": "kmod-lib-crc-ccitt-6.18.60-r1.apk",
+      "bytes": 2186,
+      "sha256": "a4af3e9ac1080c4e08afdf6add07b9f7160de8b5511a46a2cacb19a9181d78b7"
+    },
+    {
+      "file": "kmod-lib-crc-itu-t-6.18.60-r1.apk",
+      "bytes": 2179,
+      "sha256": "c89cdacf5ddf0076baab01efb8df062e8cc4b1d7c79e84f1fdd46ad4cf564629"
+    },
+    {
+      "file": "kmod-lib-crc16-6.18.60-r1.apk",
+      "bytes": 2112,
+      "sha256": "a78c6897bbadb88fe2fe4885340ffd26e6841e71b4034bb7df9ad944737a00cb"
+    },
+    {
+      "file": "kmod-lib-crc32c-6.18.60-r1.apk",
+      "bytes": 873,
+      "sha256": "4282c38131e27725e14149657bf9e62f39c7d7c4d2ca79fab7f638d223342883"
+    },
+    {
+      "file": "kmod-lib-crc7-6.18.60-r1.apk",
+      "bytes": 1825,
+      "sha256": "d2fb6abc453c381cb088cd2fbabdcf7425be3d1ac41a6ab3c067b00a1d9cb167"
+    },
+    {
+      "file": "kmod-lib-crc8-6.18.60-r1.apk",
+      "bytes": 1791,
+      "sha256": "65a088744c5329bf38c58ecc87fe080e180b3b40f6746094450cbc4b446cea3e"
+    },
+    {
+      "file": "kmod-lib-lz4-6.18.60-r1.apk",
+      "bytes": 11243,
+      "sha256": "f0792c3fbdfd0be2c0adad6ccdb4bb649b1641fa2b8b1b7d21596a59d364f30b"
+    },
+    {
+      "file": "kmod-lib-lz4-decompress-6.18.60-r1.apk",
+      "bytes": 11028,
+      "sha256": "227cb8c5028b2da63c6e3c7d618a46d87a8d05f34d010634d8f579f877ff5bf8"
+    },
+    {
+      "file": "kmod-lib-lz4hc-6.18.60-r1.apk",
+      "bytes": 8096,
+      "sha256": "aebf83b2f1c29f078204994097ef6cea39c3f903a183128caa329bbc2416bfac"
+    },
+    {
+      "file": "kmod-lib-lzo-6.18.60-r1.apk",
+      "bytes": 7083,
+      "sha256": "2b8358b4c9101960eea49ccec2bebf948432369c3e7ca83f6a774c692ecd38fd"
+    },
+    {
+      "file": "kmod-lib-raid6-6.18.60-r1.apk",
+      "bytes": 80970,
+      "sha256": "820e501f486e2f32b3938561295dcc81868f5b3046e6f0487702b28c4136e6ee"
+    },
+    {
+      "file": "kmod-lib-textsearch-6.18.60-r1.apk",
+      "bytes": 5354,
+      "sha256": "a2d1398bed1a8380ad044f1f1af056c01671ac3bc2b04b1d585e3f8b19458945"
+    },
+    {
+      "file": "kmod-lib-xor-6.18.60-r1.apk",
+      "bytes": 4528,
+      "sha256": "5b589e44295a6d8fdee3caa60c2f4e6cf446568e2a43da84213fbf391e5067e4"
+    },
+    {
+      "file": "kmod-lib-xxhash-6.18.60-r1.apk",
+      "bytes": 728,
+      "sha256": "73e90e61292a3680b886076338fdd03c8844aeb52f8fcfb06e848f41276acb68"
+    },
+    {
+      "file": "kmod-lib-zlib-deflate-6.18.60-r1.apk",
+      "bytes": 851,
+      "sha256": "4eb537d20864e7baf13f2b781c16ddb03df6cba5b4357f68876a5ed4f25189b5"
+    },
+    {
+      "file": "kmod-lib-zlib-inflate-6.18.60-r1.apk",
+      "bytes": 850,
+      "sha256": "f1b7a8fa1a25c397a05e427649e2be473554c72597e7e2630ec7aaab977b5002"
+    },
+    {
+      "file": "kmod-lib-zstd-6.18.60-r1.apk",
+      "bytes": 205643,
+      "sha256": "dbf2858e7eff4e2e32682185062b3756f54fa03f8b14a01be22a040d8fa8bd44"
+    },
+    {
+      "file": "kmod-libeth-6.18.60-r1.apk",
+      "bytes": 8232,
+      "sha256": "2b40747eec8052e293372e66eed4c7950b82b43ddc97a5f6042f1ab791ec8493"
+    },
+    {
+      "file": "kmod-libie-6.18.60-r1.apk",
+      "bytes": 8435,
+      "sha256": "5008fc0ce1ade483fd93cc20689ccd8882d38300fd7c54add1004cb4ce4ed91a"
+    },
+    {
+      "file": "kmod-libphy-6.18.60-r1.apk",
+      "bytes": 3526,
+      "sha256": "3e46af5bc96dc91315655bf675a490dc525423c28b4f9cbda1ff695acf69e069"
+    },
+    {
+      "file": "kmod-lkdtm-6.18.60-r1.apk",
+      "bytes": 22161,
+      "sha256": "bfa321081cf2d1a4a7e83a39c784d4649bf416dd675e64346aed18f1774bd671"
+    },
+    {
+      "file": "kmod-loop-6.18.60-r1.apk",
+      "bytes": 14491,
+      "sha256": "b75f30e559d998b6d5a51ede83deffb270db3474b6997244b2d248753f866472"
+    },
+    {
+      "file": "kmod-lp-6.18.60-r1.apk",
+      "bytes": 7972,
+      "sha256": "b24e4bdd034a79aa85963603e0fe45d13ce05a8b3ed452ae58f00af16e772d9a"
+    },
+    {
+      "file": "kmod-mac80211-6.18.60.6.18.26-r1.apk",
+      "bytes": 367779,
+      "sha256": "6983fc7fa50684ac1803e51d006bf987595f71516611264d15c03c33301a1f92"
+    },
+    {
+      "file": "kmod-mac80211-hwsim-6.18.60.6.18.26-r1.apk",
+      "bytes": 31188,
+      "sha256": "2c46c401b3ff1a5ba05ae457dcc7280416f5acf8cd8d7451e0ab131967b4be13"
+    },
+    {
+      "file": "kmod-mac802154-6.18.60-r1.apk",
+      "bytes": 26871,
+      "sha256": "ebcd9566458b685017420fb931ead0b7a8a54e9dfc5f8172d1ca5a39d5b10015"
+    },
+    {
+      "file": "kmod-macremapper-6.18.60.1.1.0-r2.apk",
+      "bytes": 10692,
+      "sha256": "a2d776c46a3d19931ccef955d519dc07c3025599c8a657072369bc7806fd2990"
+    },
+    {
+      "file": "kmod-macsec-6.18.60-r1.apk",
+      "bytes": 23827,
+      "sha256": "1b8335acbf65571ee74eb679e7aed7caaa13b4fb7568112a9b23fa15e31aa4ee"
+    },
+    {
+      "file": "kmod-macvlan-6.18.60-r1.apk",
+      "bytes": 11413,
+      "sha256": "bc34e8be09f46c0924b938576d2f7ebe0bd6692d820fb2e8af7b2979ea8e5ff0"
+    },
+    {
+      "file": "kmod-md-linear-6.18.60-r1.apk",
+      "bytes": 3876,
+      "sha256": "01f192bffccf648d333be801505e76603228079d8486975d07e86884dadcf6bc"
+    },
+    {
+      "file": "kmod-md-mod-6.18.60-r1.apk",
+      "bytes": 72224,
+      "sha256": "69bc5869a6ce080c88944e5acb4f0ab0229f34910a130839e8a5897bc18d4cb8"
+    },
+    {
+      "file": "kmod-md-raid0-6.18.60-r1.apk",
+      "bytes": 6399,
+      "sha256": "9f1113d4ddf2b9eba1dba1118276db359035350d5a93a2ee77cdcac653622023"
+    },
+    {
+      "file": "kmod-md-raid1-6.18.60-r1.apk",
+      "bytes": 21584,
+      "sha256": "9946d48f8794cbdf44ac8e4c69882e56f305ed269e401112369270b4f9d60969"
+    },
+    {
+      "file": "kmod-md-raid10-6.18.60-r1.apk",
+      "bytes": 27607,
+      "sha256": "2dea9d9520331c130f0318008ba2ae804f10a60725490912f936069619a8565c"
+    },
+    {
+      "file": "kmod-md-raid456-6.18.60-r1.apk",
+      "bytes": 77361,
+      "sha256": "0f765c174b805696f12b5e608ba592bab6efc85c5773750bbeb5fe60ffb51fc2"
+    },
+    {
+      "file": "kmod-mdio-6.18.60-r1.apk",
+      "bytes": 3157,
+      "sha256": "fc7bbf21895637904b6ddbbcd8ac16788cdbe917ef385dfa03ba57c27d3c2e80"
+    },
+    {
+      "file": "kmod-mdio-devres-6.18.60-r1.apk",
+      "bytes": 768,
+      "sha256": "c95174ad97221814b4ac9fe80ba4e5c0ea7dd4bde7e83108b4b1da060a605c9c"
+    },
+    {
+      "file": "kmod-mdio-gpio-6.18.60-r1.apk",
+      "bytes": 4187,
+      "sha256": "9c8480b69d6a2c7e3159c81394b704659ab1d55cf7742f85b13c19bf9808ce83"
+    },
+    {
+      "file": "kmod-mdio-netlink-6.18.60.1.3.1-r2.apk",
+      "bytes": 3910,
+      "sha256": "8f030d74d99f043f6cfb803827e00f5dc0c981d3a4fe98248242d6d8be45adfa"
+    },
+    {
+      "file": "kmod-media-controller-6.18.60-r1.apk",
+      "bytes": 20075,
+      "sha256": "85f05a5e99c4146c4acd7c4008f654ce785f5cfde96e92cfb7133e7b8a85aba1"
+    },
+    {
+      "file": "kmod-mfd-6.18.60-r1.apk",
+      "bytes": 4139,
+      "sha256": "37845f35a0132add5617d0ba9a01c5d7d29e06d993e2189a8061fb5e70da467e"
+    },
+    {
+      "file": "kmod-mhi-bus-6.18.60-r1.apk",
+      "bytes": 33937,
+      "sha256": "072f5754a0b3677e924ed0a9bb5487332f81ea4a76ee9036302324502a8af60f"
+    },
+    {
+      "file": "kmod-mhi-net-6.18.60-r1.apk",
+      "bytes": 3815,
+      "sha256": "7f094f279487f473b64c0a8d6c5d164b640034c3148a74d70a0d1d3aa68f5fd9"
+    },
+    {
+      "file": "kmod-mhi-pci-generic-6.18.60-r1.apk",
+      "bytes": 8569,
+      "sha256": "6ef9c202d15e8bfd6b56052e88a6f1a7df1fe4b45228053ae5c0152fae0864e3"
+    },
+    {
+      "file": "kmod-mhi-wwan-ctrl-6.18.60-r1.apk",
+      "bytes": 3479,
+      "sha256": "90909c31e3c2c3f1d7881d1b466464ffb5ab1bcf62fe6c328d94d4f5047a72de"
+    },
+    {
+      "file": "kmod-mhi-wwan-mbim-6.18.60-r1.apk",
+      "bytes": 5172,
+      "sha256": "8cafb411eacb5ac37537e0d40a15bf0bae8a2d8506f757a9c9661a3e0a9f7322"
+    },
+    {
+      "file": "kmod-mii-6.18.60-r1.apk",
+      "bytes": 4390,
+      "sha256": "7f7247d53574c2f7c614c7f9a6d467314adfdcde7af0d550d89301e4d4bef722"
+    },
+    {
+      "file": "kmod-misdn-6.18.60-r1.apk",
+      "bytes": 93716,
+      "sha256": "a77ede62fa2758bfa10b6fb3aca2162deb2c9be2d80f54df21f4dba8f1d0bac4"
+    },
+    {
+      "file": "kmod-mlx4-core-6.18.60-r1.apk",
+      "bytes": 200133,
+      "sha256": "6cad1a5ce2b1e462df2158db7330ff35f8f59d79c548f41325c51d19c9703881"
+    },
+    {
+      "file": "kmod-mlx5-core-6.18.60-r1.apk",
+      "bytes": 421295,
+      "sha256": "d675c9009eed2ac4e0da70acf052fb992381d3a67696ab4350f23e68caf24590"
+    },
+    {
+      "file": "kmod-mlxfw-6.18.60-r1.apk",
+      "bytes": 8859,
+      "sha256": "d4605085150791301a54313147c98457d0c1cf3cedb5a2e0389a2b0f9963a28b"
+    },
+    {
+      "file": "kmod-mmc-6.18.60-r1.apk",
+      "bytes": 86059,
+      "sha256": "cd4910c3dd3df1ed4170f4e94d21b055afc1d58548d16b8eb7d90b67bd9406e5"
+    },
+    {
+      "file": "kmod-mmc-spi-6.18.60-r1.apk",
+      "bytes": 7595,
+      "sha256": "67e449115d45c8db9811ec6182e5d659c8d4b798101f9d7f7e6b3a6c1aa37d57"
+    },
+    {
+      "file": "kmod-mpls-6.18.60-r1.apk",
+      "bytes": 19221,
+      "sha256": "f90006079555f1aff3741bed11a7654e521b235c7561e2a731ae7a39db208c61"
+    },
+    {
+      "file": "kmod-mppe-6.18.60-r1.apk",
+      "bytes": 4410,
+      "sha256": "61d8385aa783f85d73d745b76ed888bf0d31c5bf6980598a23f7cdc78a43d1cf"
+    },
+    {
+      "file": "kmod-mrf24j40-6.18.60-r1.apk",
+      "bytes": 6933,
+      "sha256": "e213d6fbc06b2b55549d82c193fe68ba6dd6f993f403cd6b2932baa6cac9889d"
+    },
+    {
+      "file": "kmod-mt76-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 831,
+      "sha256": "6346f5b76038afe35d2b23bf3b373558ed8d4433ccbc5a846440118f39a8c9df"
+    },
+    {
+      "file": "kmod-mt76-connac-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 28973,
+      "sha256": "758c765f5df98c100663ee909d72a341b05b7ef507b09560c2e7d24cf0711aa0"
+    },
+    {
+      "file": "kmod-mt76-core-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 45460,
+      "sha256": "674750f44661062d161bbe1f5c6f5eecef76a89fa7919ccb481f95fa9c4efc00"
+    },
+    {
+      "file": "kmod-mt76-sdio-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 9217,
+      "sha256": "e1c6e3805a20d066db12744efb5c6d4ef87dadef1bd7c7ffec1c3e3c1ba3dfa5"
+    },
+    {
+      "file": "kmod-mt76-usb-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 10220,
+      "sha256": "3b9680519f7064fd8f531232e8a7158c839b6c4abb8824d645b4ba7959a3a1ea"
+    },
+    {
+      "file": "kmod-mt7601u-6.18.60.6.18.26-r1.apk",
+      "bytes": 31110,
+      "sha256": "6a0a05d370ea95353e17662e05c07eb220e7dce62bc03f7e3850733a66094c5e"
+    },
+    {
+      "file": "kmod-mt7603-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 98136,
+      "sha256": "de214230db22d743e6fbad3d894e750691fb2596cf48800d9c0f5dbf27b6710b"
+    },
+    {
+      "file": "kmod-mt7615-common-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 45340,
+      "sha256": "82dce3c36bdf1aed47cb8487b7439e98a34260c1ca940c37d1573bb29bce93a2"
+    },
+    {
+      "file": "kmod-mt7615-firmware-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 552308,
+      "sha256": "a165c5294cdc5eff48e18f6e1eb31a82c51cc302a6a971817fe8e86f868070c1"
+    },
+    {
+      "file": "kmod-mt7615e-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 10109,
+      "sha256": "f9a1949064cbaea5ad9b18a9d8f65846599fb7ebd0d7d732a9c1115a695c1f05"
+    },
+    {
+      "file": "kmod-mt7622-firmware-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 332854,
+      "sha256": "1b4ddddaeab4ab461c43b3f7afd2cf1798c3f6eeec71e97bea09ee101cd7499f"
+    },
+    {
+      "file": "kmod-mt7663-firmware-ap-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 461140,
+      "sha256": "2f8e651676f37f4c23c55ca86f2db5755e1ebe6bebfe43a3db6d0323e0fc683e"
+    },
+    {
+      "file": "kmod-mt7663-firmware-sta-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 565135,
+      "sha256": "64ef2d962ee0063bad8da6ff7d0ff968f8633a2e1dc04e4ed2ffad31cbd464c8"
+    },
+    {
+      "file": "kmod-mt7663-usb-sdio-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 4230,
+      "sha256": "01b4617a730b507890eee91e7844f8fb75eb2aa6013d8039cd291b94cc08cee9"
+    },
+    {
+      "file": "kmod-mt7663s-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 4756,
+      "sha256": "20b0c219344006f536d144dc446236cf96478ed0fdd1ec7d65a46e32a4b60bc0"
+    },
+    {
+      "file": "kmod-mt7663u-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 4366,
+      "sha256": "1228603eee260ae0cf50a092a8f9461a9690e917a33a0cd11df29ac708379db2"
+    },
+    {
+      "file": "kmod-mt76x0-common-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 60949,
+      "sha256": "17811e29909da05761d78959f8f99cefc0057d5da78078241aa1aea45716599e"
+    },
+    {
+      "file": "kmod-mt76x02-common-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 27629,
+      "sha256": "a6fc737f9bc388bf51916d14602c9c2c1e2ecd7f7ab7022468e3c2f4019668df"
+    },
+    {
+      "file": "kmod-mt76x02-usb-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 5845,
+      "sha256": "5de3ae621909aadbdab8c0bf5e4dc182f83bda00f98ba5e3c621cfd47279e6e0"
+    },
+    {
+      "file": "kmod-mt76x0e-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 5515,
+      "sha256": "52230445fd89ee774d726fc7fa497a412184fd9f77ae0b81bae6a456072fe37c"
+    },
+    {
+      "file": "kmod-mt76x0u-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 5326,
+      "sha256": "5f4354e8df208b48a048c891a1c8a8ab3d15ce1d98b56a6945c14c5fe1bda24a"
+    },
+    {
+      "file": "kmod-mt76x2-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 9326,
+      "sha256": "26e5999d3aec93eefa32079dae1c57ec4acfde7ca50cf4d2785ceb3da48843fd"
+    },
+    {
+      "file": "kmod-mt76x2-common-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 79913,
+      "sha256": "88fb03a20540f52e384990b706ddb5fce285406907e2b5fb53a4e5ad85fd6ae4"
+    },
+    {
+      "file": "kmod-mt76x2u-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 8706,
+      "sha256": "7ff07a58aec154ec4b7c20a400617a088389b722c1e1331319cb5469220faa9a"
+    },
+    {
+      "file": "kmod-mt7915-firmware-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 517374,
+      "sha256": "666d262298eb0f03aaaee5eea6d406ce1f6578703fea88f1416bca134f019859"
+    },
+    {
+      "file": "kmod-mt7915e-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 71092,
+      "sha256": "874a88576d24b0cca45d1c007fb730538e9922c9ae4a9b3fbd435d90c77746a6"
+    },
+    {
+      "file": "kmod-mt7916-firmware-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 714412,
+      "sha256": "2a6e5ce8336aebe03af68bb72e46fd4a9dfa2cccde5c81cc23f00e396783c740"
+    },
+    {
+      "file": "kmod-mt7921-common-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 30260,
+      "sha256": "838056063f1667d0e1907b3bf543d846df0af8a3ab596e6a5939c12b743c0028"
+    },
+    {
+      "file": "kmod-mt7921-firmware-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 513758,
+      "sha256": "7a107a61a78d5009a376c48683274fca296280693cfa150ed6784436667dc7b6"
+    },
+    {
+      "file": "kmod-mt7921e-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 6824,
+      "sha256": "a36c74a52c188cb94f389e185d35746cd2e813a9e608c0893fde05e252df414c"
+    },
+    {
+      "file": "kmod-mt7921s-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 6407,
+      "sha256": "a9f99990d4961feee480e79319b1a0c6baa93c96f041523ba4f90638929cba1b"
+    },
+    {
+      "file": "kmod-mt7921u-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 4234,
+      "sha256": "890553bf240fa3d93e3ad3d0341eef75e003fa9a53fb92212570d5805a15e99c"
+    },
+    {
+      "file": "kmod-mt7922-firmware-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 1091020,
+      "sha256": "0feea8d3cc8a44d23312bfa36b1f2bf20e7dc99625cfa0a80544f0bbef041995"
+    },
+    {
+      "file": "kmod-mt7925-common-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 49135,
+      "sha256": "0765ae088b26e8ce72cf1132a0344636c9f2b6e488c6bebfe04204f47c48d7ce"
+    },
+    {
+      "file": "kmod-mt7925-firmware-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 1288232,
+      "sha256": "7c16cb7d2ef9bb7f9111d7160ab430420b88b29e5640864274e46502c36553c0"
+    },
+    {
+      "file": "kmod-mt7925e-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 6599,
+      "sha256": "cf8e340921a5c125bd606a59fc9233cfa3acb186f54a397c5440f0af8675b1fe"
+    },
+    {
+      "file": "kmod-mt7925u-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 4462,
+      "sha256": "2246250a02fc80f53d4cb1372fb578921a532031eb15ab74ea7a41e8ee84f0fb"
+    },
+    {
+      "file": "kmod-mt792x-common-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 16228,
+      "sha256": "c485a261c86f1474bb477d0b293385c8935ff7545c2ad5213c30720347d711b9"
+    },
+    {
+      "file": "kmod-mt792x-usb-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 3925,
+      "sha256": "5fa2c7f540d0bccaadfa032d37ebfb915d7ba9547139a209f6eae2c2cc773674"
+    },
+    {
+      "file": "kmod-mt7990-firmware-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 1364476,
+      "sha256": "1536fcc04588e55994b4deaf7e569236053e1c1203e6246eeafb94bac6361374"
+    },
+    {
+      "file": "kmod-mt7992-23-firmware-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 2305912,
+      "sha256": "9d57ac30c0b683eb071bdc5c3076f47594dd2070eefe37d7f7db5a91c0dbe51c"
+    },
+    {
+      "file": "kmod-mt7992-firmware-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 2347450,
+      "sha256": "c65b426983d6ea9f7fd72b84bbb61b67d0fb011558c0fc2f735627baedac260c"
+    },
+    {
+      "file": "kmod-mt7996-233-firmware-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 3231010,
+      "sha256": "8a00356c4d7c9ca8e4e68d8007c5b17393a27d5932ee2b30560e93e6707b465f"
+    },
+    {
+      "file": "kmod-mt7996-firmware-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 3205566,
+      "sha256": "b810346c1471ee8ec2c19961f13cd1ad653c62cc56ef217aba82c560529cf193"
+    },
+    {
+      "file": "kmod-mt7996-firmware-common-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 192622,
+      "sha256": "ba6af07e92f33cb73003de6b7143ecedebb1c0faf7f8c83a9555a978b454cf06"
+    },
+    {
+      "file": "kmod-mt7996e-6.18.60.2026.03.19~39c960c3-r3.apk",
+      "bytes": 81624,
+      "sha256": "94512ec462f36e241dd472b93359bae9b324bd394eaa245c433dd95e97f55446"
+    },
+    {
+      "file": "kmod-mtd-rw-6.18.60.2021.02.28~e8776739-r1.apk",
+      "bytes": 2199,
+      "sha256": "a30c4271b1dfcfd119fbd6e52eed3bcb01ac31847fa91b1d9e05d809464283f3"
+    },
+    {
+      "file": "kmod-mtdoops-6.18.60-r1.apk",
+      "bytes": 4902,
+      "sha256": "990e72ee87dbdde0890859bcb7981767d293fd5beafa0f65d5daa2936b56c50d"
+    },
+    {
+      "file": "kmod-mtdram-6.18.60-r1.apk",
+      "bytes": 2653,
+      "sha256": "bab9a32f03051d95e466d38d410fac0077bd49d46716326d56bc6bd67d664d8b"
+    },
+    {
+      "file": "kmod-mtdtests-6.18.60-r1.apk",
+      "bytes": 25031,
+      "sha256": "fb8d9a3dfa10ee5d0d9f44f299f3b666edadff596ac268b6d3c12056b6c68fcb"
+    },
+    {
+      "file": "kmod-mtk-t7xx-6.18.60-r1.apk",
+      "bytes": 47675,
+      "sha256": "4339e63f4470b8536c1ad6fd17f9517ffdf36aebc765bef7b3aa0d7996d6c1cf"
+    },
+    {
+      "file": "kmod-multimedia-input-6.18.60-r1.apk",
+      "bytes": 20077,
+      "sha256": "3ab5f59393a87483e6d9cf0445665df8e4af53150a3bbf8e9f80133dc0d3046a"
+    },
+    {
+      "file": "kmod-mux-core-6.18.60-r1.apk",
+      "bytes": 5736,
+      "sha256": "22ee9f21e4b8603ed0b9324585661a6e9b87ab64b9ea8cf602fbd4970dc3c99d"
+    },
+    {
+      "file": "kmod-mux-gpio-6.18.60-r1.apk",
+      "bytes": 2688,
+      "sha256": "2317dc0b2596629860d7e91ba09c721842d5791b556d72fd40ecaf6c9d5d360b"
+    },
+    {
+      "file": "kmod-mwifiex-pcie-6.18.60.6.18.26-r1.apk",
+      "bytes": 160778,
+      "sha256": "1ee188478e1ddd73fac35cbcf0ce9898d6704f0b5d38d4eccba94c21c9548108"
+    },
+    {
+      "file": "kmod-mwifiex-sdio-6.18.60.6.18.26-r1.apk",
+      "bytes": 159228,
+      "sha256": "2b654b6ea96a787baafce074105009dc4c787cb65cfeda9836ecefb0fa4c9e1a"
+    },
+    {
+      "file": "kmod-mwl8k-6.18.60.6.18.26-r1.apk",
+      "bytes": 27171,
+      "sha256": "cc7f83fd1f0a99ca8bc27aff6a0a19d1b46ae4ac7188d54db08fc03ed57261f1"
+    },
+    {
+      "file": "kmod-nat46-6.18.60.2025.04.23~04923c51-r2.apk",
+      "bytes": 16777,
+      "sha256": "d43799c2cbc882c808f233b956a4f216d62304d95d90f624b5f6ca49335ece72"
+    },
+    {
+      "file": "kmod-natsemi-6.18.60-r1.apk",
+      "bytes": 17522,
+      "sha256": "49cb50cb13e1752b1a86094b4daf967267e92b13aad89054e656de2c586fbcd8"
+    },
+    {
+      "file": "kmod-nbd-6.18.60-r1.apk",
+      "bytes": 19130,
+      "sha256": "a67f79eae559c29bd6fa5f34bdff52f57be001f2e1c755719a8e6ff975caf3ce"
+    },
+    {
+      "file": "kmod-ne2k-pci-6.18.60-r1.apk",
+      "bytes": 11257,
+      "sha256": "4a374bea4655f7ea3cb882a6b1f8dc1088d832a405cffe0a9ec6ceec5e64405d"
+    },
+    {
+      "file": "kmod-net-selftests-6.18.60-r1.apk",
+      "bytes": 893,
+      "sha256": "1fcaccd627f47413082431f77809ed97f953144778143b7f3915bb59365a84f6"
+    },
+    {
+      "file": "kmod-netatop-6.18.60.3.1-r1.apk",
+      "bytes": 8953,
+      "sha256": "dd9c075148fcb31d01d3544fc1eb06c8e970788b666959ca16c5a9688a734d74"
+    },
+    {
+      "file": "kmod-netconsole-6.18.60-r1.apk",
+      "bytes": 6617,
+      "sha256": "5fc44e797ffadfeb433b76e904ea28e6dd044c735840335d8c33ea3d0a9d5c0c"
+    },
+    {
+      "file": "kmod-netem-6.18.60-r1.apk",
+      "bytes": 9065,
+      "sha256": "2a8c9ecf4db0c63f531ad8f9e576442279705a118d2068d19e06f29d8078d5d5"
+    },
+    {
+      "file": "kmod-netlink-diag-6.18.60-r1.apk",
+      "bytes": 3263,
+      "sha256": "3b9fabb77e584343fe74afe734a30a45c20fe7b0f10978cd5f2c87663af5ceab"
+    },
+    {
+      "file": "kmod-nf-conncount-6.18.60-r1.apk",
+      "bytes": 7231,
+      "sha256": "b352e847cfeee9830a0963ccb6958f57a76834b735d2ea7fe1ceb25b805eec83"
+    },
+    {
+      "file": "kmod-nf-conntrack-6.18.60-r1.apk",
+      "bytes": 63777,
+      "sha256": "1f682f87f95ddf0eda1307f8991d867384729eb07d070167eb384a1f75921592"
+    },
+    {
+      "file": "kmod-nf-conntrack-netlink-6.18.60-r1.apk",
+      "bytes": 17876,
+      "sha256": "1cad630250319795147b540124add919e190c8c8c5c15188f1d4773bd896d2fb"
+    },
+    {
+      "file": "kmod-nf-conntrack6-6.18.60-r1.apk",
+      "bytes": 764,
+      "sha256": "b276a1f8b36418f021364f63bea18c556afb00b3e09230a54c70311d162d5c95"
+    },
+    {
+      "file": "kmod-nf-dup-inet-6.18.60-r1.apk",
+      "bytes": 2701,
+      "sha256": "83bd8a85e8ba3af35487c790c5dc2031914f9981bf50429cb0c4bca1beca368e"
+    },
+    {
+      "file": "kmod-nf-flow-6.18.60-r1.apk",
+      "bytes": 30238,
+      "sha256": "c2330ec2795c6590775ea1b93350816d670407d4345e4ed3971f4fae3f8a11d1"
+    },
+    {
+      "file": "kmod-nf-ipt-6.18.60-r1.apk",
+      "bytes": 22383,
+      "sha256": "27ef74f784934b50db7ef878af3efa69257606206b962d2c9b640818801c95ca"
+    },
+    {
+      "file": "kmod-nf-ipt6-6.18.60-r1.apk",
+      "bytes": 9620,
+      "sha256": "86e007cb73e0a4eaaabd8fcd9f65a62c62afb64df6aabdfac64928c8c2c92616"
+    },
+    {
+      "file": "kmod-nf-ipvs-6.18.60-r1.apk",
+      "bytes": 89468,
+      "sha256": "09a31505ceb6d3a59ec617403b7ddd522460ced72344482a72c04bc17fc9cc8b"
+    },
+    {
+      "file": "kmod-nf-ipvs-ftp-6.18.60-r1.apk",
+      "bytes": 4654,
+      "sha256": "12404784ce0edd7ea62d1626bfe20cfc65f113a77ec4fe6ce4b3ad0cc38eba73"
+    },
+    {
+      "file": "kmod-nf-ipvs-sip-6.18.60-r1.apk",
+      "bytes": 2949,
+      "sha256": "9dcfbb3837adce66ce40aaac7f3b826d69638c5957c6a0606c9b3a4b84e939ba"
+    },
+    {
+      "file": "kmod-nf-log-6.18.60-r1.apk",
+      "bytes": 8582,
+      "sha256": "d457a6396ebfc87ce96b80bb61ab0d818a15123a3e629601eb73fcbcf522b0de"
+    },
+    {
+      "file": "kmod-nf-log6-6.18.60-r1.apk",
+      "bytes": 755,
+      "sha256": "efcde83fe8f04177d544204dfc2110740b409b048ba6ed95b5e7ff551c2bcb83"
+    },
+    {
+      "file": "kmod-nf-nat-6.18.60-r1.apk",
+      "bytes": 17553,
+      "sha256": "827663a3b930981a13ac88d0780513d1d5afe05205b4d2c360fb171939122a60"
+    },
+    {
+      "file": "kmod-nf-nat6-6.18.60-r1.apk",
+      "bytes": 765,
+      "sha256": "14f511f57310e9d137545d83ae3fe8a17141e7f3770b495fe2b2740495ca89fe"
+    },
+    {
+      "file": "kmod-nf-nathelper-6.18.60-r1.apk",
+      "bytes": 6411,
+      "sha256": "d1f900d869acb87da598c8cfd4b022d8c2691a88eae4e31d9ba891b210a6488b"
+    },
+    {
+      "file": "kmod-nf-nathelper-amanda-6.18.60-r1.apk",
+      "bytes": 4323,
+      "sha256": "f03baf2fe3c0d1055842ff14d361cd02ef5088bbfd568f403e266f7065dcee36"
+    },
+    {
+      "file": "kmod-nf-nathelper-broadcast-6.18.60-r1.apk",
+      "bytes": 1934,
+      "sha256": "58f4204b0b00e191f261034573e1079a1713ff006efe31bc178b05d2491136ce"
+    },
+    {
+      "file": "kmod-nf-nathelper-extra-6.18.60-r1.apk",
+      "bytes": 1013,
+      "sha256": "c4565e0097b6a9ae0332433b3c5c3a4d9c7eb346b58dc2c4713f5eaac525e0e9"
+    },
+    {
+      "file": "kmod-nf-nathelper-h323-6.18.60-r1.apk",
+      "bytes": 19397,
+      "sha256": "20d4ce9ab31d8efe52fe2901b2dea20ae1defdf1b98eb70428c5e8617e4bcce7"
+    },
+    {
+      "file": "kmod-nf-nathelper-irc-6.18.60-r1.apk",
+      "bytes": 5356,
+      "sha256": "19f57c854e981863b7bf39b8bd9d9b07aa7aa2ec1b89360d2de3f4539458294e"
+    },
+    {
+      "file": "kmod-nf-nathelper-netbios-6.18.60-r1.apk",
+      "bytes": 1921,
+      "sha256": "9eb5bcbce3488edc7f8e39dfe135ea61b713e8afe394fcfc1b76dd726d7f5e9a"
+    },
+    {
+      "file": "kmod-nf-nathelper-pptp-6.18.60-r1.apk",
+      "bytes": 5530,
+      "sha256": "f76fd8f3a98b2aa10f2de2ccf6b154117c91f373b9a831338da638866443cbe0"
+    },
+    {
+      "file": "kmod-nf-nathelper-rtsp-6.18.60.3.27-r4.apk",
+      "bytes": 10007,
+      "sha256": "835fb42a6f91ea2f925a8caccfe09b0ab75b8b4bd090ad72cb2b3097ff33daa0"
+    },
+    {
+      "file": "kmod-nf-nathelper-sane-6.18.60-r1.apk",
+      "bytes": 2885,
+      "sha256": "ce1cb477566f281e7585725330058c0144393faa9f0a41ee062ab15857a3c3e2"
+    },
+    {
+      "file": "kmod-nf-nathelper-sip-6.18.60-r1.apk",
+      "bytes": 17804,
+      "sha256": "bfbf792c3420747c606e3efb99c8f70a3589a2cba344f8e3ee57f9bccf10a6a4"
+    },
+    {
+      "file": "kmod-nf-nathelper-snmp-6.18.60-r1.apk",
+      "bytes": 3892,
+      "sha256": "19eb55ee807b249a6778b2938753e9837f3727d17a03c63b440d0766ea9a514a"
+    },
+    {
+      "file": "kmod-nf-nathelper-tftp-6.18.60-r1.apk",
+      "bytes": 3666,
+      "sha256": "2701f02de6a5f8300525aa6994366133b891944999f4f0ee3e5d67480271c38c"
+    },
+    {
+      "file": "kmod-nf-reject-6.18.60-r1.apk",
+      "bytes": 4282,
+      "sha256": "397995a0021de269cdb8aa77f027a4c7002e3f3b8bad93bfaed8eef5f42e470e"
+    },
+    {
+      "file": "kmod-nf-reject6-6.18.60-r1.apk",
+      "bytes": 4682,
+      "sha256": "4e3f5c7badbb6c091c3fe958c71be0c62126c6fce0d0bfb6849c158c181315dd"
+    },
+    {
+      "file": "kmod-nf-socket-6.18.60-r1.apk",
+      "bytes": 3375,
+      "sha256": "5f1fc04334c109a5d728a3a9f9534940b6be17adf1ba7407d899b15dfb0312a0"
+    },
+    {
+      "file": "kmod-nf-tproxy-6.18.60-r1.apk",
+      "bytes": 3720,
+      "sha256": "d4eef61bdc98acc3945d8550ce1cb30f248f6d3a13e54bbcd5f05c5ff8e544cf"
+    },
+    {
+      "file": "kmod-nfnetlink-6.18.60-r1.apk",
+      "bytes": 6299,
+      "sha256": "74ed54b904c6e4c5b9963e51c7163f59827914462e49a85061d7b4600ad91466"
+    },
+    {
+      "file": "kmod-nfnetlink-cthelper-6.18.60-r1.apk",
+      "bytes": 5730,
+      "sha256": "64a5b9fd88e52e214333a5ea868d83de0b8aaefb868af867ced23a17706c82cc"
+    },
+    {
+      "file": "kmod-nfnetlink-cttimeout-6.18.60-r1.apk",
+      "bytes": 5628,
+      "sha256": "8d4f653a6597d4ee591c91da22cd289703fda5d3fdaffc7c443de9502a5459f4"
+    },
+    {
+      "file": "kmod-nfnetlink-log-6.18.60-r1.apk",
+      "bytes": 7913,
+      "sha256": "51364215fc637163ca2abdb1be9f3842b670891e7ee43e5b4604bb524b40400c"
+    },
+    {
+      "file": "kmod-nfnetlink-queue-6.18.60-r1.apk",
+      "bytes": 11754,
+      "sha256": "6cea77751854cfe1146b64f3154e4d747b8c80a8373651bbab936f106698689a"
+    },
+    {
+      "file": "kmod-nft-arp-6.18.60-r1.apk",
+      "bytes": 760,
+      "sha256": "a52be84be6987bc93c79cc88ed16c4dc02db6f2921ee10412911a8aa48cc46f5"
+    },
+    {
+      "file": "kmod-nft-bridge-6.18.60-r1.apk",
+      "bytes": 7035,
+      "sha256": "f2c18e17efe3470e14ee07728ace9151010864e1625470f7c625423d0c7bad0d"
+    },
+    {
+      "file": "kmod-nft-compat-6.18.60-r1.apk",
+      "bytes": 5716,
+      "sha256": "b7833d0a7a6300be9cfba232d471b50447ccae7248418174619364e69e2e58bc"
+    },
+    {
+      "file": "kmod-nft-connlimit-6.18.60-r1.apk",
+      "bytes": 2801,
+      "sha256": "4c1a203edc6d905c426cf651b5d61683b9543e837780bfb7c9a66838f81524ef"
+    },
+    {
+      "file": "kmod-nft-core-6.18.60-r1.apk",
+      "bytes": 131112,
+      "sha256": "a6da5b45c874bcde7993594ba6ce60feeb9d219ef4a4d20e3845bcee4c0efe54"
+    },
+    {
+      "file": "kmod-nft-dup-inet-6.18.60-r1.apk",
+      "bytes": 2409,
+      "sha256": "480884ff339b4fd31c37dae10ae6cddf100b5f8c5b8421659bcfcbbe3649cfb9"
+    },
+    {
+      "file": "kmod-nft-fib-6.18.60-r1.apk",
+      "bytes": 6890,
+      "sha256": "7c2e6e1327ae70611f548d25d49dce869d1a678894bc8fa2609467cb8a497d04"
+    },
+    {
+      "file": "kmod-nft-fullcone-6.18.60.2023.05.17~07d93b62-r5.apk",
+      "bytes": 9801,
+      "sha256": "f57f7844db1df8496942326b88294c52b99d440bfb908620d50f9112a89e8881"
+    },
+    {
+      "file": "kmod-nft-nat-6.18.60-r1.apk",
+      "bytes": 5336,
+      "sha256": "7fa90fa157ad241a7abd61b31013378e3cbbe8c0bd16b9ef2c0a1ca0fb03d8df"
+    },
+    {
+      "file": "kmod-nft-netdev-6.18.60-r1.apk",
+      "bytes": 4788,
+      "sha256": "196192dea4ddf866b07da968de656b2101659a2ab0716c221da49debd63ca893"
+    },
+    {
+      "file": "kmod-nft-offload-6.18.60-r1.apk",
+      "bytes": 4191,
+      "sha256": "0e6cf89d89a6f1d2014b0bf95b5a5b5c7ce2d555dbf1fbf35a28cc22b9b3f19c"
+    },
+    {
+      "file": "kmod-nft-queue-6.18.60-r1.apk",
+      "bytes": 3115,
+      "sha256": "487e412ed04fe90a4e714635f857648595fe3f17216d386da3a63d021efbb78c"
+    },
+    {
+      "file": "kmod-nft-socket-6.18.60-r1.apk",
+      "bytes": 3027,
+      "sha256": "ff7f367bedac8c5c01638e6f96a7050790d06a46a2355cbe518963a7a59b9937"
+    },
+    {
+      "file": "kmod-nft-tproxy-6.18.60-r1.apk",
+      "bytes": 3485,
+      "sha256": "92006265f42d4f85ff647b5261932f3088a85be342a7adcf455ce5c9110727ae"
+    },
+    {
+      "file": "kmod-nft-xfrm-6.18.60-r1.apk",
+      "bytes": 3000,
+      "sha256": "9b82308e4ada25cf50f445167d1806523f456805507d038ffc00e923488e82b6"
+    },
+    {
+      "file": "kmod-niu-6.18.60-r1.apk",
+      "bytes": 47388,
+      "sha256": "718c7fb69353ed51eac06a61021e5b6785994bc28f7938c5d7ae1d48b07c7fc0"
+    },
+    {
+      "file": "kmod-nlmon-6.18.60-r1.apk",
+      "bytes": 2185,
+      "sha256": "c01acce7df50f16945325971b67a19517d1f54f4be9a258a69ccfdf7c1ddcb31"
+    },
+    {
+      "file": "kmod-nls-base-6.18.60-r1.apk",
+      "bytes": 760,
+      "sha256": "1aacf7e4b2aa757a8b566572658a0fb3d903d758abafd32ca509fc964aba07c7"
+    },
+    {
+      "file": "kmod-nls-cp1250-6.18.60-r1.apk",
+      "bytes": 2889,
+      "sha256": "7a07fb6b8bd41aa6dee153ed6496d70f1d2cc676cd9721715747b535a54a0b0d"
+    },
+    {
+      "file": "kmod-nls-cp1251-6.18.60-r1.apk",
+      "bytes": 2805,
+      "sha256": "45cd5c0b269cc1b7f41d083ff80c60a9c1742d8090ccd07ffef97ab4c62637f0"
+    },
+    {
+      "file": "kmod-nls-cp437-6.18.60-r1.apk",
+      "bytes": 2965,
+      "sha256": "0395fd40c101ef4ed2d8621bc8ef8b33fd3a8626d3a41110bd17d28c5a2d67b9"
+    },
+    {
+      "file": "kmod-nls-cp775-6.18.60-r1.apk",
+      "bytes": 2990,
+      "sha256": "1deda553b96180b07b71f42c62f156acbcb0fc9b2db15eab91dd85d2485c3d50"
+    },
+    {
+      "file": "kmod-nls-cp850-6.18.60-r1.apk",
+      "bytes": 2916,
+      "sha256": "57d860ba98b1c69e5bdac2644df655aef56f4f357fab349c32ece964cc69ea46"
+    },
+    {
+      "file": "kmod-nls-cp852-6.18.60-r1.apk",
+      "bytes": 2996,
+      "sha256": "7b74c2155989434682318efdc47037f624bf04e6d8b5213f320985f2337ffc2e"
+    },
+    {
+      "file": "kmod-nls-cp862-6.18.60-r1.apk",
+      "bytes": 2924,
+      "sha256": "e288e7456712a6e40b1c419b9ddb58c60f520c023665f78acd1db8ec1759b646"
+    },
+    {
+      "file": "kmod-nls-cp864-6.18.60-r1.apk",
+      "bytes": 2907,
+      "sha256": "b1553f4d9c6a817b19f095111c0205ed2f4ba7d640d485e03b632a2b13daf550"
+    },
+    {
+      "file": "kmod-nls-cp866-6.18.60-r1.apk",
+      "bytes": 2817,
+      "sha256": "24c678198608fc8a1604e285162e97af146d862a86a3232d5feee88d0a8f6c44"
+    },
+    {
+      "file": "kmod-nls-cp932-6.18.60-r1.apk",
+      "bytes": 41587,
+      "sha256": "1dd8ad4bba2f827fcbe6d1958649bb9e171aacde38a8bb96a57837a330095fba"
+    },
+    {
+      "file": "kmod-nls-cp936-6.18.60-r1.apk",
+      "bytes": 85015,
+      "sha256": "bc4df4d992c26fed5163fb784e4c2f3ef3a2d43cb6673d1f8b686961817f0cf7"
+    },
+    {
+      "file": "kmod-nls-cp950-6.18.60-r1.apk",
+      "bytes": 61177,
+      "sha256": "6e36388d8104e1a47b1d16e2f03d2518ecc17a2257065e1ce1cbfc86f2329934"
+    },
+    {
+      "file": "kmod-nls-iso8859-1-6.18.60-r1.apk",
+      "bytes": 2633,
+      "sha256": "0debec2f7e6403bd70df8bff41cd8314d55f119654d5fc5cfbf48bb016cc5117"
+    },
+    {
+      "file": "kmod-nls-iso8859-13-6.18.60-r1.apk",
+      "bytes": 2844,
+      "sha256": "6c1145d7ff55ffe3f696ad3c6b1ed315a067cd89501225e42fa7f552d9b03f2e"
+    },
+    {
+      "file": "kmod-nls-iso8859-15-6.18.60-r1.apk",
+      "bytes": 2709,
+      "sha256": "ab9bac3dcd2923f5445d1dcb930aa53638565ea4b086a218d67dad763a4b814e"
+    },
+    {
+      "file": "kmod-nls-iso8859-2-6.18.60-r1.apk",
+      "bytes": 2838,
+      "sha256": "dd685ba583aa9c9ce0ff8f02794305866a574a57d0d0770156a7a94e2450542d"
+    },
+    {
+      "file": "kmod-nls-iso8859-6-6.18.60-r1.apk",
+      "bytes": 2548,
+      "sha256": "107e47f11a54fd809ab002123b9fb4a711ab5ad82f99ad162179dff5bce9cc54"
+    },
+    {
+      "file": "kmod-nls-iso8859-8-6.18.60-r1.apk",
+      "bytes": 2716,
+      "sha256": "265d51a074b722378f835e49128a31b8b7a3b574f7de05863dc960895a0fa946"
+    },
+    {
+      "file": "kmod-nls-koi8r-6.18.60-r1.apk",
+      "bytes": 2833,
+      "sha256": "724318c176042d21eb98ea1f3660f3c3e35c5c38dda7692d4503d109f2737dd0"
+    },
+    {
+      "file": "kmod-nls-ucs2-utils-6.18.60-r1.apk",
+      "bytes": 1663,
+      "sha256": "118a845d0cdaa15dc69e05a64d5a9ee5c21840b3790bf9cac462e69df741d570"
+    },
+    {
+      "file": "kmod-nls-utf8-6.18.60-r1.apk",
+      "bytes": 1906,
+      "sha256": "e326669c53219ca54868a1ccee8991c81a4f1c46ca47e4107b95e686a18b2d99"
+    },
+    {
+      "file": "kmod-nsh-6.18.60-r1.apk",
+      "bytes": 3061,
+      "sha256": "6e683c1b472598e383289db1cb03c6690c72d8288ccef1a57afb0342b6bd97fb"
+    },
+    {
+      "file": "kmod-nvme-6.18.60-r1.apk",
+      "bytes": 63500,
+      "sha256": "6f74c6004e9b13968d1f330e6933cd366098d8c2359e5f7224e60580163131d7"
+    },
+    {
+      "file": "kmod-oaf-6.18.60.2025.07.03~a9e4637b-r2.apk",
+      "bytes": 165679,
+      "sha256": "8eff31035f0c27b494b5d5104826348ef56ccd9b62542296b08c93d01bf566f8"
+    },
+    {
+      "file": "kmod-of-mdio-6.18.60-r1.apk",
+      "bytes": 904,
+      "sha256": "8591f207b27ea67e7df04e7b31fbe98fdd8a90e21ce78d42d2e3f89cc8ee8c8b"
+    },
+    {
+      "file": "kmod-oid-registry-6.18.60-r1.apk",
+      "bytes": 3113,
+      "sha256": "00c68e243ecae5e2c084b2967c51d69431c436a07c8b4958d9053d0b1cfb98ea"
+    },
+    {
+      "file": "kmod-openvswitch-6.18.60.2.17.9-r2.apk",
+      "bytes": 73570,
+      "sha256": "af3ac3df1a4db792850753f993ae160943704e7b3b1ecd632691ed36e5140b00"
+    },
+    {
+      "file": "kmod-openvswitch-geneve-6.18.60.2.17.9-r2.apk",
+      "bytes": 2300,
+      "sha256": "576859ea3df5cacb843cf13805471dd19a91ce7e63424ecde685976dfb533d70"
+    },
+    {
+      "file": "kmod-openvswitch-gre-6.18.60.2.17.9-r2.apk",
+      "bytes": 2138,
+      "sha256": "a78685d859355f9c02a8cb4db6bee28d46e180eb8c6fbd14d166ddac198c65f9"
+    },
+    {
+      "file": "kmod-openvswitch-vxlan-6.18.60.2.17.9-r2.apk",
+      "bytes": 2715,
+      "sha256": "dd9fe134e173385903119e8960e17fdc697bff8dc9c3227786b9ade406ad8ca5"
+    },
+    {
+      "file": "kmod-ovpn-backports-6.18.60.7.0.0.2026032400-r3.apk",
+      "bytes": 29442,
+      "sha256": "af5d0a72f7bb6f52271cc0994c23e31ae25414ee7014b4c5ee82b7a14b5a3b7c"
+    },
+    {
+      "file": "kmod-owl-loader-6.18.60.6.18.26-r1.apk",
+      "bytes": 3630,
+      "sha256": "e3f4f828811cdac61778fdb2a9773d83d7e06df14022aec0092c71c38725841d"
+    },
+    {
+      "file": "kmod-packet-diag-6.18.60-r1.apk",
+      "bytes": 3200,
+      "sha256": "a9bc17ac4cf2f6b35372090c4525ea4ff48e957535696b803562654fd87e78a0"
+    },
+    {
+      "file": "kmod-parport-pc-6.18.60-r1.apk",
+      "bytes": 15166,
+      "sha256": "e1834fbe4726f53a380405be2bbedce2a1aa7a7efe4a5f1ec56c52a0fb8b8cff"
+    },
+    {
+      "file": "kmod-pcnet32-6.18.60-r1.apk",
+      "bytes": 19159,
+      "sha256": "be83b9458871b70edf6845b647e12f727d28c8da91a41a4664733872b1239192"
+    },
+    {
+      "file": "kmod-pf-ring-6.18.60.8.6.1-r3.apk",
+      "bytes": 60858,
+      "sha256": "2049943b080c63c4cdd89e8c698d8a394a9e47a6da26367e1d347775cba8ed05"
+    },
+    {
+      "file": "kmod-phy-aeonsemi-as21xxx-6.18.60-r1.apk",
+      "bytes": 5613,
+      "sha256": "df18c986d8d377d3fc4e04c2388e2c3e6dd33ef35ecd09fb1067acb9fee26414"
+    },
+    {
+      "file": "kmod-phy-airoha-en8811h-6.18.60-r1.apk",
+      "bytes": 6840,
+      "sha256": "8c703c06611a14486733b6e5db27fedcbb44a8b391ec6ca30285ea2020e5dc1b"
+    },
+    {
+      "file": "kmod-phy-amd-6.18.60-r1.apk",
+      "bytes": 2154,
+      "sha256": "dc6738462290aae9eac773f0750bc93dce688bcf9c1b67eb5128a3373d0cb679"
+    },
+    {
+      "file": "kmod-phy-aquantia-6.18.60-r1.apk",
+      "bytes": 12238,
+      "sha256": "66aa01a6a16d45d156f241827935e88518320952f78dfab44d1ed39141cd2789"
+    },
+    {
+      "file": "kmod-phy-at803x-6.18.60-r1.apk",
+      "bytes": 6487,
+      "sha256": "6e55ca96ae37dee74b8d67e0e4e765a7747ff768b064e9b3aa0f71af73c226d9"
+    },
+    {
+      "file": "kmod-phy-ax88796b-6.18.60-r1.apk",
+      "bytes": 2285,
+      "sha256": "dd064ebfae802707abde3d6ede8bdc07491cdd9c2d64ace8e53165e1e9c99e75"
+    },
+    {
+      "file": "kmod-phy-bcm7xxx-6.18.60-r1.apk",
+      "bytes": 5953,
+      "sha256": "68ba260da197b4e0e24fbe86faba050e5756d9bec91bfc16541455b3e7642510"
+    },
+    {
+      "file": "kmod-phy-bcm84881-6.18.60-r1.apk",
+      "bytes": 2942,
+      "sha256": "9d97132108bd7df456707562eadae74c04869cdbc1ca569cb31ade27d27bdfad"
+    },
+    {
+      "file": "kmod-phy-broadcom-6.18.60-r1.apk",
+      "bytes": 7811,
+      "sha256": "0db350f9f24c006c5a4dee720941e79050ba0a44ba6fc98cac138aae813abbe2"
+    },
+    {
+      "file": "kmod-phy-intel-xway-6.18.60-r1.apk",
+      "bytes": 4443,
+      "sha256": "367483e05530a2a2b78790d073c4c0deb3c00841c9bfbf662b4194d756e6170a"
+    },
+    {
+      "file": "kmod-phy-marvell-6.18.60-r1.apk",
+      "bytes": 13174,
+      "sha256": "7992b99e698064f92e9350c12d3b528763d7855e21bb8bc4f7abc14cfbcbce1a"
+    },
+    {
+      "file": "kmod-phy-marvell-10g-6.18.60-r1.apk",
+      "bytes": 5582,
+      "sha256": "44f0a30d75896675d2601d727aaf594e554b08ed5fdc9a265434a606336e63aa"
+    },
+    {
+      "file": "kmod-phy-maxlinear-6.18.60-r1.apk",
+      "bytes": 7547,
+      "sha256": "d3757d9a3b98cf2b40227dde0ed45937e298401d129be5398068b978ff239022"
+    },
+    {
+      "file": "kmod-phy-micrel-6.18.60-r1.apk",
+      "bytes": 18694,
+      "sha256": "d1b5372bb2909f79ca5678132a0bfcf58dfdff78288665877238025cc748ed49"
+    },
+    {
+      "file": "kmod-phy-microchip-6.18.60-r1.apk",
+      "bytes": 3874,
+      "sha256": "8ccd8e7830d72a1d75556cb030658dfd525ad0ea917fb06939ab3d47c68ad20f"
+    },
+    {
+      "file": "kmod-phy-motorcomm-6.18.60-r1.apk",
+      "bytes": 14980,
+      "sha256": "dc3b5b8a42ad26396a33870450436642f18c47595cb482bfa302d64646464f1e"
+    },
+    {
+      "file": "kmod-phy-qca83xx-6.18.60-r1.apk",
+      "bytes": 3058,
+      "sha256": "25448fd178d312224fc477935da0298ec6f37f9dea47e74408efdf47072ba010"
+    },
+    {
+      "file": "kmod-phy-realtek-6.18.60-r1.apk",
+      "bytes": 18669,
+      "sha256": "6c4dbcda97579c1a3fdab0213635ac5eae75c5b214aada8a5bcdfcdc460509f6"
+    },
+    {
+      "file": "kmod-phy-smsc-6.18.60-r1.apk",
+      "bytes": 5217,
+      "sha256": "76f55ef142dee15cd4e866fe1b817f61439350f3206af96d52ca65a3b1f3c2ed"
+    },
+    {
+      "file": "kmod-phy-vitesse-6.18.60-r1.apk",
+      "bytes": 3916,
+      "sha256": "4e914e1d756d9d7a909ac9cd6fe3cac2a384d931c9a6912ca36ffa6b3ee94748"
+    },
+    {
+      "file": "kmod-phylib-broadcom-6.18.60-r1.apk",
+      "bytes": 7822,
+      "sha256": "d959a16a520398b18ea8afa8eb76c789986bd55828f1e319eaad160ef6e58799"
+    },
+    {
+      "file": "kmod-phylib-qcom-6.18.60-r1.apk",
+      "bytes": 5444,
+      "sha256": "649b73e51dfd38cba244114f440c1e99547c42820ff2539061487a62b18d9f23"
+    },
+    {
+      "file": "kmod-phylink-6.18.60-r1.apk",
+      "bytes": 944,
+      "sha256": "939ce60fdbc5b8c9cebc9aee8b9fac36bbe7e9878b78277f0d4cc6484755c939"
+    },
+    {
+      "file": "kmod-pinctrl-mcp23s08-6.18.60-r1.apk",
+      "bytes": 5463,
+      "sha256": "839c5f1ab7f9c67a6a45541c0493592f591b151ff4aaebc8b44f0b99e0a3c032"
+    },
+    {
+      "file": "kmod-pinctrl-mcp23s08-i2c-6.18.60-r1.apk",
+      "bytes": 2407,
+      "sha256": "5bac257f1c8af7537e2c0635125a4fdd32478bb138666b1b58e9c8c8eb9dc50c"
+    },
+    {
+      "file": "kmod-pinctrl-mcp23s08-spi-6.18.60-r1.apk",
+      "bytes": 3499,
+      "sha256": "fd0ac24fe1157514f9827443cd2a6fc3060c49ec5e8a78d9640f18f4984c5199"
+    },
+    {
+      "file": "kmod-pktgen-6.18.60-r1.apk",
+      "bytes": 25027,
+      "sha256": "d02f5882ec4c2d367b90fef12f591d6d161c6d1438a8b429eefd2ea9223b74da"
+    },
+    {
+      "file": "kmod-pmbus-core-6.18.60-r1.apk",
+      "bytes": 19138,
+      "sha256": "6671887fba8ec9e68a7431787ab4275a28f64c99ffbb0026677279c5f85d4926"
+    },
+    {
+      "file": "kmod-pmbus-sensors-6.18.60-r1.apk",
+      "bytes": 3226,
+      "sha256": "b1fd7437e6b85e804b5e8f40e7ccb2d60a5884fc92f97174884b99af5e78df40"
+    },
+    {
+      "file": "kmod-pmbus-zl6100-6.18.60-r1.apk",
+      "bytes": 4231,
+      "sha256": "3879f6206894ad24cf80f0b2aa73d8a4c650d2fbd256375542d7667e5613918e"
+    },
+    {
+      "file": "kmod-polynomial-6.18.60-r1.apk",
+      "bytes": 1558,
+      "sha256": "fdbb39e38dbf3be0c000ef262f4f804c8821741274efc6c43ceee56a66220421"
+    },
+    {
+      "file": "kmod-ppdev-6.18.60-r1.apk",
+      "bytes": 24052,
+      "sha256": "a11f3163babf7048da579222f837d395f03d63ea196cdcc0264fdc315f227705"
+    },
+    {
+      "file": "kmod-ppp-6.18.60-r1.apk",
+      "bytes": 27464,
+      "sha256": "38aaef39fe00e1fc06fed3992757b47cf646cb47d60e2f829137ceb7df22b2c1"
+    },
+    {
+      "file": "kmod-ppp-synctty-6.18.60-r1.apk",
+      "bytes": 5704,
+      "sha256": "440e3445e784e0d482c91a6ae95ca8b0e5873d6aa95542bd7372415015167b53"
+    },
+    {
+      "file": "kmod-pppoa-6.18.60-r1.apk",
+      "bytes": 4454,
+      "sha256": "c5d9a3a0b5776c23fb7f4a62a0a92055db74cfef110f0a2302c0ff80f59155a2"
+    },
+    {
+      "file": "kmod-pppoe-6.18.60-r1.apk",
+      "bytes": 8968,
+      "sha256": "3aad327028696118f44d4e84c59cecb542f4287a7beeef00ae9543d013ed6d1f"
+    },
+    {
+      "file": "kmod-pppol2tp-6.18.60-r1.apk",
+      "bytes": 10244,
+      "sha256": "c12cbdcf5f25748df060c3eb0375d4c5f8360d8d73d61864d0e541ccc02a6d86"
+    },
+    {
+      "file": "kmod-pppox-6.18.60-r1.apk",
+      "bytes": 2959,
+      "sha256": "b91a9b257189a82ae655d2de1e9193643d51e3e0ab82bd421a39b51332782021"
+    },
+    {
+      "file": "kmod-pps-6.18.60-r1.apk",
+      "bytes": 6681,
+      "sha256": "0bed275c1ac6f735d8c5bc940afa58bd09af8afbf78b09bf268a0ba9d4932ad2"
+    },
+    {
+      "file": "kmod-pps-gpio-6.18.60-r1.apk",
+      "bytes": 3265,
+      "sha256": "99f1e804f9ff2ba2f92259dffaccf41be46a63cf667838e5b93fa8733b07cd37"
+    },
+    {
+      "file": "kmod-pps-ldisc-6.18.60-r1.apk",
+      "bytes": 2733,
+      "sha256": "eec6a7ef6c6e3cbd5ad6b68c4dcce8d511ca31e03e6e1839cc51a9d06ad4369c"
+    },
+    {
+      "file": "kmod-pptp-6.18.60-r1.apk",
+      "bytes": 6356,
+      "sha256": "c0b10d97c8c76f34e7d81bc494dbaa7ca375709a0d90f0fa3c5ae3dc0dca9e17"
+    },
+    {
+      "file": "kmod-pstore-6.18.60-r1.apk",
+      "bytes": 10007,
+      "sha256": "d179eb465697c764e60f45eecc455d41f7b1f73e30c60a950add87782530e752"
+    },
+    {
+      "file": "kmod-ptp-6.18.60-r1.apk",
+      "bytes": 16027,
+      "sha256": "d24ec9df2b01965ceee8b4899de454ff169551cdbdbd1b6c4aaa1dfb77b1b892"
+    },
+    {
+      "file": "kmod-qcom-qmi-helpers-6.18.60.6.18.26-r1.apk",
+      "bytes": 8812,
+      "sha256": "a2b6e5aef5f857a8935c544249b99e973fa0c363801c823ad42b290c8453dcf1"
+    },
+    {
+      "file": "kmod-qede-6.18.60-r1.apk",
+      "bytes": 240908,
+      "sha256": "fa1c36e2aa2332558e127311fed126cf3a276ff6a9e9cf8526f9fe773746fd0c"
+    },
+    {
+      "file": "kmod-qlcnic-6.18.60-r1.apk",
+      "bytes": 119115,
+      "sha256": "d4aac33489fc5e59a5d0306474dc7f194c1cbe6611ceead42c6870f2f6d4dab5"
+    },
+    {
+      "file": "kmod-qrtr-6.18.60-r1.apk",
+      "bytes": 12976,
+      "sha256": "91f1fc696d6b692f84277648a95c900b8186b4598352bbd1c6f0586f71ca3151"
+    },
+    {
+      "file": "kmod-qrtr-mhi-6.18.60-r1.apk",
+      "bytes": 2768,
+      "sha256": "15b2f4bed6112122cec5a979864b33f26ed5eda61484cf8402f16e82c16c0c01"
+    },
+    {
+      "file": "kmod-qrtr-tun-6.18.60-r1.apk",
+      "bytes": 2970,
+      "sha256": "db3344a094f33ba68cfeab03c02e7faca5db9a987cdea992348b30964a03f272"
+    },
+    {
+      "file": "kmod-r6040-6.18.60-r1.apk",
+      "bytes": 8375,
+      "sha256": "bc050193a72492f4b8418a083c02eeaed2497f8b59e05dd1ff3bfcb233f9ff4b"
+    },
+    {
+      "file": "kmod-r8101-6.18.60.1.039.00-r6.apk",
+      "bytes": 73039,
+      "sha256": "049ae5d041eedb3604299fdc842b95945cf2d4de913dfe9ddd0675dd56025ddd"
+    },
+    {
+      "file": "kmod-r8125-6.18.60.9.016.01-r1.apk",
+      "bytes": 98491,
+      "sha256": "acaaeab5cd0ab52e7fecb842f616e9a4fbbddef6ac83781aa1c69c7fde291be7"
+    },
+    {
+      "file": "kmod-r8126-6.18.60.10.016.00-r1.apk",
+      "bytes": 76216,
+      "sha256": "f5bb5b48c18eaa99c64dbbac4ceb45f62426f40fbabb96282223265fce2c531c"
+    },
+    {
+      "file": "kmod-r8127-6.18.60.11.015.00-r1.apk",
+      "bytes": 79110,
+      "sha256": "cc7eddfb99a29e37c286de19608089cf8fabff8710fcee507d8c0796355de2ad"
+    },
+    {
+      "file": "kmod-r8168-6.18.60.8.055.00-r5.apk",
+      "bytes": 175665,
+      "sha256": "988c609e29a4c5641aa6b019f23619edf62894e56496ac3de76f9b34f2acbc13"
+    },
+    {
+      "file": "kmod-r8169-6.18.60-r1.apk",
+      "bytes": 41175,
+      "sha256": "a2d4ae394d17943daf33d29950c1b9614357e8a71bbbf87d6ae688c4db73291c"
+    },
+    {
+      "file": "kmod-ramoops-6.18.60-r1.apk",
+      "bytes": 11389,
+      "sha256": "bbcc5c7c23cd8b8b0f556e40871c6ac9880119246a141617180c531f2f28c7fc"
+    },
+    {
+      "file": "kmod-random-core-6.18.60-r1.apk",
+      "bytes": 763,
+      "sha256": "ef87e8cc431197ce70d1e202b9d4a9d6bbf45455fe073d35d2c9c54a80e41949"
+    },
+    {
+      "file": "kmod-reed-solomon-6.18.60-r1.apk",
+      "bytes": 5836,
+      "sha256": "6532b5e68b92d586928b427c8fba45f218e037e51be8fd8bf9fe75ca173c5168"
+    },
+    {
+      "file": "kmod-regmap-core-6.18.60-r1.apk",
+      "bytes": 738,
+      "sha256": "473debaa274dcb856d03da9918a1330c7a5b48523429de91beeb0fab53cacdf0"
+    },
+    {
+      "file": "kmod-regmap-i2c-6.18.60-r1.apk",
+      "bytes": 2874,
+      "sha256": "cacaf52fa3522098c83ee3aaf77bafe98611f301ccb0764734a489065499f926"
+    },
+    {
+      "file": "kmod-regmap-mmio-6.18.60-r1.apk",
+      "bytes": 760,
+      "sha256": "4760bb2cbfe6dd95459d2aca31eda8cdc1fbde5edfe880d0d1c36a3f8dd11dd2"
+    },
+    {
+      "file": "kmod-regmap-spi-6.18.60-r1.apk",
+      "bytes": 2508,
+      "sha256": "c3f6d8283559f730e1a8056e546faefe48a58716910564eb9781ec50e9e29dae"
+    },
+    {
+      "file": "kmod-regulator-userspace-consumer-6.18.60-r1.apk",
+      "bytes": 3260,
+      "sha256": "52651e6b70c64b96c48a51b3f30115517cebadc9abdf7eee584f38d49b0c00c6"
+    },
+    {
+      "file": "kmod-rmnet-6.18.60-r1.apk",
+      "bytes": 10947,
+      "sha256": "d959e6f484762b38634218eaa093f2964b9686ed7255bd66c3a9246f50b3b7dd"
+    },
+    {
+      "file": "kmod-rsi91x-6.18.60.6.18.26-r1.apk",
+      "bytes": 33614,
+      "sha256": "7aab085c4b46281b56f2b09f95615e14fadcf1b814e5456120ce18414e1c1533"
+    },
+    {
+      "file": "kmod-rsi91x-sdio-6.18.60.6.18.26-r1.apk",
+      "bytes": 12395,
+      "sha256": "72096b37878d97bab32a559cd813f3563470d6b9b977dea651e37c67db1a7907"
+    },
+    {
+      "file": "kmod-rsi91x-usb-6.18.60.6.18.26-r1.apk",
+      "bytes": 7393,
+      "sha256": "9bb50749e32de2dc16274d702186dbbeefe99645770443bd79663fe1148c4088"
+    },
+    {
+      "file": "kmod-rt2800-lib-6.18.60.6.18.26-r1.apk",
+      "bytes": 55645,
+      "sha256": "0787bc5f0943f37d39f6ba35f8537db791241b820c3c5b2eb85b877252c5ecdc"
+    },
+    {
+      "file": "kmod-rt2800-mmio-6.18.60.6.18.26-r1.apk",
+      "bytes": 6088,
+      "sha256": "5c6468fad02f208206278d6eed0b9b54ed3f5acc5dfbd6713a14e8997e41e405"
+    },
+    {
+      "file": "kmod-rt2800-pci-6.18.60.6.18.26-r1.apk",
+      "bytes": 5155,
+      "sha256": "a7a26fe50dea3d4c81b9f69db8b24f30c0b9d41ec27c65253ffa66ad1ebfa550"
+    },
+    {
+      "file": "kmod-rt2800-usb-6.18.60.6.18.26-r1.apk",
+      "bytes": 9267,
+      "sha256": "6c6adc46e62b0421897c17dd0dc4cf74838ee6a31e425c18f18d577fc2712ef2"
+    },
+    {
+      "file": "kmod-rt2x00-lib-6.18.60.6.18.26-r1.apk",
+      "bytes": 25941,
+      "sha256": "e98369d77195bee014653d7c0319c5613c3e0b319e4be2b8f02f8a7cb9c5d722"
+    },
+    {
+      "file": "kmod-rt2x00-mmio-6.18.60.6.18.26-r1.apk",
+      "bytes": 3004,
+      "sha256": "1e184fbf84eb1730ea58de8fb82c43e1b13f2ff2f053e9c6018544ff3f227139"
+    },
+    {
+      "file": "kmod-rt2x00-pci-6.18.60.6.18.26-r1.apk",
+      "bytes": 2729,
+      "sha256": "11ba4af256126af211cd677078cb8b711576d1a3bd38cb4926ccb517d0f8f3f8"
+    },
+    {
+      "file": "kmod-rt2x00-usb-6.18.60.6.18.26-r1.apk",
+      "bytes": 7620,
+      "sha256": "dffacac4742e3a0b1f0d9c3144a16bcd44e4b1364735904ff8e448c3ad311321"
+    },
+    {
+      "file": "kmod-rt61-pci-6.18.60.6.18.26-r1.apk",
+      "bytes": 14019,
+      "sha256": "4fb93a241e14ffd73b7df8a6f656da735e65151eb5d9de68766715d868047fc9"
+    },
+    {
+      "file": "kmod-rt73-usb-6.18.60.6.18.26-r1.apk",
+      "bytes": 12608,
+      "sha256": "465e000cad5b71c3a8102738851c447b96d9bce86c073fcbc0db8fdd3fb9b25d"
+    },
+    {
+      "file": "kmod-rtc-bq32k-6.18.60-r1.apk",
+      "bytes": 3778,
+      "sha256": "e554306e12abdc67418c30c5790a87b75d601233f777ecea1b5fc2e3f7390a62"
+    },
+    {
+      "file": "kmod-rtc-ds1307-6.18.60-r1.apk",
+      "bytes": 9323,
+      "sha256": "f2008f6a914b72f930342d26f4a6c3ca1e36de9feed4a4df0df7fdb8c3337c7f"
+    },
+    {
+      "file": "kmod-rtc-ds1374-6.18.60-r1.apk",
+      "bytes": 3520,
+      "sha256": "b2bf485e66540346330a1d73d0b0c03d7b7ec41d5db64a205a6570182641929d"
+    },
+    {
+      "file": "kmod-rtc-ds1672-6.18.60-r1.apk",
+      "bytes": 2527,
+      "sha256": "79a62a9aba2c4234c2e4273e6a351261d13a31cb49e81fc8bc6822c6e084be21"
+    },
+    {
+      "file": "kmod-rtc-em3027-6.18.60-r1.apk",
+      "bytes": 2578,
+      "sha256": "ee2e1953549268b61896e1a3861a08ec50e19ff3a6e53955802d844feed67545"
+    },
+    {
+      "file": "kmod-rtc-isl1208-6.18.60-r1.apk",
+      "bytes": 6971,
+      "sha256": "957227c5d1e3ade7a2fd2e697e69a280e8ca51b4a97bb5ffca1c0ef34c06085e"
+    },
+    {
+      "file": "kmod-rtc-pcf2123-6.18.60-r1.apk",
+      "bytes": 3850,
+      "sha256": "c9401a81dc1878c6e2616af84a03455e5c9e2d7d89e7877632726448ec0099e7"
+    },
+    {
+      "file": "kmod-rtc-pcf2127-6.18.60-r1.apk",
+      "bytes": 7831,
+      "sha256": "746bbff05deb9cbed6b74220d7594192de49b9af2c93fb91816bc0ba952d2832"
+    },
+    {
+      "file": "kmod-rtc-pcf8563-6.18.60-r1.apk",
+      "bytes": 4626,
+      "sha256": "f3369e8d52f766165f57400d2a5c5bd2502e5b4fc311c485faffa9017d29e14b"
+    },
+    {
+      "file": "kmod-rtc-r7301-6.18.60-r1.apk",
+      "bytes": 4228,
+      "sha256": "1733a32e5ef461e5fe08069cbbff745eff213d4de5e61df1cc9fa6efd3ba495e"
+    },
+    {
+      "file": "kmod-rtc-rs5c372a-6.18.60-r1.apk",
+      "bytes": 6095,
+      "sha256": "0a35381ca41c25c6ecaa96c9bac7e9132117906583436a8364f8b99eecf97b51"
+    },
+    {
+      "file": "kmod-rtc-rx8025-6.18.60-r1.apk",
+      "bytes": 4579,
+      "sha256": "3dc766c336578795f0c7b009ea1454e82241eaa35526ee28be678f92c23c577c"
+    },
+    {
+      "file": "kmod-rtc-s35390a-6.18.60-r1.apk",
+      "bytes": 4082,
+      "sha256": "3cb90f503235e29fd761a1d52b2cba9538963a75f6e8e4a417bc3abd956358ee"
+    },
+    {
+      "file": "kmod-rtc-x1205-6.18.60-r1.apk",
+      "bytes": 4797,
+      "sha256": "bb2d855854e8a80a56f5999dcc59707485def750cc2afb0ecf6d7555dae210fb"
+    },
+    {
+      "file": "kmod-rtl8188eu-6.18.60.2025.02.04~af3bf004-r2.apk",
+      "bytes": 508034,
+      "sha256": "30990d4dbe14a84f75fadcc7fa2a3ae64793e9c4b3ca5a5eb57c5c2474b72a6c"
+    },
+    {
+      "file": "kmod-rtl8189es-6.18.60.2025.09.27~0a5d0411-r1.apk",
+      "bytes": 802331,
+      "sha256": "048fc3f8475c5e7313ead957ea05a9c66661f92b0c4ca1ad0998f037807839fd"
+    },
+    {
+      "file": "kmod-rtl8192c-common-6.18.60.6.18.26-r1.apk",
+      "bytes": 19413,
+      "sha256": "b11d59f1cdc4f96464ac785f3689a6e9963bfe8762baf07afe3185f775cdee5c"
+    },
+    {
+      "file": "kmod-rtl8192ce-6.18.60.6.18.26-r1.apk",
+      "bytes": 24342,
+      "sha256": "3c747d5adeeeea301a7b0e29d88d1e56f544c81ad707dcc626b69038766a8a52"
+    },
+    {
+      "file": "kmod-rtl8192cu-6.18.60.6.18.26-r1.apk",
+      "bytes": 26556,
+      "sha256": "2010974b442d76a91e1056adf8dfa9ba766bff0c623b89efe619ee88cdeb105b"
+    },
+    {
+      "file": "kmod-rtl8192d-common-6.18.60.6.18.26-r1.apk",
+      "bytes": 22099,
+      "sha256": "adb38e9760141107b2034fbe195d88f1162007fc89acc8c870ec850896f1751d"
+    },
+    {
+      "file": "kmod-rtl8192de-6.18.60.6.18.26-r1.apk",
+      "bytes": 29183,
+      "sha256": "17aa40d30ce45905bfbce0549e4de4107805efd41214e218510aa1758e22370b"
+    },
+    {
+      "file": "kmod-rtl8192du-6.18.60.6.18.26-r1.apk",
+      "bytes": 28186,
+      "sha256": "95a6ee70c5beb2f05dfd92d04676a07348f3a38b107a6a35b937b41d5823386c"
+    },
+    {
+      "file": "kmod-rtl8192se-6.18.60.6.18.26-r1.apk",
+      "bytes": 30378,
+      "sha256": "47605f8865c6fd463a4a4294dfefc1919131e3b3e41539ab6cb5a294ed7214f5"
+    },
+    {
+      "file": "kmod-rtl8723-common-6.18.60.6.18.26-r1.apk",
+      "bytes": 5965,
+      "sha256": "665f0d7f8aa13c4eda063dbdfea8032339aa23a2546f4fda0e3c970b344b5355"
+    },
+    {
+      "file": "kmod-rtl8723be-6.18.60.6.18.26-r1.apk",
+      "bytes": 39140,
+      "sha256": "4aeffdace935bdd32deacad6acff167627e1c8e4a3501dab16ac0fc98d5f5dd0"
+    },
+    {
+      "file": "kmod-rtl8723bs-6.18.60.6.18.26-r1.apk",
+      "bytes": 203364,
+      "sha256": "f8617dcbe2a7bda50c041b01728fbbc06fee2512781754ea39d55afb6a5bfb45"
+    },
+    {
+      "file": "kmod-rtl8812au-ct-6.18.60.2022.10.26~9b2b203a-r4.apk",
+      "bytes": 555257,
+      "sha256": "4b65bfe2d457f1f15edc0098cc79b41647d2478aeb6ff95a14ea77b5fad9592a"
+    },
+    {
+      "file": "kmod-rtl8821ae-6.18.60.6.18.26-r1.apk",
+      "bytes": 84503,
+      "sha256": "48740d59a0ae8918a8d2fe0793ee06e066c63216af7cc5386933b84b95b59b32"
+    },
+    {
+      "file": "kmod-rtl8xxxu-6.18.60.6.18.26-r1.apk",
+      "bytes": 77508,
+      "sha256": "1eb8db6d56045bfd8eb9b8cb1103236b3fc6b162e9e2729a477491302547c0a5"
+    },
+    {
+      "file": "kmod-rtlwifi-6.18.60.6.18.26-r1.apk",
+      "bytes": 36383,
+      "sha256": "d327a590051748108aa9f3791f21baca6d0529867c6c78893764689fafe9a289"
+    },
+    {
+      "file": "kmod-rtlwifi-btcoexist-6.18.60.6.18.26-r1.apk",
+      "bytes": 54692,
+      "sha256": "cd483b8a4a0482a4cdef5980f54d3a80312e3f60d98bec4d6c956d9c81274a03"
+    },
+    {
+      "file": "kmod-rtlwifi-pci-6.18.60.6.18.26-r1.apk",
+      "bytes": 13476,
+      "sha256": "fc490f69e784c920347a6d4d23cf2943c1e3b29808b288ad0fd216c340093df1"
+    },
+    {
+      "file": "kmod-rtlwifi-usb-6.18.60.6.18.26-r1.apk",
+      "bytes": 7900,
+      "sha256": "f6d6f29ce6a548561ec2ea2107972e78c4d93afdde9e6d023f406bc7ea795b05"
+    },
+    {
+      "file": "kmod-rtw88-6.18.60.6.18.26-r1.apk",
+      "bytes": 74996,
+      "sha256": "3782853fad0d7f3bfeb4cf8cb80393cc35fd0dc2cf6fb844250e1682dee6f644"
+    },
+    {
+      "file": "kmod-rtw88-8723d-6.18.60.6.18.26-r1.apk",
+      "bytes": 13367,
+      "sha256": "610c4e287491eaaea69fffa605de3e62118bbce72fe0c3a558f411ccaab64869"
+    },
+    {
+      "file": "kmod-rtw88-8723de-6.18.60.6.18.26-r1.apk",
+      "bytes": 1978,
+      "sha256": "97816831c2df99919935d76921cf8c422b91afd82a87adbdcf70e7329a4ae92a"
+    },
+    {
+      "file": "kmod-rtw88-8723ds-6.18.60.6.18.26-r1.apk",
+      "bytes": 1939,
+      "sha256": "d754389613e2a152cea5832ea63540d3cd135eeca7053a741ac2856fd39a9e94"
+    },
+    {
+      "file": "kmod-rtw88-8723du-6.18.60.6.18.26-r1.apk",
+      "bytes": 1989,
+      "sha256": "6e218e3e315dc8674642a2a7d5f77d682a3d43e5222932aa29f59b309b10bb83"
+    },
+    {
+      "file": "kmod-rtw88-8723x-6.18.60.6.18.26-r1.apk",
+      "bytes": 4785,
+      "sha256": "8f3c25de431b6c0463f435104b4092dbfc2cdf79f6186b59cd1fb614663485b8"
+    },
+    {
+      "file": "kmod-rtw88-8812a-6.18.60.6.18.26-r1.apk",
+      "bytes": 12845,
+      "sha256": "18cbcd04bf7f8eaa036bd369f91b54ba39caf042a7a206f8561b88133fd4d79d"
+    },
+    {
+      "file": "kmod-rtw88-8812au-6.18.60.6.18.26-r1.apk",
+      "bytes": 2429,
+      "sha256": "4468be8368443d4190df81ad6be7b0f2593110e9ff1cb844e406f7773e4a0c43"
+    },
+    {
+      "file": "kmod-rtw88-8814a-6.18.60.6.18.26-r1.apk",
+      "bytes": 45956,
+      "sha256": "42b53e3b2bfad243079adcb5e70c7c8ef9a5f639c538e241809a18e8e9ae6e9c"
+    },
+    {
+      "file": "kmod-rtw88-8814ae-6.18.60.6.18.26-r1.apk",
+      "bytes": 1976,
+      "sha256": "af43f2ba398c70f358eec0ec1b535da2bb816541b11d9a8553fa1acdc4ed0ec5"
+    },
+    {
+      "file": "kmod-rtw88-8814au-6.18.60.6.18.26-r1.apk",
+      "bytes": 2171,
+      "sha256": "5ae9531981666833118dbff67b6ad26658988ac0fd5353a18238725d7276335e"
+    },
+    {
+      "file": "kmod-rtw88-8821a-6.18.60.6.18.26-r1.apk",
+      "bytes": 11317,
+      "sha256": "3a15c8dfeffe82af3b2de681cb5cca09a60e06f33b30eb46a5b60ced39daec48"
+    },
+    {
+      "file": "kmod-rtw88-8821au-6.18.60.6.18.26-r1.apk",
+      "bytes": 2301,
+      "sha256": "e2c8e7804f5c4fce00798687fae9f891e932160c6806c8119e4f5d48ac5d97e0"
+    },
+    {
+      "file": "kmod-rtw88-8821c-6.18.60.6.18.26-r1.apk",
+      "bytes": 24835,
+      "sha256": "49b31d905c2130874f997fc444e689bbcc9520366e8f0ca93f9856e0a90d826b"
+    },
+    {
+      "file": "kmod-rtw88-8821ce-6.18.60.6.18.26-r1.apk",
+      "bytes": 1992,
+      "sha256": "dfd81701e7a30da6587e18d71f1f2a7b935ef860da5c32b3dc34dd8bf1b8fb6d"
+    },
+    {
+      "file": "kmod-rtw88-8821cu-6.18.60.6.18.26-r1.apk",
+      "bytes": 2149,
+      "sha256": "38fd2d64c08ff2a1912e8d581aadbcaeb3113314cf80d394bb62cd2bf23b99cd"
+    },
+    {
+      "file": "kmod-rtw88-8822b-6.18.60.6.18.26-r1.apk",
+      "bytes": 36549,
+      "sha256": "a14ae304d9cfdff99b97c9bc5e31345d17a324dfd31168b0bd16c91f2eb70b74"
+    },
+    {
+      "file": "kmod-rtw88-8822be-6.18.60.6.18.26-r1.apk",
+      "bytes": 1976,
+      "sha256": "e41554123662715afa7e91bc99329a2c833b145cc87e7b6bf0e2a7079c50ad10"
+    },
+    {
+      "file": "kmod-rtw88-8822bu-6.18.60.6.18.26-r1.apk",
+      "bytes": 2425,
+      "sha256": "db9d6c3ee435ecf2ecb96f7c6b443379e0bada18558563bba9311901dc3b3f76"
+    },
+    {
+      "file": "kmod-rtw88-8822c-6.18.60.6.18.26-r1.apk",
+      "bytes": 59076,
+      "sha256": "da9346e5c4e36329f1520f1b7c1c364c8309448394f62eb7901d21d74e5088a1"
+    },
+    {
+      "file": "kmod-rtw88-8822ce-6.18.60.6.18.26-r1.apk",
+      "bytes": 1988,
+      "sha256": "0de4a38f101563146bfe10cee3be5197d50628e5c7a2bde2894d29b3cc5c9227"
+    },
+    {
+      "file": "kmod-rtw88-8822cs-6.18.60.6.18.26-r1.apk",
+      "bytes": 1923,
+      "sha256": "39ff96cd93b5bfb69178270a11dfa1d2bb6a08141c1bd072654c3a5745498c51"
+    },
+    {
+      "file": "kmod-rtw88-8822cu-6.18.60.6.18.26-r1.apk",
+      "bytes": 2059,
+      "sha256": "017e45d8c46848c762ebb25ddbf956b5c6af4af905ed8be42df6ed3d18eed108"
+    },
+    {
+      "file": "kmod-rtw88-88xxa-6.18.60.6.18.26-r1.apk",
+      "bytes": 11909,
+      "sha256": "2ab2854e4a9b7189f74a19ae8e67fc69aad8109882df1a48cbbc80aab7b232c4"
+    },
+    {
+      "file": "kmod-rtw88-pci-6.18.60.6.18.26-r1.apk",
+      "bytes": 11567,
+      "sha256": "5426637933b103c28ff8b20d791eaf34d1b0bb00987e8245175252a459c7e4a8"
+    },
+    {
+      "file": "kmod-rtw88-sdio-6.18.60.6.18.26-r1.apk",
+      "bytes": 8182,
+      "sha256": "36d97dd0296a1fcc445e9b39bd4eba2ea63923aa638b405adc66541b58cfe921"
+    },
+    {
+      "file": "kmod-rtw88-usb-6.18.60.6.18.26-r1.apk",
+      "bytes": 8553,
+      "sha256": "7eb7d6f23b37a55e86e04de87c1dcbea490357a5be70f7fb00772ae37f3733d0"
+    },
+    {
+      "file": "kmod-rtw89-6.18.60.6.18.26-r1.apk",
+      "bytes": 268931,
+      "sha256": "624a4175eedf0ac43aee020dfe4845cba9ac605271dbba99ff5782a527e4514b"
+    },
+    {
+      "file": "kmod-rtw89-8851be-6.18.60.6.18.26-r1.apk",
+      "bytes": 53125,
+      "sha256": "7428cfd2605c34bd0a8e5dc0fa07baffb1d11b99dd46d496a0518838fa024cb1"
+    },
+    {
+      "file": "kmod-rtw89-8852ae-6.18.60.6.18.26-r1.apk",
+      "bytes": 73531,
+      "sha256": "6a4e9aa27000d1fad955b6b3d5ed6513d3790791934ef8df431be987bfbf234f"
+    },
+    {
+      "file": "kmod-rtw89-8852b-common-6.18.60.6.18.26-r1.apk",
+      "bytes": 16730,
+      "sha256": "658c62bd6d3ea144f68a5c4ec590ec2e2062bd0ff7800ad69bad9a071ceb3c42"
+    },
+    {
+      "file": "kmod-rtw89-8852be-6.18.60.6.18.26-r1.apk",
+      "bytes": 53512,
+      "sha256": "3f83f15ef23c553e370c20deeff2d860493d0b74488dc5de6a3ee710ed38b962"
+    },
+    {
+      "file": "kmod-rtw89-8852ce-6.18.60.6.18.26-r1.apk",
+      "bytes": 87718,
+      "sha256": "6c0ae43e1453f3b947a1a14a7c18628d1b85f50803d22a46ca08f876f7a395bf"
+    },
+    {
+      "file": "kmod-rtw89-8922ae-6.18.60.6.18.26-r1.apk",
+      "bytes": 20580,
+      "sha256": "dabd0ec0b664b6b39c4d44810b74d2fcd4579d9f6235bd8d7da9f2861b1d61c0"
+    },
+    {
+      "file": "kmod-rtw89-pci-6.18.60.6.18.26-r1.apk",
+      "bytes": 26005,
+      "sha256": "28618c3fd2e6a7722648473274f4eaaa0ee2dcfd4e8f38d17b5f45d2ffd327ec"
+    },
+    {
+      "file": "kmod-rxrpc-6.18.60-r1.apk",
+      "bytes": 70338,
+      "sha256": "1766fd7d5adff7f598435b9ddc311d70684132fa56f39f5541508c014f543fa3"
+    },
+    {
+      "file": "kmod-sched-6.18.60-r1.apk",
+      "bytes": 58852,
+      "sha256": "3dcd78a5a2e5aee20fd68a6ba794ff1fb1a061ff73ea6101b08be28d9cb4324c"
+    },
+    {
+      "file": "kmod-sched-act-police-6.18.60-r1.apk",
+      "bytes": 5724,
+      "sha256": "1eab6c6feb398d87b4a9ab322eca097fdc9cdb1b858369700be864b4ae979c1d"
+    },
+    {
+      "file": "kmod-sched-act-sample-6.18.60-r1.apk",
+      "bytes": 8057,
+      "sha256": "f03cbbe8de7598bb8187f45fb16524fc8151eb8d3d7d306b45a27863b1556bd0"
+    },
+    {
+      "file": "kmod-sched-act-vlan-6.18.60-r1.apk",
+      "bytes": 4874,
+      "sha256": "c44d48ad43a79776517ce212ce22ae96f83e0e15b9cb304697797ec60f678a7e"
+    },
+    {
+      "file": "kmod-sched-bpf-6.18.60-r1.apk",
+      "bytes": 9667,
+      "sha256": "78267e989ec59b01e50fdd0776b823b9da07bdc2985d24a63f533587d1231a7a"
+    },
+    {
+      "file": "kmod-sched-cake-6.18.60-r1.apk",
+      "bytes": 18371,
+      "sha256": "8a3f9902ab4b708e7c3704ee3336d2ac93de28a131fa7bffafe0f0e8fc55e618"
+    },
+    {
+      "file": "kmod-sched-connmark-6.18.60-r1.apk",
+      "bytes": 4249,
+      "sha256": "a8d17c6507b058fccb50eb53f4444d861688355a021e1bce86fd8cec6572b35a"
+    },
+    {
+      "file": "kmod-sched-core-6.18.60-r1.apk",
+      "bytes": 69039,
+      "sha256": "35bcdda668acfafb317a5e75adda1271948326d8de7af4d5f57c83af5bdecbdb"
+    },
+    {
+      "file": "kmod-sched-ctinfo-6.18.60-r1.apk",
+      "bytes": 5234,
+      "sha256": "a48fbe8d0672e40b274547c3287430a3f352e75ef6bdebceb61bcc27ef004758"
+    },
+    {
+      "file": "kmod-sched-drr-6.18.60-r1.apk",
+      "bytes": 6400,
+      "sha256": "42aeb9280fbd9965bff824e8c331648d6eeaf923c73424dcea1a6eefc3d385b4"
+    },
+    {
+      "file": "kmod-sched-flower-6.18.60-r1.apk",
+      "bytes": 23714,
+      "sha256": "8a9fcd2bfe0007ddc795d1fefc831030ddff88b3a3142d82e625e452d8935c4b"
+    },
+    {
+      "file": "kmod-sched-fq-pie-6.18.60-r1.apk",
+      "bytes": 6133,
+      "sha256": "95ba43c7d68884bd99dc1fd3aff2f0010d176415c818992101dee41e0192b0d8"
+    },
+    {
+      "file": "kmod-sched-ipset-6.18.60-r1.apk",
+      "bytes": 2615,
+      "sha256": "45605996db86913eee8d57836fdb2132e990d3fcd2a1923d30b5d594a076895c"
+    },
+    {
+      "file": "kmod-sched-mqprio-6.18.60-r1.apk",
+      "bytes": 6754,
+      "sha256": "6d5012afefb6151a3be6f6f9902e100c2ac1105306f33ae23bd681b4fdaf04f7"
+    },
+    {
+      "file": "kmod-sched-mqprio-common-6.18.60-r1.apk",
+      "bytes": 2566,
+      "sha256": "e81e59e2e827cc319dc9c4aec15c7391e05727ec6d03eaf414fb94e4c7f9e1b7"
+    },
+    {
+      "file": "kmod-sched-pie-6.18.60-r1.apk",
+      "bytes": 5785,
+      "sha256": "9b63f18f2ff8fd62735b0105309c39a24d17ace573a53453b1d6b6822ffb9e48"
+    },
+    {
+      "file": "kmod-sched-prio-6.18.60-r1.apk",
+      "bytes": 5173,
+      "sha256": "a644136ea7df8471c8fd52054ad33a5ed874c136fa23df9c7e1711225a9041cf"
+    },
+    {
+      "file": "kmod-sched-red-6.18.60-r1.apk",
+      "bytes": 6740,
+      "sha256": "b6d6db12f5ffd1ac69219c711f3ebe20daa6bacfaf2fe825d3a9a1c5aada8c18"
+    },
+    {
+      "file": "kmod-sched-skbprio-6.18.60-r1.apk",
+      "bytes": 3215,
+      "sha256": "45f6ec15e8aa9c313eb9c27c81cbf659bdf5b04805c2668f73db72a48588fc70"
+    },
+    {
+      "file": "kmod-scsi-cdrom-6.18.60-r1.apk",
+      "bytes": 11239,
+      "sha256": "80ae59d4c3f045b4c5340b1298f0c6d4e34e1b3e5a7be02154cdeeaafe9af9bc"
+    },
+    {
+      "file": "kmod-scsi-core-6.18.60-r1.apk",
+      "bytes": 98009,
+      "sha256": "359fd9be7536a75ca83b34515233e7f2ac13179d86a6ab3f5f38c8f71a99c0a7"
+    },
+    {
+      "file": "kmod-scsi-generic-6.18.60-r1.apk",
+      "bytes": 19973,
+      "sha256": "b49bb64d091e24140e07c2d82715f525379e87faf01f617b0aa2b32e54e0598b"
+    },
+    {
+      "file": "kmod-scsi-tape-6.18.60-r1.apk",
+      "bytes": 31003,
+      "sha256": "2b474156ba568b7c8447c77143841915698fd23ceca023509cdd4182109974be"
+    },
+    {
+      "file": "kmod-sctp-6.18.60-r1.apk",
+      "bytes": 155843,
+      "sha256": "079bbe24817d91e555f41046fc3dd88d8a6aa8a1851a421e42a58d43369caf5f"
+    },
+    {
+      "file": "kmod-sctp-diag-6.18.60-r1.apk",
+      "bytes": 4528,
+      "sha256": "dccc1f1395f24d7652ffbc5c4f23d88b66c9c0da13c62327698a5e1eb8d3b4d5"
+    },
+    {
+      "file": "kmod-sdhci-6.18.60-r1.apk",
+      "bytes": 30381,
+      "sha256": "da60a01ae988194bc65106fe061e6816976205eef2177caa37d6fe91459611d6"
+    },
+    {
+      "file": "kmod-serial-8250-6.18.60-r1.apk",
+      "bytes": 17491,
+      "sha256": "0e3db38fa773f91a114e175b0b3b7301eb40bd4ee4ae52f629e4d216b30bed19"
+    },
+    {
+      "file": "kmod-serial-8250-exar-6.18.60-r1.apk",
+      "bytes": 7605,
+      "sha256": "60f2daeb138034d082297881c8f8f23caf131a99fdec04351db7b50a3fab06a9"
+    },
+    {
+      "file": "kmod-sfc-6.18.60-r1.apk",
+      "bytes": 125753,
+      "sha256": "5f2b9d4f5b61fec4926c9ecf3e170c1b907c19c9d9d0b6c8bb30155efd2e9ac7"
+    },
+    {
+      "file": "kmod-sfc-falcon-6.18.60-r1.apk",
+      "bytes": 70678,
+      "sha256": "d9b19d8c3d37d96577e3b03bf41a317f1b76910e842f97ab4ba3578500c8b645"
+    },
+    {
+      "file": "kmod-sfc-siena-6.18.60-r1.apk",
+      "bytes": 91450,
+      "sha256": "1dc57dcbf675b1315a5d50bbd11c75a6dcbf9fff05d89ff36b147d743e4c3ee8"
+    },
+    {
+      "file": "kmod-sfp-6.18.60-r1.apk",
+      "bytes": 18565,
+      "sha256": "cf35dd683947a5f300998b5546ef3a7ef7bd190195dae4e7e60e68c716d7d532"
+    },
+    {
+      "file": "kmod-siit-6.18.60.1.2-r4.apk",
+      "bytes": 5872,
+      "sha256": "4fa27760d39228556672157a1e9483ae946ceafc5a61a064a1343e4cf7e1bd8e"
+    },
+    {
+      "file": "kmod-sis190-6.18.60-r1.apk",
+      "bytes": 12232,
+      "sha256": "ac288836a8270486be436dae1fb83751f34e1fc04740a5000f5a03e489b622eb"
+    },
+    {
+      "file": "kmod-sis900-6.18.60-r1.apk",
+      "bytes": 13279,
+      "sha256": "7d8839ca6969a5233b4783c3133e37f241833e4f096ac86900949f0bfc4f3bc0"
+    },
+    {
+      "file": "kmod-sit-6.18.60-r1.apk",
+      "bytes": 13610,
+      "sha256": "cbc37f2f51329264c4b71fc91cc15227ae4aef5d0045c90e8d06ba5fb2627d30"
+    },
+    {
+      "file": "kmod-skge-6.18.60-r1.apk",
+      "bytes": 19649,
+      "sha256": "849ac5ed1a4ad371b57b4facf3c8fa3685ec64bc30eb495f9cdbc05eb8fde715"
+    },
+    {
+      "file": "kmod-sky2-6.18.60-r1.apk",
+      "bytes": 29014,
+      "sha256": "4027fa792a444b21455b3ca81e8f2da2770eb10e90108025b3de9b6fdb154aa1"
+    },
+    {
+      "file": "kmod-slhc-6.18.60-r1.apk",
+      "bytes": 4510,
+      "sha256": "f4db0b53ff86a6856511f98548f33e633111e65ba505e826c3cee346944e527c"
+    },
+    {
+      "file": "kmod-slip-6.18.60-r1.apk",
+      "bytes": 9264,
+      "sha256": "a368ad6793c7ae6afadc678b18fd582e0ef69b844233912460245a0f40327727"
+    },
+    {
+      "file": "kmod-snd-hda-scodec-component-6.18.60-r1.apk",
+      "bytes": 2889,
+      "sha256": "16253d60f767b14e478fd0edcc72f5f5d8fe6110996ed2d4aa8e8119e4d68095"
+    },
+    {
+      "file": "kmod-softdog-6.18.60-r1.apk",
+      "bytes": 3162,
+      "sha256": "d56e18ad70e739435ec7b52de4d3c2a83934fc9581616e355cddeba787bfd64f"
+    },
+    {
+      "file": "kmod-solos-pci-6.18.60-r1.apk",
+      "bytes": 14448,
+      "sha256": "a3ce507e3838990f30621d9ed0c8d58574e693eca48ed67aa21c5c9a13915063"
+    },
+    {
+      "file": "kmod-sound-core-6.18.60-r1.apk",
+      "bytes": 184962,
+      "sha256": "39400eda14888247fcd6528a78015b1d6d37bb87043d3c37dad079835e5d03b0"
+    },
+    {
+      "file": "kmod-sound-dummy-6.18.60-r1.apk",
+      "bytes": 7190,
+      "sha256": "298f3abb362f3fd8fab61f44c7c132819c4bbe1b0eb4cc70ef2079348a02da51"
+    },
+    {
+      "file": "kmod-sound-dynamic-minors-6.18.60-r1.apk",
+      "bytes": 809,
+      "sha256": "6513e92067453c48557bf8f94f62a0c08463570c18317c8151ad7f6866c29a70"
+    },
+    {
+      "file": "kmod-sound-ens1371-6.18.60-r1.apk",
+      "bytes": 9483,
+      "sha256": "54ff33583f82e4a5f2144faf3a5fbd6f44bfec53d88ab3864491cbd17f5338e8"
+    },
+    {
+      "file": "kmod-sound-hda-codec-analog-6.18.60-r1.apk",
+      "bytes": 5534,
+      "sha256": "624ce2e0fd8561575573850c3334d6915580bfe73617ad2b0d2c5f2a4aec0312"
+    },
+    {
+      "file": "kmod-sound-hda-codec-ca0110-6.18.60-r1.apk",
+      "bytes": 2273,
+      "sha256": "21c9bc469d2b09459a53fd94acd92e29f809f2e67bd42c3f23f932a95f378d6b"
+    },
+    {
+      "file": "kmod-sound-hda-codec-ca0132-6.18.60-r1.apk",
+      "bytes": 30156,
+      "sha256": "1f2956617238663d66e82ae257cf747dd51c7a42a2dea22ef40410df53882727"
+    },
+    {
+      "file": "kmod-sound-hda-codec-cirrus-6.18.60-r1.apk",
+      "bytes": 14446,
+      "sha256": "9d8cbc205d0fa31e2039966bde1db9e2b395b47eea4b2695a2530b74e887d544"
+    },
+    {
+      "file": "kmod-sound-hda-codec-cmedia-6.18.60-r1.apk",
+      "bytes": 2519,
+      "sha256": "a7a3b9188e652d8acbfd3297feff3db6d7edd27a985e65c93025c940d61a0d6a"
+    },
+    {
+      "file": "kmod-sound-hda-codec-conexant-6.18.60-r1.apk",
+      "bytes": 7405,
+      "sha256": "e5473af616437dab81037c4acca02114cd8504cd5bf9f16e89d81d134decc84f"
+    },
+    {
+      "file": "kmod-sound-hda-codec-hdmi-6.18.60-r1.apk",
+      "bytes": 31753,
+      "sha256": "15f2ae8fd2328280365fc2dca301f2fa3cb75ecf4ca95e56621e1011dd802b98"
+    },
+    {
+      "file": "kmod-sound-hda-codec-idt-6.18.60-r1.apk",
+      "bytes": 16290,
+      "sha256": "d35c7ca4603be1247fc1d7807b4c5cc81ee4a5e300c2c325a8e67f3483fba0dc"
+    },
+    {
+      "file": "kmod-sound-hda-codec-realtek-6.18.60-r1.apk",
+      "bytes": 59458,
+      "sha256": "9b8b56436023e90a08eb2db4ad6e151c928f05342b5122836a7dab6b7eaaa176"
+    },
+    {
+      "file": "kmod-sound-hda-codec-si3054-6.18.60-r1.apk",
+      "bytes": 3310,
+      "sha256": "fd0e4d23f4cc855816aa12d27c505d033a1d6f9b87a3530ec247efcd2f73a842"
+    },
+    {
+      "file": "kmod-sound-hda-codec-via-6.18.60-r1.apk",
+      "bytes": 6589,
+      "sha256": "7b2324bca87a81d78c83a4a92a367bdf3de7e165957572ce454ca67f6165ed77"
+    },
+    {
+      "file": "kmod-sound-hda-core-6.18.60-r1.apk",
+      "bytes": 112029,
+      "sha256": "30e99c25953993148ae6555370cf510eae06e8f43681f15e01da35acfcd8b748"
+    },
+    {
+      "file": "kmod-sound-hda-intel-6.18.60-r1.apk",
+      "bytes": 14240,
+      "sha256": "30757d3f3b4a1b6be28b002c71f4e3d68115fed3bfb8413db8e6b5c2d37e161f"
+    },
+    {
+      "file": "kmod-sound-i8x0-6.18.60-r1.apk",
+      "bytes": 15743,
+      "sha256": "1f820f319ec3b616716bfe908904e4187b873b38054b9bec0948fe6ad11ecb48"
+    },
+    {
+      "file": "kmod-sound-midi2-6.18.60-r1.apk",
+      "bytes": 11485,
+      "sha256": "5d4db1487ee41accd809e4278b5e96799b954fd679fc4a85e68cb6cc59fd06c0"
+    },
+    {
+      "file": "kmod-sound-midi2-seq-6.18.60-r1.apk",
+      "bytes": 795,
+      "sha256": "1e72df1455e639bd68192bedc03761d3b56b2f2e48c382d484a51f49c41e7d26"
+    },
+    {
+      "file": "kmod-sound-midi2-usb-6.18.60-r1.apk",
+      "bytes": 795,
+      "sha256": "81a4b3b8e2ba6a782e96043f87bac58b85bced6edf440e1f199e08e41670ff37"
+    },
+    {
+      "file": "kmod-sound-mpu401-6.18.60-r1.apk",
+      "bytes": 4492,
+      "sha256": "b01cd8a2841b0d2ee3f532770a8afa4a15860c555ab787a73364bbe937d3bd57"
+    },
+    {
+      "file": "kmod-sound-seq-6.18.60-r1.apk",
+      "bytes": 46610,
+      "sha256": "7a707c255b122bc2fb43e55a6fa61c5843eaf9419f6b9221a375ff928f651e1e"
+    },
+    {
+      "file": "kmod-sound-soc-ac97-6.18.60-r1.apk",
+      "bytes": 2339,
+      "sha256": "4204204f2cb7d7f43a1bcb97b6a12f917cb58268ecd3416fcff4304b67e8461b"
+    },
+    {
+      "file": "kmod-sound-soc-core-6.18.60-r1.apk",
+      "bytes": 78232,
+      "sha256": "e9db17c88c937303eebb28241e14e701d81b9121db89759ad8cc86240fdd1b4d"
+    },
+    {
+      "file": "kmod-sound-soc-dmic-6.18.60-r1.apk",
+      "bytes": 3059,
+      "sha256": "9c8da483833ca82b63ceeb34837a0d5298ea2eddf988f7022bd97ac86858e007"
+    },
+    {
+      "file": "kmod-sound-soc-spdif-6.18.60-r1.apk",
+      "bytes": 2309,
+      "sha256": "114d1f53a92de00f4d7c9994529406a613b2b6f9aff48814a8e06f20b4c6693c"
+    },
+    {
+      "file": "kmod-sound-soc-wm8960-6.18.60-r1.apk",
+      "bytes": 10837,
+      "sha256": "9b7586f594008b5ac70b4cb9b18f12a1a010b0564d08f59a2403b5eb118a9071"
+    },
+    {
+      "file": "kmod-sound-via82xx-6.18.60-r1.apk",
+      "bytes": 12699,
+      "sha256": "8880e1c16aa336a36853626d85ecb1a5dd0f5a271a691b964cd0017d1d9ca5e7"
+    },
+    {
+      "file": "kmod-spi-bitbang-6.18.60-r1.apk",
+      "bytes": 3390,
+      "sha256": "6dd58926bb772b3bcef9a4a5196a6517161c114d35883ae032c8e190abc82619"
+    },
+    {
+      "file": "kmod-spi-dev-6.18.60-r1.apk",
+      "bytes": 7505,
+      "sha256": "b29a959b537e7aa010b22786ec7ebd585b27c9599e4534ac169760a5d5b98fe9"
+    },
+    {
+      "file": "kmod-spi-dw-6.18.60-r1.apk",
+      "bytes": 7151,
+      "sha256": "5d23a405870c2569bdbe43472ee04c935f258bad00df8b603dc2f6fa9793fc44"
+    },
+    {
+      "file": "kmod-spi-dw-mmio-6.18.60-r1.apk",
+      "bytes": 3772,
+      "sha256": "eae3ec41cd7aa90a2f75e3011e55c6c8181055d9120eb4bded5218a641a4e8b8"
+    },
+    {
+      "file": "kmod-spi-gpio-6.18.60-r1.apk",
+      "bytes": 3965,
+      "sha256": "636bfc79341bcc7fb03924513229560f28217b44ca376405692cd5e438d478f4"
+    },
+    {
+      "file": "kmod-ssb-6.18.60-r1.apk",
+      "bytes": 27018,
+      "sha256": "202aa124ac9d344da8d5f6159c9fb9fb77da5b398a4dfeab6ef2d3fd304796cd"
+    },
+    {
+      "file": "kmod-swconfig-6.18.60-r1.apk",
+      "bytes": 10553,
+      "sha256": "68f0646854ae24a92becec01e7bf3362c351d902e89675a6199bcce0ac9c0829"
+    },
+    {
+      "file": "kmod-switch-ar8xxx-6.18.60-r1.apk",
+      "bytes": 19984,
+      "sha256": "07cd36c8022504cc9b7684afb83dce60d5946918055517e4b7afac0546fd25a0"
+    },
+    {
+      "file": "kmod-switch-ip17xx-6.18.60-r1.apk",
+      "bytes": 8079,
+      "sha256": "cead2ec49f51b237f280fe7640fd2bb0e466704430cb99dd39adfd6e3a8ea544"
+    },
+    {
+      "file": "kmod-switch-rtl8306-6.18.60-r1.apk",
+      "bytes": 6005,
+      "sha256": "0bdaec207ad730bd653c7e2a0ff431672a05b3cc89abc9ebfe2e102a1bafb2a8"
+    },
+    {
+      "file": "kmod-switch-rtl8366-smi-6.18.60-r1.apk",
+      "bytes": 7705,
+      "sha256": "1de6a89863dc26c187bc3cafb1e182860bf5053eafc8f53f033ef01d776c03ea"
+    },
+    {
+      "file": "kmod-switch-rtl8366rb-6.18.60-r1.apk",
+      "bytes": 6864,
+      "sha256": "ebf3577bc897a8ef1040e776b86d80fe8c52a77e2953e8ac71353639f6947fa8"
+    },
+    {
+      "file": "kmod-switch-rtl8366s-6.18.60-r1.apk",
+      "bytes": 6558,
+      "sha256": "98b0cae3faf1711fb8485a19a4d5180448cb4761cf5b5b8a25315e65dbc6905c"
+    },
+    {
+      "file": "kmod-switch-rtl8367-6.18.60-r1.apk",
+      "bytes": 8605,
+      "sha256": "11dc12c2f67b409fce96035e3e83c7add84c43b8cbcc2c30cece5a4efa1691d9"
+    },
+    {
+      "file": "kmod-switch-rtl8367b-6.18.60-r1.apk",
+      "bytes": 9101,
+      "sha256": "30acb3d14278b6ff1726a0ae27e5836aa15542e806f960480bcf43291ee683a3"
+    },
+    {
+      "file": "kmod-tcp-bbr-6.18.60-r1.apk",
+      "bytes": 5844,
+      "sha256": "3e66f81658b3662fba9e65a0dc0661647e2236dd26534093b50eed8f2d9c135e"
+    },
+    {
+      "file": "kmod-tcp-hybla-6.18.60-r1.apk",
+      "bytes": 2663,
+      "sha256": "07f38344a14374fa891c5030eb0a559127d4a8956d3c989690dbecbfc7ddc343"
+    },
+    {
+      "file": "kmod-tcp-scalable-6.18.60-r1.apk",
+      "bytes": 1996,
+      "sha256": "3eefd204c322a5e252846cf8bd1da5c73d6e07326aa280f1ad3d7d80ff28e63a"
+    },
+    {
+      "file": "kmod-team-6.18.60-r1.apk",
+      "bytes": 18418,
+      "sha256": "5fcbad66c99687b609574601fed892cb5d2e66f7c0916bfe8e92b1fdc5c88f3c"
+    },
+    {
+      "file": "kmod-team-mode-activebackup-6.18.60-r1.apk",
+      "bytes": 2152,
+      "sha256": "c540e76e3114442b33805f30114bf6b080861898b8b50051795c1b61242390a7"
+    },
+    {
+      "file": "kmod-team-mode-broadcast-6.18.60-r1.apk",
+      "bytes": 2107,
+      "sha256": "f26590544c4377ea88bae2e270ac8d8ce7aff6736b087292f76857bc6f17fd17"
+    },
+    {
+      "file": "kmod-team-mode-loadbalance-6.18.60-r1.apk",
+      "bytes": 4837,
+      "sha256": "35cabbb90bf102748f033511cfa6f7d7c005653bec00d45b0a0141b2abc17eb3"
+    },
+    {
+      "file": "kmod-team-mode-random-6.18.60-r1.apk",
+      "bytes": 2110,
+      "sha256": "80b69379cce83870e0754127276257fdd61af98ce050bfc7da4ba65910772c84"
+    },
+    {
+      "file": "kmod-team-mode-roundrobin-6.18.60-r1.apk",
+      "bytes": 2107,
+      "sha256": "7effd3f7496e41cabfc979b7c9ca8b26620509fd47f103d892b2cd23f87e1981"
+    },
+    {
+      "file": "kmod-tg3-6.18.60-r1.apk",
+      "bytes": 80373,
+      "sha256": "2b054b0bcc63c93e0d5069324f41a3be7beacf033e1435b05939c138ed0afdb6"
+    },
+    {
+      "file": "kmod-thermal-6.18.60-r1.apk",
+      "bytes": 823,
+      "sha256": "e0555c1a155ec59a79dd3a7cb83bc891510a63cff9360dc73fc0a3625d13f14d"
+    },
+    {
+      "file": "kmod-tls-6.18.60-r1.apk",
+      "bytes": 41885,
+      "sha256": "9a319b323cec4b948b24e16b0cd6f7abb378961d35d57c4c13a9dd36c7e1bbfa"
+    },
+    {
+      "file": "kmod-tpm-6.18.60-r1.apk",
+      "bytes": 27514,
+      "sha256": "6787f4978eaf20b896ca429bcb9c7f49903e631447e15ba81c771608e45b858d"
+    },
+    {
+      "file": "kmod-tpm-i2c-atmel-6.18.60-r1.apk",
+      "bytes": 2586,
+      "sha256": "2e073cc585b0d816bf9b9e432a99c27653b918be68dd1bf2a4292f4d83794eda"
+    },
+    {
+      "file": "kmod-tpm-i2c-infineon-6.18.60-r1.apk",
+      "bytes": 4900,
+      "sha256": "e369bae41dc2e684e07a7fc393180747c0baaa19e1b5d750d7b9585964c2a961"
+    },
+    {
+      "file": "kmod-trelay-6.18.60-r2.apk",
+      "bytes": 5046,
+      "sha256": "611d4bd4126fa49e41a788564b7e1afd41e905c13a7068fface7b04ea2aa29b3"
+    },
+    {
+      "file": "kmod-tulip-6.18.60-r1.apk",
+      "bytes": 74185,
+      "sha256": "ce6e0ee63fe0ef497a47cb3d32064bc024b00fdbd129da695d8cb3ce1d424a99"
+    },
+    {
+      "file": "kmod-tun-6.18.60-r1.apk",
+      "bytes": 27089,
+      "sha256": "efb7717b9fa7a5efd06e70ca7b06aa052446ac8b30a249174fa9687f2a7839a0"
+    },
+    {
+      "file": "kmod-ubootenv-nvram-6.18.60-r2.apk",
+      "bytes": 2800,
+      "sha256": "7bcfddd58e535892ad39910b074d9ad3607110fe387af8e55a90ac3d82272550"
+    },
+    {
+      "file": "kmod-udptunnel4-6.18.60-r1.apk",
+      "bytes": 9348,
+      "sha256": "1d7cc14e645708e1b5206ebb30c590c17ac119f0d2134bd130b2babe8d7f012c"
+    },
+    {
+      "file": "kmod-udptunnel6-6.18.60-r1.apk",
+      "bytes": 3560,
+      "sha256": "835dd845fa3bc20d1151755802ca86aa1a2977856eff7358450d424103c079e9"
+    },
+    {
+      "file": "kmod-unix-diag-6.18.60-r1.apk",
+      "bytes": 3619,
+      "sha256": "f7b7b1c4e464d0c094db2a3611db3d76f54712078dd16097cb5f142560a11035"
+    },
+    {
+      "file": "kmod-usb-acm-6.18.60-r1.apk",
+      "bytes": 13190,
+      "sha256": "d61a7d92fa5c0cde2fb7d6d9d2ba3677d5a0a9aa8db1f5226aea9440c8714e92"
+    },
+    {
+      "file": "kmod-usb-atm-6.18.60-r1.apk",
+      "bytes": 9537,
+      "sha256": "0cfbbd4a7ab9fb02146810e0fea64542dda66f743d150ff69a2b6f50d8b9d997"
+    },
+    {
+      "file": "kmod-usb-atm-cxacru-6.18.60-r1.apk",
+      "bytes": 11052,
+      "sha256": "a6ee3635b1351a859350190ff74e6590c17fd757a6dc103441601d6e4a13c352"
+    },
+    {
+      "file": "kmod-usb-atm-speedtouch-6.18.60-r1.apk",
+      "bytes": 7563,
+      "sha256": "c248698aba314dd3ad3f49fbdabe037e2567a07f794e246a08981802537a09fb"
+    },
+    {
+      "file": "kmod-usb-atm-ueagle-6.18.60-r1.apk",
+      "bytes": 15609,
+      "sha256": "3ca5fd127c7c91cfcd781a5a873a4b571931951556b62e2e6ccd9ae0cc10c314"
+    },
+    {
+      "file": "kmod-usb-audio-6.18.60-r1.apk",
+      "bytes": 155424,
+      "sha256": "a27281a7a6cc6e500000cc350b5aef25c887b29c0a7a0d22b8efaee5c9c5ab6f"
+    },
+    {
+      "file": "kmod-usb-cdns-6.18.60-r1.apk",
+      "bytes": 5553,
+      "sha256": "f06db9b607378fa7ab5fda2b6b4ffb4f60b1690c1fcfebafec58183d2b5f375e"
+    },
+    {
+      "file": "kmod-usb-cdns3-6.18.60-r1.apk",
+      "bytes": 3693,
+      "sha256": "b494a6d5c834a84b7c829c6871d68e96c3898ca13bc333f36c6c847769db8808"
+    },
+    {
+      "file": "kmod-usb-cm109-6.18.60-r1.apk",
+      "bytes": 6200,
+      "sha256": "30d40fd1b973a76cfcb219413783cae73c210c37429a60a3943ce8220691a405"
+    },
+    {
+      "file": "kmod-usb-common-6.18.60-r1.apk",
+      "bytes": 915,
+      "sha256": "f949e03d444822e0404cde140cc03a749e61fb8ccb984fa9ab5d54299e2ab5d5"
+    },
+    {
+      "file": "kmod-usb-core-6.18.60-r1.apk",
+      "bytes": 116053,
+      "sha256": "f3b01ffb39d7f57805f0f5764984b469b7f7135e406f4aa101906d20a7bf14e1"
+    },
+    {
+      "file": "kmod-usb-dwc2-6.18.60-r1.apk",
+      "bytes": 86506,
+      "sha256": "b44f9de9483da139aa23ca396db9fdcdadaf34b3fad25227733bd22cf14bf09f"
+    },
+    {
+      "file": "kmod-usb-dwc2-pci-6.18.60-r1.apk",
+      "bytes": 2571,
+      "sha256": "1ade62316dbc15af7290c78cda13f6f4dee5c6531f70dfd160ed36eb16241791"
+    },
+    {
+      "file": "kmod-usb-dwc3-6.18.60-r1.apk",
+      "bytes": 48754,
+      "sha256": "e0935c23de12bd2a94b97b387a5a69f7b51375fc7dfc7a5a2c5e5964039f8bf5"
+    },
+    {
+      "file": "kmod-usb-ehci-6.18.60-r1.apk",
+      "bytes": 29921,
+      "sha256": "14e41ed73cdde7abcf345ff9fb49a218bcc5f149312be2ae60a5075ed8ac20c7"
+    },
+    {
+      "file": "kmod-usb-hid-6.18.60-r1.apk",
+      "bytes": 17550,
+      "sha256": "5f69f07ebae097eaec5dc7964efa2091724563ebbee14652e395bc5e892ac6a4"
+    },
+    {
+      "file": "kmod-usb-hid-cp2112-6.18.60-r1.apk",
+      "bytes": 9646,
+      "sha256": "9e1175b9cff8ba264ad807ea95e2fda37b63ca470bf4ed2d2b34ff9fe0cf73fb"
+    },
+    {
+      "file": "kmod-usb-hid-mcp2221-6.18.60-r1.apk",
+      "bytes": 6785,
+      "sha256": "faf8c92ed99886305a844ca643daff2e3a1f15f78118c917b309ca5aae3d2574"
+    },
+    {
+      "file": "kmod-usb-ledtrig-usbport-6.18.60-r1.apk",
+      "bytes": 3939,
+      "sha256": "dc7c25772aa7905c0735384739a3792594a755259d7aaf5a59bc10e30c7683f7"
+    },
+    {
+      "file": "kmod-usb-net-6.18.60-r1.apk",
+      "bytes": 14680,
+      "sha256": "f8863f776aa15aa8c62c7f585b1856b90e6aafa27a6336c9131f5939177543c9"
+    },
+    {
+      "file": "kmod-usb-net-aqc111-6.18.60-r1.apk",
+      "bytes": 9162,
+      "sha256": "80515b456ba6ac900f64fb6bdf6a0ac0bea502f2b38fb3dbbb07a7cbd395f663"
+    },
+    {
+      "file": "kmod-usb-net-asix-6.18.60-r1.apk",
+      "bytes": 14560,
+      "sha256": "4a52cc8153c259a385d3fda54f817a1ade0d16fbc2132ffc1cdaa0a250411516"
+    },
+    {
+      "file": "kmod-usb-net-asix-ax88179-6.18.60-r1.apk",
+      "bytes": 10121,
+      "sha256": "1aec05f8de3023a87b3615ec2aabf96fc7efba31a8a21231391698d8142082fa"
+    },
+    {
+      "file": "kmod-usb-net-cdc-eem-6.18.60-r1.apk",
+      "bytes": 3166,
+      "sha256": "ca795cfaca8d5c9d7c28b5d0e8c7731776d8ee51b9dab790c24e70604563afff"
+    },
+    {
+      "file": "kmod-usb-net-cdc-ether-6.18.60-r1.apk",
+      "bytes": 5194,
+      "sha256": "6644706eb4c0359ab3c4af718a3de42983b754cc2f8b21d23d79af5fbe316660"
+    },
+    {
+      "file": "kmod-usb-net-cdc-mbim-6.18.60-r1.apk",
+      "bytes": 5058,
+      "sha256": "e7a00a9d4ee2d7baa33bdda190a8cae3ef620a20d8c1b4831b7e7f7aaf16979e"
+    },
+    {
+      "file": "kmod-usb-net-cdc-ncm-6.18.60-r1.apk",
+      "bytes": 11751,
+      "sha256": "47e7873685d0070c0ed0473c93182fa1f497bd5512e89b336773730ced5d91a3"
+    },
+    {
+      "file": "kmod-usb-net-cdc-subset-6.18.60-r1.apk",
+      "bytes": 2417,
+      "sha256": "21a880a30a6d1b565c9048a3fef24fc22ec9f3a8c177faf9052583418bbb6311"
+    },
+    {
+      "file": "kmod-usb-net-dm9601-ether-6.18.60-r1.apk",
+      "bytes": 4953,
+      "sha256": "60a71d37d23465362b7d214b618762d012f8a32ce95c2cd2af7690e9e7fa9cd6"
+    },
+    {
+      "file": "kmod-usb-net-hso-6.18.60-r1.apk",
+      "bytes": 18405,
+      "sha256": "e73a340f5acae351b5eb9993043997db1926f2254f214869b5a64b3a6e481469"
+    },
+    {
+      "file": "kmod-usb-net-huawei-cdc-ncm-6.18.60-r1.apk",
+      "bytes": 2707,
+      "sha256": "d1ee7c8ad2f2ec2465c3dfc349d3f896a7fd3ddb1df0b3c200fe995f729c9e1e"
+    },
+    {
+      "file": "kmod-usb-net-ipheth-6.18.60-r1.apk",
+      "bytes": 5507,
+      "sha256": "03ed9f4f2eea1e389a650ff43c9af854dd7b3a2763b5cb866561e889782d0c56"
+    },
+    {
+      "file": "kmod-usb-net-kalmia-6.18.60-r1.apk",
+      "bytes": 3400,
+      "sha256": "157d1c8059b31452b665d651f4ce6c4b8f4e265caa97f1c6ae6d921df14485da"
+    },
+    {
+      "file": "kmod-usb-net-kaweth-6.18.60-r1.apk",
+      "bytes": 7287,
+      "sha256": "f9922bf7db2849dcc93ad70db20ddc3ce26f2d9764f31b39bda6c4d4b8fb3927"
+    },
+    {
+      "file": "kmod-usb-net-lan78xx-6.18.60-r1.apk",
+      "bytes": 23495,
+      "sha256": "370c04d1e1366a97e76f3ea55a14f8d264916b7453fd872ae9ca4ff54b8c892d"
+    },
+    {
+      "file": "kmod-usb-net-mcs7830-6.18.60-r1.apk",
+      "bytes": 4133,
+      "sha256": "f796ef7e858b04b1bd593ed2496ea6755d5c6308cf119236c2d8f5f2e7ab16f0"
+    },
+    {
+      "file": "kmod-usb-net-pegasus-6.18.60-r1.apk",
+      "bytes": 11046,
+      "sha256": "b1c9e900cbc4d7b126411b4522d577aaa5f2fa0326a332c125eb241718bfb017"
+    },
+    {
+      "file": "kmod-usb-net-pl-6.18.60-r1.apk",
+      "bytes": 2062,
+      "sha256": "3fb82a43b6bba124c66d6cd7d69e1fa134aff65392241cea9e31c8eb000d4e3d"
+    },
+    {
+      "file": "kmod-usb-net-qmi-wwan-6.18.60-r1.apk",
+      "bytes": 11828,
+      "sha256": "ae9887e44822942172ce3137a5d6e61bd7b3a14fdae727b45ca650a5676b6c1b"
+    },
+    {
+      "file": "kmod-usb-net-qmi-wwan-fibocom-6.18.60.1.0.5-r5.apk",
+      "bytes": 13967,
+      "sha256": "2c571bfe4f60b6cf3e9998b56c887053f5b48ec1cd28555a6e464f58671d36e3"
+    },
+    {
+      "file": "kmod-usb-net-qmi-wwan-quectel-6.18.60.1.2.9-r3.apk",
+      "bytes": 14484,
+      "sha256": "5c35a9628a15ceb47aedbebd6ad448db377e16d471cbc73f86fafb9c0334bc14"
+    },
+    {
+      "file": "kmod-usb-net-rndis-6.18.60-r1.apk",
+      "bytes": 5539,
+      "sha256": "9fcc3dedc9b35332990fcdb38479b79225370047ae00937359e575bc22fca601"
+    },
+    {
+      "file": "kmod-usb-net-rtl8150-6.18.60-r1.apk",
+      "bytes": 7223,
+      "sha256": "211e0bee751fa71ec39d3e22e740cdc61d9a8c888a6ebe5eea2bc75e39820bf1"
+    },
+    {
+      "file": "kmod-usb-net-rtl8152-6.18.60-r1.apk",
+      "bytes": 46452,
+      "sha256": "5e65a6f2c8261800d4a753ba0cba7f8d20cbc8981a86006870c2a0d0cea65c0d"
+    },
+    {
+      "file": "kmod-usb-net-rtl8152-vendor-6.18.60.2.21.4-r1.apk",
+      "bytes": 96335,
+      "sha256": "1e5691bc51fd054eb462b2383f3b3e44bb1177ddd3357a46ec15ac225c57e45c"
+    },
+    {
+      "file": "kmod-usb-net-sierrawireless-6.18.60-r1.apk",
+      "bytes": 6020,
+      "sha256": "a72ec04ea0ec9d9ab1ad48be1ebc370ade285ab1838ac18693b434770bcf1f64"
+    },
+    {
+      "file": "kmod-usb-net-smsc75xx-6.18.60-r1.apk",
+      "bytes": 12588,
+      "sha256": "b8a5b511efbdaeec675ea6f486db3e141a54bfdd2b21937ebf2f532406f70f54"
+    },
+    {
+      "file": "kmod-usb-net-smsc95xx-6.18.60-r1.apk",
+      "bytes": 12238,
+      "sha256": "d61fd38282676b45e9264021172842a8c40da05fd53f402bee060fbd0d50c494"
+    },
+    {
+      "file": "kmod-usb-net-sr9700-6.18.60-r1.apk",
+      "bytes": 4426,
+      "sha256": "dcf627b48e64ab4004bbf88c329a2569f988edb6cb55a2c67303f3192b6ef72f"
+    },
+    {
+      "file": "kmod-usb-ohci-6.18.60-r1.apk",
+      "bytes": 24277,
+      "sha256": "4ae9d196f9c0a55215c1fbe9724384191cb22ac46e04d8642d7131e1e112cd81"
+    },
+    {
+      "file": "kmod-usb-ohci-pci-6.18.60-r1.apk",
+      "bytes": 3050,
+      "sha256": "5cb36596e1ff6c5d4c73917fc2aca4754769772a5171a29fb947fb2c59ef13bf"
+    },
+    {
+      "file": "kmod-usb-phy-nop-6.18.60-r1.apk",
+      "bytes": 4385,
+      "sha256": "a6f239ca09922897698574fce4e38a74fbade4b9e5c07904995756ac7f313252"
+    },
+    {
+      "file": "kmod-usb-printer-6.18.60-r1.apk",
+      "bytes": 8701,
+      "sha256": "46740ebf7da04a2d02ea870da2ec395399b67dbc64d02668d3fa69e0c8accbad"
+    },
+    {
+      "file": "kmod-usb-roles-6.18.60-r1.apk",
+      "bytes": 4371,
+      "sha256": "317fbd8cbbad917d0c1e691e49af1e9a1106014c455191d42e4ece09a22cd672"
+    },
+    {
+      "file": "kmod-usb-serial-6.18.60-r1.apk",
+      "bytes": 15927,
+      "sha256": "dc1e2933f637c367d03dae649a31aff246142d89c1808d23949ab2fa376f39e4"
+    },
+    {
+      "file": "kmod-usb-serial-ark3116-6.18.60-r1.apk",
+      "bytes": 4891,
+      "sha256": "bdb7e5bc9bf4fbcf286e7020320f90ef461749567168f9c1f1d7ab5b132a25c8"
+    },
+    {
+      "file": "kmod-usb-serial-belkin-6.18.60-r1.apk",
+      "bytes": 4412,
+      "sha256": "ea6669dbec679ed07971732286391a0a99f5f2a9bc1bfea51aaa232b34a0881a"
+    },
+    {
+      "file": "kmod-usb-serial-ch341-6.18.60-r1.apk",
+      "bytes": 5618,
+      "sha256": "536d444f7a27f2628c2ebbe4636a35f818c01094c0d4e8e676c15eac3b2958a1"
+    },
+    {
+      "file": "kmod-usb-serial-ch348-6.18.60-r1.apk",
+      "bytes": 5423,
+      "sha256": "b33388e41d4de6207d04bfa27ffa6a276dcd033cef951b3a8af365714af603f7"
+    },
+    {
+      "file": "kmod-usb-serial-cp210x-6.18.60-r1.apk",
+      "bytes": 9594,
+      "sha256": "f098bb8f389aa3898faa07966ee22dc623930b2d67fa056fe9f2187fab0e43d7"
+    },
+    {
+      "file": "kmod-usb-serial-cypress-m8-6.18.60-r1.apk",
+      "bytes": 6943,
+      "sha256": "19581d2b206d66b6ced51f6926d84fb4e29d8c19f2da793ca6b6be1d9c591fa3"
+    },
+    {
+      "file": "kmod-usb-serial-dmx_usb_module-6.18.60.19.12.1-r2.apk",
+      "bytes": 5969,
+      "sha256": "c6bb2681799984f6067ec2a237c0c4cce24fdd408d08b1f01c5fd93069f596c0"
+    },
+    {
+      "file": "kmod-usb-serial-edgeport-6.18.60-r1.apk",
+      "bytes": 12445,
+      "sha256": "d5fc239165522b3a5e09eda647b91b8647daca42868a81630ac42298f642f4ea"
+    },
+    {
+      "file": "kmod-usb-serial-ftdi-6.18.60-r1.apk",
+      "bytes": 16848,
+      "sha256": "3241c78f70d5128ec2ad4cb3d58675e716bb337483a46f2854f78c5257cc9080"
+    },
+    {
+      "file": "kmod-usb-serial-garmin-6.18.60-r1.apk",
+      "bytes": 7453,
+      "sha256": "8915e301dc48d8c89f8acdde49d9020f96b7371644ce0c091576c2a3fcda68ad"
+    },
+    {
+      "file": "kmod-usb-serial-ipw-6.18.60-r1.apk",
+      "bytes": 2976,
+      "sha256": "c5cb4324d76697a56256fdd94b6b801d1ac34b7a71a962cc8888961945c012ce"
+    },
+    {
+      "file": "kmod-usb-serial-keyspan-6.18.60-r1.apk",
+      "bytes": 11491,
+      "sha256": "bf72ae3c4550ad5aad2dc02021277af5bd9ddd95bed1896ab0f161a70064e8b7"
+    },
+    {
+      "file": "kmod-usb-serial-mct-6.18.60-r1.apk",
+      "bytes": 5033,
+      "sha256": "d0eb154dc67c45ea2842379dcd9b1ad0a66e5fa03e3ea1cf558fbfbf49b28199"
+    },
+    {
+      "file": "kmod-usb-serial-mos7720-6.18.60-r1.apk",
+      "bytes": 7726,
+      "sha256": "671519e1e33036e140921709db195e7168440c386d5654239a43f3689ecc52ac"
+    },
+    {
+      "file": "kmod-usb-serial-mos7840-6.18.60-r1.apk",
+      "bytes": 7672,
+      "sha256": "a69b578db0eb5abc1d7f950f63a0bac7bbcd62b96b7589384a04d1551f685724"
+    },
+    {
+      "file": "kmod-usb-serial-option-6.18.60-r1.apk",
+      "bytes": 14077,
+      "sha256": "67e218b11c137dbbf5b3182e18ea124a3d834c5ad80cc828ee2a3c8813e0a875"
+    },
+    {
+      "file": "kmod-usb-serial-oti6858-6.18.60-r1.apk",
+      "bytes": 5618,
+      "sha256": "e03c2536dd27fe18aeb3ddda78dc5e0ef2f285611d240278f5fad5ea9d7e3804"
+    },
+    {
+      "file": "kmod-usb-serial-pl2303-6.18.60-r1.apk",
+      "bytes": 7608,
+      "sha256": "da920aae684be6590432b9d89edc29c0e1dcf783d80408c798e89318489c43d7"
+    },
+    {
+      "file": "kmod-usb-serial-qualcomm-6.18.60-r1.apk",
+      "bytes": 4019,
+      "sha256": "53da8a65ca574f021f985d4d438494cdd73bc1d003ae1dfa06e9e560b7525228"
+    },
+    {
+      "file": "kmod-usb-serial-sierrawireless-6.18.60-r1.apk",
+      "bytes": 6580,
+      "sha256": "1d40793dd6742d614e16348292f67af73cf9a1f931d4613faede4f7f19ed1ebb"
+    },
+    {
+      "file": "kmod-usb-serial-simple-6.18.60-r1.apk",
+      "bytes": 2977,
+      "sha256": "9a49e18032d1f69bc63f6671617d03c426423bfa63d5cff4533bbf11db99960a"
+    },
+    {
+      "file": "kmod-usb-serial-ti-usb-6.18.60-r1.apk",
+      "bytes": 8786,
+      "sha256": "9e2d0b0179539930c26ced3157420dc61c0c945be85a2616989947fa035066a9"
+    },
+    {
+      "file": "kmod-usb-serial-visor-6.18.60-r1.apk",
+      "bytes": 4558,
+      "sha256": "78b401043c4daf0ea3487a25f070d18a9a69f28068c9ba46bdfe7b9481e44e38"
+    },
+    {
+      "file": "kmod-usb-serial-wwan-6.18.60-r1.apk",
+      "bytes": 5544,
+      "sha256": "8887a6682015f31cb2c22ec9948934902a559a83c2c8e9a21ab08817c5f70e94"
+    },
+    {
+      "file": "kmod-usb-serial-xr-6.18.60-r1.apk",
+      "bytes": 5746,
+      "sha256": "89316cd0aa59a5e16ac246d03a4f35e20e079c99100e51ac288b864a9cd72c89"
+    },
+    {
+      "file": "kmod-usb-storage-6.18.60-r1.apk",
+      "bytes": 30138,
+      "sha256": "aaf1c54c8372c00251d3a050863ee14442844a8f94479cd1eb5eb8b7d449f3a3"
+    },
+    {
+      "file": "kmod-usb-storage-extras-6.18.60-r1.apk",
+      "bytes": 32867,
+      "sha256": "ea7b38c486ce7157a15aa82dc95f3a5cacd30571a02afc9757eebcb3807f4d80"
+    },
+    {
+      "file": "kmod-usb-storage-uas-6.18.60-r1.apk",
+      "bytes": 10451,
+      "sha256": "27659bc51618fd5e4b65a7fd63c8b54aa62e0098de14dba137766e6d8055149a"
+    },
+    {
+      "file": "kmod-usb-uhci-6.18.60-r1.apk",
+      "bytes": 15754,
+      "sha256": "16959b44f48adbf614c5a56042529365a60eed3a4180ad5dfe39460d912cfbd0"
+    },
+    {
+      "file": "kmod-usb-wdm-6.18.60-r1.apk",
+      "bytes": 8545,
+      "sha256": "e2083012189d8804a5601d4559f923c782b2ac47f47cdf2454fffb26ed7d2dd5"
+    },
+    {
+      "file": "kmod-usb-xhci-hcd-6.18.60-r1.apk",
+      "bytes": 78777,
+      "sha256": "ec8a6856ecca40b5cd9e7cc9093df9a53c27d5312585a82f9d39874c01ac7ccd"
+    },
+    {
+      "file": "kmod-usb-xhci-pci-renesas-6.18.60-r1.apk",
+      "bytes": 5044,
+      "sha256": "ce42d7d25525efaaeda704222c90e9b340054d87dd7b82f87665a01788934d97"
+    },
+    {
+      "file": "kmod-usb-yealink-6.18.60-r1.apk",
+      "bytes": 6790,
+      "sha256": "44e7148a0604c92b1f079ab9e6ff13aa5828106da4c043f7e62123137ba1dd1b"
+    },
+    {
+      "file": "kmod-usb2-6.18.60-r1.apk",
+      "bytes": 10025,
+      "sha256": "f5dacd7f64068d16668bf0366ddc7907c194b6292c8ac618e3a831e727876e27"
+    },
+    {
+      "file": "kmod-usb2-pci-6.18.60-r1.apk",
+      "bytes": 4023,
+      "sha256": "7c78775c3152b23ddb179bbabbb486cc81afdf440a6ace9c23ee4730ae5b0f5c"
+    },
+    {
+      "file": "kmod-usb3-6.18.60-r1.apk",
+      "bytes": 11045,
+      "sha256": "19d430f20c2584c03445b666cc2276ad30dc0b779cc79e45a00f11338ad93db0"
+    },
+    {
+      "file": "kmod-usbip-6.18.60-r1.apk",
+      "bytes": 5956,
+      "sha256": "033024bcc2e13d4ef8e2a42ab777b33d32a73db981c482354deef8956d5bf501"
+    },
+    {
+      "file": "kmod-usbip-client-6.18.60-r1.apk",
+      "bytes": 14598,
+      "sha256": "3cfebcdbe17bd1fbae8303f51e67b6e3398460f521dc981fcaf784439e912279"
+    },
+    {
+      "file": "kmod-usbip-server-6.18.60-r1.apk",
+      "bytes": 12599,
+      "sha256": "03780db84994832267f8e78ed3b2c6889b23677eb809f454606f7541ab405f61"
+    },
+    {
+      "file": "kmod-usbmon-6.18.60-r1.apk",
+      "bytes": 15386,
+      "sha256": "bde235b866f721c8edf5a0899041fde335ead37aa7d58b02c103481f1791edce"
+    },
+    {
+      "file": "kmod-v4l2loopback-6.18.60.0.15.1-r2.apk",
+      "bytes": 21875,
+      "sha256": "08c6cf4aebf11a84c89f79e9da4bc4a0dd0bc74afe71a6b78cfaa20443d6b857"
+    },
+    {
+      "file": "kmod-veth-6.18.60-r1.apk",
+      "bytes": 13075,
+      "sha256": "627b7518c20525c26a2d3fcff70d4bb3d5336820dbd3d0d0d34384322dff0a50"
+    },
+    {
+      "file": "kmod-vhost-6.18.60-r1.apk",
+      "bytes": 22339,
+      "sha256": "1b677eae0c1dc006d7e8e62dce4e213880436cc87a837fd00ee161c4a07c4aaf"
+    },
+    {
+      "file": "kmod-vhost-net-6.18.60-r1.apk",
+      "bytes": 11862,
+      "sha256": "00747db47fd43635924b9fcde87bf99cfb3b21ec17977513b0a3a36ccef57734"
+    },
+    {
+      "file": "kmod-via-rhine-6.18.60-r1.apk",
+      "bytes": 14492,
+      "sha256": "4c3e473a2de4e53465dc29e470ff3f36901a59bb6f751757613e72cf9a05982f"
+    },
+    {
+      "file": "kmod-via-velocity-6.18.60-r1.apk",
+      "bytes": 17534,
+      "sha256": "515a090241dc7597bb1941e8d9de214eefa70d28f0061bd3a70b66c29b3594d7"
+    },
+    {
+      "file": "kmod-video-core-6.18.60-r1.apk",
+      "bytes": 95508,
+      "sha256": "b8aadf1a488c50be8cf3709f3b53d221958b4323cdd8db70501b93c9af28afd5"
+    },
+    {
+      "file": "kmod-video-dma-contig-6.18.60-r1.apk",
+      "bytes": 5657,
+      "sha256": "253a8fe843715b2b0245e63ebf7c61023220ad59ab90fe17d0c80d5a6b70e12f"
+    },
+    {
+      "file": "kmod-video-dma-sg-6.18.60-r1.apk",
+      "bytes": 5249,
+      "sha256": "914547bc43be88adc874c3b928368595b9a9c7737a240070f68178f0cf383faa"
+    },
+    {
+      "file": "kmod-video-gspca-conex-6.18.60-r1.apk",
+      "bytes": 6664,
+      "sha256": "857df967352d2c0ae8e14cd1bac42ee114f764a9b9431cbd48d429567126a2b4"
+    },
+    {
+      "file": "kmod-video-gspca-core-6.18.60-r1.apk",
+      "bytes": 12652,
+      "sha256": "b44cb9e3aad0543a73678fc60c46c80a5bab85161190c659136bb08c4ccb5e3b"
+    },
+    {
+      "file": "kmod-video-gspca-etoms-6.18.60-r1.apk",
+      "bytes": 6215,
+      "sha256": "9983705c46f503ab48f567c6ceb987ae3d7eff97610f584373825023f6815404"
+    },
+    {
+      "file": "kmod-video-gspca-finepix-6.18.60-r1.apk",
+      "bytes": 3208,
+      "sha256": "dfa9a5bc624452773053877d0e88e55d0935a9a5c0405830bffa87323cfc86ad"
+    },
+    {
+      "file": "kmod-video-gspca-gl860-6.18.60-r1.apk",
+      "bytes": 16128,
+      "sha256": "4c2e607fd6a5f889a63ab18e89a09bae66eb77133ff55cec99d1695cb94a7721"
+    },
+    {
+      "file": "kmod-video-gspca-jeilinj-6.18.60-r1.apk",
+      "bytes": 4869,
+      "sha256": "1953adf8d70dc9bbdadb508fe46fc5814321c18799d27035a4a36aef4554cab0"
+    },
+    {
+      "file": "kmod-video-gspca-konica-6.18.60-r1.apk",
+      "bytes": 4253,
+      "sha256": "dacc45f5b10761c658ab9e1b447f9708ba0bf72ad5a13083e306aae539e3123e"
+    },
+    {
+      "file": "kmod-video-gspca-m5602-6.18.60-r1.apk",
+      "bytes": 16977,
+      "sha256": "9ea4a0481ae4b48324da5dde0eb184c1b52aef33e7b03e901bbfaf19a2b5f3a5"
+    },
+    {
+      "file": "kmod-video-gspca-mars-6.18.60-r1.apk",
+      "bytes": 4257,
+      "sha256": "ab6e42060434b18e5d0617b37fee5cc9486740ebc73237d255524aae4c2f152d"
+    },
+    {
+      "file": "kmod-video-gspca-mr97310a-6.18.60-r1.apk",
+      "bytes": 6119,
+      "sha256": "ccd34af7077ddfedcb26a6914da5aabd1d5490cc7f89e6d5bedba86696995fd3"
+    },
+    {
+      "file": "kmod-video-gspca-ov519-6.18.60-r1.apk",
+      "bytes": 20894,
+      "sha256": "c6fb98e143433ce375071cd2ada6c18fe2ad0e42ece5a19e9079705341dc0390"
+    },
+    {
+      "file": "kmod-video-gspca-ov534-6.18.60-r1.apk",
+      "bytes": 8207,
+      "sha256": "ce1d117102c0e3e02ad62b81fa62a4f7e7659b5b78f6b94ca4d4f297400363d8"
+    },
+    {
+      "file": "kmod-video-gspca-ov534-9-6.18.60-r1.apk",
+      "bytes": 7225,
+      "sha256": "9f5ba2ebf28dc2e3814550ea23e59d3345390e0829ca7abd78f54177973e6d97"
+    },
+    {
+      "file": "kmod-video-gspca-pac207-6.18.60-r1.apk",
+      "bytes": 4757,
+      "sha256": "74adb63051771eae466e409d33d17b083dd0e73d961770f1517c92ea9697b3de"
+    },
+    {
+      "file": "kmod-video-gspca-pac7302-6.18.60-r1.apk",
+      "bytes": 5828,
+      "sha256": "bc9da0580262898bb30a2baad533e3f9947d27f0a6e8e3214dd98b408f1b5440"
+    },
+    {
+      "file": "kmod-video-gspca-pac7311-6.18.60-r1.apk",
+      "bytes": 5065,
+      "sha256": "0fe57b28dba12d7f651aef97ca3168f73cb4cad93a8898933fa7179275c7481c"
+    },
+    {
+      "file": "kmod-video-gspca-se401-6.18.60-r1.apk",
+      "bytes": 5765,
+      "sha256": "e9c1dbdfb41f81b60a0e2f2ada1dc581ffe2002f3011dbf2b2bc9db9589acf2f"
+    },
+    {
+      "file": "kmod-video-gspca-sn9c20x-6.18.60-r1.apk",
+      "bytes": 14696,
+      "sha256": "eb515fff6988468cad7d9f589c22ac8c0c0b98419fbc38438db538788557ab29"
+    },
+    {
+      "file": "kmod-video-gspca-sonixb-6.18.60-r1.apk",
+      "bytes": 7367,
+      "sha256": "33c8361ff3c34930e2f92cb55ef8ca736f7ecb02c4c2140c2efcab42e0b49d77"
+    },
+    {
+      "file": "kmod-video-gspca-sonixj-6.18.60-r1.apk",
+      "bytes": 13861,
+      "sha256": "196956dc2038e5d17b91f6bca3dffcd6f56825b96f9c1a401839e38e01b99207"
+    },
+    {
+      "file": "kmod-video-gspca-spca500-6.18.60-r1.apk",
+      "bytes": 6740,
+      "sha256": "16b46eec425295163712d762c2739724b87b37fd0e5b5577aed905142009b45a"
+    },
+    {
+      "file": "kmod-video-gspca-spca501-6.18.60-r1.apk",
+      "bytes": 5259,
+      "sha256": "a671dc18d91a6e1783a208036c2751969321b228b52ad139efbf1e681c4f8ada"
+    },
+    {
+      "file": "kmod-video-gspca-spca505-6.18.60-r1.apk",
+      "bytes": 4284,
+      "sha256": "216ccdc41fc55c3515ed7b00c4ba3e4da82444d7b6a2f9098e2a01b360d9bf60"
+    },
+    {
+      "file": "kmod-video-gspca-spca506-6.18.60-r1.apk",
+      "bytes": 5036,
+      "sha256": "06c69566b67c1a3674e024d9205145c8662bfd57e12e648d27ac5572b3504c73"
+    },
+    {
+      "file": "kmod-video-gspca-spca508-6.18.60-r1.apk",
+      "bytes": 4930,
+      "sha256": "44bee5cf3865dfea68bb07e1b383869d954b2e3b5b9b5bbadfec1cd642f13aec"
+    },
+    {
+      "file": "kmod-video-gspca-spca561-6.18.60-r1.apk",
+      "bytes": 5907,
+      "sha256": "9d3fed014ceeb4a57a9acf7a8b46dd0894759996d7cb3ab788a2dd0a7996d107"
+    },
+    {
+      "file": "kmod-video-gspca-sq905-6.18.60-r1.apk",
+      "bytes": 3944,
+      "sha256": "8dc1dbc3fd7f477ad310c2a36dddd4e444b434146b938ee451a96ff483d26916"
+    },
+    {
+      "file": "kmod-video-gspca-sq905c-6.18.60-r1.apk",
+      "bytes": 3789,
+      "sha256": "85f449958b2f83915815470d6ed5790bd78f386a74087163391020dc8454b997"
+    },
+    {
+      "file": "kmod-video-gspca-sq930x-6.18.60-r1.apk",
+      "bytes": 7148,
+      "sha256": "042311a7401623107ee1c17f9a2986930aa963f3ee5af7a04cb8d036211469a4"
+    },
+    {
+      "file": "kmod-video-gspca-stk014-6.18.60-r1.apk",
+      "bytes": 4437,
+      "sha256": "50ee506add1b0b9ad36ebeeb7a165c56b8035ba3f301860d2614e646dfddbd37"
+    },
+    {
+      "file": "kmod-video-gspca-stv06xx-6.18.60-r1.apk",
+      "bytes": 12102,
+      "sha256": "82891e446c6a70893198e7f4af64908725f786c7d3405318bb2938f9778e8b4b"
+    },
+    {
+      "file": "kmod-video-gspca-sunplus-6.18.60-r1.apk",
+      "bytes": 7237,
+      "sha256": "44892ebf3662d2bf4c703c060ac965f3b92283d6714a84140fe92684b53ce64a"
+    },
+    {
+      "file": "kmod-video-gspca-t613-6.18.60-r1.apk",
+      "bytes": 7338,
+      "sha256": "5b16e1d9e33ae806aaa9f2d290072ee400bc521f1bd61725ca01e87e3faa02ee"
+    },
+    {
+      "file": "kmod-video-gspca-tv8532-6.18.60-r1.apk",
+      "bytes": 3374,
+      "sha256": "37865c37b3fecf6f2034c33e86a66610393f078ec69c34218ae9cd1d8e85737f"
+    },
+    {
+      "file": "kmod-video-gspca-vc032x-6.18.60-r1.apk",
+      "bytes": 13894,
+      "sha256": "6952d506c7efd60cebfba73da15e80f4b80398de685de0abd4c9561565f137b8"
+    },
+    {
+      "file": "kmod-video-gspca-zc3xx-6.18.60-r1.apk",
+      "bytes": 16698,
+      "sha256": "e34aa2c5139356b6b7085805e51f8b1eb0bdf018c02ce9c4bbb6998421820208"
+    },
+    {
+      "file": "kmod-video-pwc-6.18.60-r1.apk",
+      "bytes": 24452,
+      "sha256": "f373f59673541677455ce46206e6a6048f069713535c294f2371795a1817b5ac"
+    },
+    {
+      "file": "kmod-video-tw686x-6.18.60-r1.apk",
+      "bytes": 15301,
+      "sha256": "3c04d384834d0081563c4ec488b750ce9cc99161574ad14209ead41f6737b230"
+    },
+    {
+      "file": "kmod-video-uvc-6.18.60-r1.apk",
+      "bytes": 53565,
+      "sha256": "cfdd7472df2c379aa39ebbbae3943f49ee05f769366a26456df5c932018d6ad5"
+    },
+    {
+      "file": "kmod-video-videobuf2-6.18.60-r1.apk",
+      "bytes": 35636,
+      "sha256": "991de6ca9f5e2c0df73ec8a7943f7e16ea4ef328a46b79b80b02263f4ee61477"
+    },
+    {
+      "file": "kmod-vmxnet3-6.18.60-r1.apk",
+      "bytes": 33529,
+      "sha256": "99d01fa851381de6bccd8cc62897861c9271fd9b6c2fd212eabb81da36d3b4ab"
+    },
+    {
+      "file": "kmod-vrf-6.18.60-r1.apk",
+      "bytes": 11042,
+      "sha256": "b5f6392b16e7c0cc853286a537802f7ffcaa2a845a4296d8873189ec600766ce"
+    },
+    {
+      "file": "kmod-vsock-6.18.60-r1.apk",
+      "bytes": 18164,
+      "sha256": "cc60f52a806bd000b09096c23e95386fcfe8d60e988edd77dd0daab5edde9605"
+    },
+    {
+      "file": "kmod-vxlan-6.18.60-r1.apk",
+      "bytes": 53066,
+      "sha256": "b318a9c084677da1e19b2e1b82db0f0c109ddb80111caf48c9d92994a211fc92"
+    },
+    {
+      "file": "kmod-w1-6.18.60-r1.apk",
+      "bytes": 13425,
+      "sha256": "6c29346128815719f7444a782349cd4d9f94e1d6d4fc0c739615c6fc425cb969"
+    },
+    {
+      "file": "kmod-w1-master-ds2482-6.18.60-r1.apk",
+      "bytes": 3788,
+      "sha256": "15ea26682a8ee4bbf90d1b94877e8a429c076b8029168ef475174ca3844f166a"
+    },
+    {
+      "file": "kmod-w1-master-ds2490-6.18.60-r1.apk",
+      "bytes": 5311,
+      "sha256": "28fe3d6b49e3b1e24a19e1150fb00bcd95704bf3ecb1b92659a2c95941c2b3af"
+    },
+    {
+      "file": "kmod-w1-master-gpio-6.18.60-r1.apk",
+      "bytes": 2533,
+      "sha256": "6d2d8d26873bf0b05ae86bcdd9d593b9950d562470f86dc30ae57565a0b73c10"
+    },
+    {
+      "file": "kmod-w1-slave-ds2413-6.18.60-r1.apk",
+      "bytes": 2473,
+      "sha256": "ea2586c655cbe6bb38ec7d464333cc21b2230690f8fcfa665124c502247591f8"
+    },
+    {
+      "file": "kmod-w1-slave-ds2431-6.18.60-r1.apk",
+      "bytes": 3101,
+      "sha256": "b509b901ba99aa32437e8e59e4c6293c796c073c97812ca0b588bdd060d1446b"
+    },
+    {
+      "file": "kmod-w1-slave-ds2433-6.18.60-r1.apk",
+      "bytes": 2928,
+      "sha256": "c2e0614e85a85a67e5db53dd6e0a534952977626a10c406fbf69138cd41a9c21"
+    },
+    {
+      "file": "kmod-w1-slave-ds2438-6.18.60-r1.apk",
+      "bytes": 3494,
+      "sha256": "35763e260221bb23dd08579a3d67eab7edc0daab03c71c0f7489e678156270ff"
+    },
+    {
+      "file": "kmod-w1-slave-smem-6.18.60-r1.apk",
+      "bytes": 1721,
+      "sha256": "63fafbfe2852ab84d888456567c7e072a9ef3dddb2e23f0d419b9adf4f25e130"
+    },
+    {
+      "file": "kmod-w1-slave-therm-6.18.60-r1.apk",
+      "bytes": 10096,
+      "sha256": "447f563a85896bfad7dc14b50d1fda295dbf0049c2066356da51209b28acf6b6"
+    },
+    {
+      "file": "kmod-wil6210-6.18.60.6.18.26-r1.apk",
+      "bytes": 131611,
+      "sha256": "ac4ba66b078fca1d6bbf7c5387ad5208c5570dd63f2e9940c385144fa13b5180"
+    },
+    {
+      "file": "kmod-wireguard-6.18.60-r1.apk",
+      "bytes": 36557,
+      "sha256": "0f78546258f4a9aba13697cea6d23b61a54230253325e6eb64f2d324a9dca5f1"
+    },
+    {
+      "file": "kmod-wl12xx-6.18.60.6.18.26-r1.apk",
+      "bytes": 19573,
+      "sha256": "d24d2b3299a91714153212ea94238791ed715bdb01fd3935b3a5cd693cac4750"
+    },
+    {
+      "file": "kmod-wl18xx-6.18.60.6.18.26-r1.apk",
+      "bytes": 26460,
+      "sha256": "615344231d04183717b341166ef05a55ed14cb007bd113c3dcfee14cc251697e"
+    },
+    {
+      "file": "kmod-wlcore-6.18.60.6.18.26-r1.apk",
+      "bytes": 91188,
+      "sha256": "44d087714c2330e39925e0ee84ea4de1ff3f3bda12d0a564d695853e5dbc62f3"
+    },
+    {
+      "file": "kmod-wwan-6.18.60-r1.apk",
+      "bytes": 9648,
+      "sha256": "1895427be4006d7eb08a243856decb9a775cee8ccf2ecca8971460577312c98d"
+    },
+    {
+      "file": "kmod-xfrm-interface-6.18.60-r1.apk",
+      "bytes": 8776,
+      "sha256": "59aedc0e50b6543bcec0752e8a06705490b40b816c9b6d3b5b9a8c245fb72aae"
+    },
+    {
+      "file": "kmod-zram-6.18.60-r1.apk",
+      "bytes": 18873,
+      "sha256": "5225b8d792cf2782bd9299547f7abe9ee8a731456a26e9ad8dbaee6f977b7ed8"
+    },
+    {
+      "file": "kmod-zte-dwc3-platform-6.18.60-r1.apk",
+      "bytes": 2612,
+      "sha256": "bc44781d264ec7e3c2dca0227df1cabcf25c64562ad7d38af02dd5c4bb2ad050"
+    },
+    {
+      "file": "kmod-zte-fnoffload-6.18.60-r1.apk",
+      "bytes": 29775,
+      "sha256": "2cd4c83cd2ba6785241b4723ad10482b1a135f8fa36037f81e013c0eb8acb12b"
+    },
+    {
+      "file": "kmod-zte-npu-6.18.60-r1.apk",
+      "bytes": 106158,
+      "sha256": "03898e38cb8f93c95064e644de97146520d2d9b3cd31aeabf3aa14c811e43f7d"
+    },
+    {
+      "file": "kmod-zte-pvt-6.18.60-r1.apk",
+      "bytes": 3764,
+      "sha256": "f688cec4a7dfb34553a2cabca85f3e8a282e81bbd5f4ba8f100bcf890aacceb8"
+    },
+    {
+      "file": "kmod-zte-rtl8372n-6.18.60-r1.apk",
+      "bytes": 44253,
+      "sha256": "68b2a0c663e5813a11cf6218626e103dae3e26661fce54fb6af16b1d7a0579e0"
+    },
+    {
+      "file": "kmod-zte-sr7420-pcie-6.18.60-r1.apk",
+      "bytes": 5041,
+      "sha256": "1b7aa013eba5314abf8a64fe97d6cfd86ded37f99c14c37c42eadd1e1416b287"
+    }
+  ],
+  "all_signatures_verified": true
+}

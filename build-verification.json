@@ -1,0 +1,14 @@
+{
+  "firmware_release": "usb44-woe-tx-smp-20261201",
+  "kernel_abi": "6.18.60~2b497291254683b6ce56b38338fafb7e-r1",
+  "architecture": "aarch64_cortex-a53",
+  "kmod_count": 1109,
+  "module_count": 1442,
+  "package_count": 1110,
+  "unselected_count": 403,
+  "module_audit_passed": true,
+  "signatures_verified": true,
+  "feed_privacy_passed": true,
+  "feed_index_sha256": "e34ab258051913e867853c527621192360d17165debcb07765ce1a93e5fcf39d",
+  "fnoffload_offline_install_passed": true
+}
