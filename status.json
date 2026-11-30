@@ -1,0 +1,29 @@
+{
+  "generation": "woe-tx-20261201",
+  "date": "2026-12-01",
+  "state": "signed_feed_verified",
+  "kernel": "6.18.60",
+  "kernel_abi": "6.18.60~2b497291254683b6ce56b38338fafb7e-r1",
+  "architecture": "aarch64_cortex-a53",
+  "packages_published": 1110,
+  "kmod_packages": 1109,
+  "requested_count": 1512,
+  "selected_count": 1109,
+  "unselected_count": 403,
+  "module_files": 1442,
+  "woe_tx_updated_packages": [
+    "kmod-ath12k-6.18.60.6.18.26-r2.apk",
+    "kmod-zte-fnoffload-6.18.60-r2.apk",
+    "kmod-zte-npu-6.18.60-r2.apk"
+  ],
+  "all_selected_kmods_compiled": true,
+  "signatures_verified": true,
+  "all_package_hashes_verified": true,
+  "hardware_verified_for_all_packages": false,
+  "previous_repositories_preserved": [
+    "sr7420-kmods",
+    "sr7420-kmods-r2"
+  ],
+  "firmware_source_repository": "sr7420-immortalwrt",
+  "firmware_release_tag": "usb44-woe-tx-20261201"
+}

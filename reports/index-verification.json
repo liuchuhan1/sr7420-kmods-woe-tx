@@ -1,0 +1,16 @@
+{
+  "generation": "woe-tx-20261201",
+  "date": "2026-12-01",
+  "kernel_abi": "6.18.60~2b497291254683b6ce56b38338fafb7e-r1",
+  "index": "aarch64_cortex-a53/6.18.60~2b497291254683b6ce56b38338fafb7e-r1/packages.adb",
+  "index_bytes": 151281,
+  "index_sha256": "4cd9c767f9f868bf9dd20325017ae7f45d18062856bc331331717f652d12ad99",
+  "package_count": 1110,
+  "woe_tx_updated_packages": [
+    "kmod-ath12k-6.18.60.6.18.26-r2.apk",
+    "kmod-zte-fnoffload-6.18.60-r2.apk",
+    "kmod-zte-npu-6.18.60-r2.apk"
+  ],
+  "native_signature_verification_passed": true,
+  "trusted_key_matches_image": true
+}

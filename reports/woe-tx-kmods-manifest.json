@@ -1,0 +1,372 @@
+{
+  "kernel_abi": "6.18.60~2b497291254683b6ce56b38338fafb7e-r1",
+  "arch": "aarch64_cortex-a53",
+  "public_key_sha256": "53b3fe6c8bb045e65f6dcc6519c510ec458bc5bf5b4ee13c9c0d3e436252d8f2",
+  "r2_index_sha256": "14a629ae8bd39065a4f255cba97ac06776d05f224649f637e6762ae9a2e95e44",
+  "index_sha256": "63009df15fc7bf632c912b1bca3704be63d4491f119fe2d2f5ed4cf3e0ef74be",
+  "packages": [
+    {
+      "file": "kmod-zte-npu-6.18.60-r2.apk",
+      "name": "kmod-zte-npu",
+      "version": "6.18.60-r2",
+      "depends": [
+        "kernel=6.18.60~2b497291254683b6ce56b38338fafb7e-r1",
+        "kmod-dsa",
+        "kmod-ptp"
+      ],
+      "provides": [
+        "kmod-zte-npu-any"
+      ],
+      "bytes": 107837,
+      "sha256": "8622a454b9277db5d687e544a1edb043057aa557a41b8dba2b01afc3d48780c9",
+      "r2_apk_sha256": "e43f7e66d27b3648ecb8576ef424b7b00b2a8b8dcf213ecf31b1509ea3579dc4",
+      "module": "lib/modules/6.18.60/npu.ko",
+      "module_sha256": "df183dda1dbed9e3af0fc5838be9612a2567c21bf9e878fcff106dbc7501b671"
+    },
+    {
+      "file": "kmod-zte-fnoffload-6.18.60-r2.apk",
+      "name": "kmod-zte-fnoffload",
+      "version": "6.18.60-r2",
+      "depends": [
+        "kernel=6.18.60~2b497291254683b6ce56b38338fafb7e-r1",
+        "kmod-nf-flow",
+        "kmod-zte-npu=6.18.60-r2"
+      ],
+      "provides": [
+        "kmod-zte-fnoffload-any"
+      ],
+      "bytes": 30531,
+      "sha256": "445d1c8c6e53785ff69097eafc566df1d6d2f37ccfcf094ae0ebf0c3096b8e82",
+      "r2_apk_sha256": "35b39ab7d5e8afcfbaceb1ee7a5c7b961d4f8efe98d3812cd0eadd4fd557c05d",
+      "module": "lib/modules/6.18.60/fnoffload.ko",
+      "module_sha256": "3f62efb35d5da6120e643c98aa695d62e858982a2fb941dfe7d1e20b81acb935"
+    },
+    {
+      "file": "kmod-ath12k-6.18.60.6.18.26-r2.apk",
+      "name": "kmod-ath12k",
+      "version": "6.18.60.6.18.26-r2",
+      "depends": [
+        "kernel=6.18.60~2b497291254683b6ce56b38338fafb7e-r1",
+        "kmod-ath",
+        "kmod-crypto-michael-mic",
+        "kmod-qcom-qmi-helpers",
+        "kmod-qrtr-mhi",
+        "kmod-zte-npu=6.18.60-r2"
+      ],
+      "provides": [
+        "kmod-ath12k-any"
+      ],
+      "bytes": 288843,
+      "sha256": "3a771d55563bc4f21a9d866022fb9fd6d5f945d313446c9683f4e5aec3ab0a82",
+      "r2_apk_sha256": "4b6d99eaa77e56ef1b22689df01dfe70cb93d312a4e0dfff68a6f298a36b9791",
+      "module": "lib/modules/6.18.60/ath12k.ko",
+      "module_sha256": "6bd3a167c8fe723498ca0b24883c9dbdaa41f88556dbcd4dca446f1129424adc"
+    }
+  ],
+  "all_signatures_verified": true,
+  "clean_root_install": {
+    "scripts_executed": false,
+    "installed": [
+      {
+        "name": "hostapd-common",
+        "version": "2025.08.26~ca266cc2-r1"
+      },
+      {
+        "name": "iw",
+        "version": "6.17-r1"
+      },
+      {
+        "name": "jshn",
+        "version": "2026.06.19~7dd12784-r1"
+      },
+      {
+        "name": "kernel",
+        "version": "6.18.60~2b497291254683b6ce56b38338fafb7e-r1"
+      },
+      {
+        "name": "kmod-ath",
+        "version": "6.18.60.6.18.26-r1"
+      },
+      {
+        "name": "kmod-ath12k",
+        "version": "6.18.60.6.18.26-r2"
+      },
+      {
+        "name": "kmod-cfg80211",
+        "version": "6.18.60.6.18.26-r1"
+      },
+      {
+        "name": "kmod-crypto-aead",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-crypto-arc4",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-crypto-ccm",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-crypto-cmac",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-crypto-crc32c",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-crypto-ctr",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-crypto-gcm",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-crypto-geniv",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-crypto-gf128",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-crypto-ghash",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-crypto-hash",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-crypto-hmac",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-crypto-manager",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-crypto-michael-mic",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-crypto-null",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-crypto-rng",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-crypto-seqiv",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-crypto-sha3",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-crypto-sha512",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-crypto-user",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-dsa",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-lib-crc32c",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-libphy",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-mac80211",
+        "version": "6.18.60.6.18.26-r1"
+      },
+      {
+        "name": "kmod-mdio-devres",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-mhi-bus",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-net-selftests",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-nf-conntrack",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-nf-conntrack6",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-nf-flow",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-nf-log",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-nf-log6",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-nf-nat",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-nf-reject",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-nf-reject6",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-nfnetlink",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-nft-core",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-phylink",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-pps",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-ptp",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-qcom-qmi-helpers",
+        "version": "6.18.60.6.18.26-r1"
+      },
+      {
+        "name": "kmod-qrtr",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-qrtr-mhi",
+        "version": "6.18.60-r1"
+      },
+      {
+        "name": "kmod-zte-fnoffload",
+        "version": "6.18.60-r2"
+      },
+      {
+        "name": "kmod-zte-npu",
+        "version": "6.18.60-r2"
+      },
+      {
+        "name": "libblobmsg-json20260213",
+        "version": "2026.06.19~7dd12784-r1"
+      },
+      {
+        "name": "libc",
+        "version": "1.2.5-r5"
+      },
+      {
+        "name": "libgcc1",
+        "version": "14.3.0-r5"
+      },
+      {
+        "name": "libjson-c5",
+        "version": "0.18-r1"
+      },
+      {
+        "name": "libnl-tiny1",
+        "version": "2025.12.02~40493a65-r1"
+      },
+      {
+        "name": "libubox20260213",
+        "version": "2026.06.19~7dd12784-r1"
+      },
+      {
+        "name": "libubus20251202",
+        "version": "2026.06.28~24864e78-r2"
+      },
+      {
+        "name": "libuci20250120",
+        "version": "2025.12.02~66127cd7-r1"
+      },
+      {
+        "name": "libucode20230711",
+        "version": "2026.01.16~85922056-r1"
+      },
+      {
+        "name": "libudebug",
+        "version": "2026.01.16~875e1a7a"
+      },
+      {
+        "name": "netifd",
+        "version": "2026.02.26~cbb83a18-r1"
+      },
+      {
+        "name": "ubus",
+        "version": "2026.06.28~24864e78-r2"
+      },
+      {
+        "name": "ubusd",
+        "version": "2026.06.28~24864e78-r2"
+      },
+      {
+        "name": "ucode",
+        "version": "2026.01.16~85922056-r1"
+      },
+      {
+        "name": "ucode-mod-digest",
+        "version": "2026.01.16~85922056-r1"
+      },
+      {
+        "name": "ucode-mod-fs",
+        "version": "2026.01.16~85922056-r1"
+      },
+      {
+        "name": "ucode-mod-nl80211",
+        "version": "2026.01.16~85922056-r1"
+      },
+      {
+        "name": "ucode-mod-rtnl",
+        "version": "2026.01.16~85922056-r1"
+      },
+      {
+        "name": "ucode-mod-ubus",
+        "version": "2026.01.16~85922056-r1"
+      },
+      {
+        "name": "ucode-mod-uci",
+        "version": "2026.01.16~85922056-r1"
+      },
+      {
+        "name": "ucode-mod-uloop",
+        "version": "2026.01.16~85922056-r1"
+      },
+      {
+        "name": "wifi-scripts",
+        "version": "1.0-r1"
+      },
+      {
+        "name": "wireless-regdb",
+        "version": "2026.05.30-r1"
+      }
+    ]
+  }
+}
